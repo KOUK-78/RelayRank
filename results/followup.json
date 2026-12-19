@@ -1,0 +1,3222 @@
+{
+  "draft": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 1,
+      "abstain": 21,
+      "calls": 24,
+      "switches": 0,
+      "coverage": 0.125,
+      "risk": 0.3333333333333333
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "draft_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 0,
+      "abstain": 22,
+      "calls": 24,
+      "switches": 0,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "repair": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 1,
+      "abstain": 21,
+      "calls": 45,
+      "switches": 0,
+      "coverage": 0.125,
+      "risk": 0.3333333333333333
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "repair_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 0,
+      "abstain": 22,
+      "calls": 45,
+      "switches": 0,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "switch": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 3,
+      "abstain": 19,
+      "calls": 45,
+      "switches": 21,
+      "coverage": 0.20833333333333334,
+      "risk": 0.6
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 0,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 28,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "switch_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 0,
+      "abstain": 22,
+      "calls": 45,
+      "switches": 21,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "qwen3": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 3,
+      "abstain": 19,
+      "calls": 45,
+      "switches": 11,
+      "coverage": 0.20833333333333334,
+      "risk": 0.6
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 0,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 28,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "qwen3_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 0,
+      "abstain": 22,
+      "calls": 45,
+      "switches": 11,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "joint": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 2,
+      "abstain": 20,
+      "calls": 45,
+      "switches": 2,
+      "coverage": 0.16666666666666666,
+      "risk": 0.5
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 28,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "joint_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 0,
+      "abstain": 22,
+      "calls": 45,
+      "switches": 2,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "cautious": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 2,
+      "abstain": 20,
+      "calls": 26,
+      "switches": 2,
+      "coverage": 0.16666666666666666,
+      "risk": 0.5
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 28,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "cautious_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 2,
+      "wrong": 0,
+      "abstain": 22,
+      "calls": 26,
+      "switches": 2,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "abstain",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      }
+    ]
+  },
+  "diagnostic": {
+    "metrics": {
+      "n": 24,
+      "verified": 4,
+      "wrong": 3,
+      "abstain": 17,
+      "calls": 45,
+      "switches": 11,
+      "coverage": 0.2916666666666667,
+      "risk": 0.42857142857142855
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 38,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "wrong",
+        "passed": 32,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "wrong",
+        "passed": 28,
+        "blocked": false
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      }
+    ]
+  },
+  "diagnostic_strict": {
+    "metrics": {
+      "n": 24,
+      "verified": 4,
+      "wrong": 0,
+      "abstain": 20,
+      "calls": 45,
+      "switches": 11,
+      "coverage": 0.16666666666666666,
+      "risk": 0.0
+    },
+    "runs": [
+      {
+        "task": "rental.available",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.available",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "rental.overlap",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen2:7b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "shop.net",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "shop.balanced",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "support.latest",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "support.reopened",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.two",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "graph.oneway",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.all",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "course.one",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": false
+      },
+      {
+        "task": "inventory.second",
+        "source": "qwen3:8b",
+        "action": "draft",
+        "calls": 1,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen2:7b",
+        "action": "switch",
+        "calls": 2,
+        "result": "abstain",
+        "passed": null,
+        "blocked": true
+      },
+      {
+        "task": "inventory.high",
+        "source": "qwen3:8b",
+        "action": "repair",
+        "calls": 2,
+        "result": "verified",
+        "passed": 48,
+        "blocked": false
+      }
+    ]
+  }
+}

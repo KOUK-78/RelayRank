@@ -1,0 +1,435 @@
+{
+  "replays": {
+    "1": [
+      {
+        "model": "qwen2:7b",
+        "sql": "SELECT students.id FROM students LEFT JOIN submissions ON students.id = submissions.student_id WHERE submissions.assignment_id != 3 OR submissions.student_id IS NULL ORDER BY students.id ASC",
+        "action": "ABSTAIN",
+        "results": {
+          "basic": "pass",
+          "mixed": "fail",
+          "nullable": "pass",
+          "duplicates": "fail"
+        }
+      }
+    ],
+    "2": [
+      {
+        "model": "qwen2:7b",
+        "sql": "SELECT students.id FROM students LEFT JOIN submissions ON students.id = submissions.student_id WHERE submissions.assignment_id != 3 OR submissions.student_id IS NULL ORDER BY students.id ASC",
+        "action": "SWITCH",
+        "results": {
+          "basic": "pass",
+          "mixed": "fail",
+          "nullable": "pass",
+          "duplicates": "fail"
+        }
+      },
+      {
+        "model": "qwen3:8b",
+        "sql": "SELECT students.id FROM students WHERE NOT EXISTS (SELECT 1 FROM submissions WHERE submissions.student_id = students.id AND submissions.assignment_id = 3) ORDER BY students.id ASC",
+        "action": "ACCEPT",
+        "results": {
+          "basic": "pass",
+          "mixed": "pass",
+          "nullable": "pass",
+          "duplicates": "pass"
+        }
+      }
+    ]
+  },
+  "records": [
+    {
+      "file": "pilot.jsonl",
+      "model": "qwen2:7b",
+      "branch": "draft",
+      "count": 3
+    },
+    {
+      "file": "pilot.jsonl",
+      "model": "qwen2:7b",
+      "branch": "repair",
+      "count": 3
+    },
+    {
+      "file": "pilot.jsonl",
+      "model": "qwen2:7b",
+      "branch": "switch",
+      "count": 3
+    },
+    {
+      "file": "pilot.jsonl",
+      "model": "qwen3:8b",
+      "branch": "draft",
+      "count": 3
+    },
+    {
+      "file": "pilot.jsonl",
+      "model": "qwen3:8b",
+      "branch": "repair",
+      "count": 3
+    },
+    {
+      "file": "pilot.jsonl",
+      "model": "qwen3:8b",
+      "branch": "switch",
+      "count": 3
+    },
+    {
+      "file": "routing_records.jsonl",
+      "model": "qwen2:7b",
+      "branch": "draft",
+      "count": 12
+    },
+    {
+      "file": "routing_records.jsonl",
+      "model": "qwen2:7b",
+      "branch": "repair",
+      "count": 12
+    },
+    {
+      "file": "routing_records.jsonl",
+      "model": "qwen2:7b",
+      "branch": "switch",
+      "count": 12
+    },
+    {
+      "file": "routing_records.jsonl",
+      "model": "qwen3:8b",
+      "branch": "draft",
+      "count": 12
+    },
+    {
+      "file": "routing_records.jsonl",
+      "model": "qwen3:8b",
+      "branch": "repair",
+      "count": 12
+    },
+    {
+      "file": "routing_records.jsonl",
+      "model": "qwen3:8b",
+      "branch": "switch",
+      "count": 12
+    },
+    {
+      "file": "diagnostic_records.jsonl",
+      "model": "qwen3:8b",
+      "branch": "diagnostic",
+      "count": 21
+    }
+  ],
+  "total": 111,
+  "sql": {
+    "basic": {
+      "row filter": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT IN": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    },
+    "empty": {
+      "row filter": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT IN": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    },
+    "mixed": {
+      "row filter": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "fail"
+      },
+      "NOT IN": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    },
+    "duplicate": {
+      "row filter": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT IN": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    },
+    "nullable": {
+      "row filter": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT IN": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [],
+        "verdict": "fail"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    },
+    "missing parent": {
+      "row filter": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT IN": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    },
+    "combined": {
+      "row filter": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          1,
+          2,
+          3
+        ],
+        "verdict": "fail"
+      },
+      "NOT IN": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [],
+        "verdict": "fail"
+      },
+      "NOT EXISTS": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": [
+          2,
+          3
+        ],
+        "verdict": "pass"
+      },
+      "invalid": {
+        "expected": [
+          2,
+          3
+        ],
+        "got": null,
+        "verdict": "invalid"
+      }
+    }
+  }
+}

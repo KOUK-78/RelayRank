@@ -8,9 +8,21 @@ from mastery import next_action
 from relay import run as route
 from practice import replay
 from week1 import evidence
+from models import ROOT
+from tasks import QUESTIONS, check
 
 
 class FailClosed(unittest.TestCase):
+    def test_three_college_answers(self):
+        statements = (ROOT/"college_answers.sql").read_text(encoding="utf8")
+        sql = "\n".join(line for line in statements.splitlines() if not line.startswith("--"))
+        queries = [q.strip() for q in sql.split(";") if q.strip()]
+        self.assertEqual(len(queries), 3)
+        for task, query in zip(QUESTIONS, queries, strict=True):
+            with self.subTest(task=task):
+                result = check(task, query) + check(task, query, extra=True)
+                self.assertEqual([item.verdict for item in result], ["pass"] * 4)
+
     def test_practice_matches_day1(self):
         for calls in (1,2):
             with redirect_stdout(StringIO()) as captured:

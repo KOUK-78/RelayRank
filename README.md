@@ -1,4 +1,8 @@
-# RelayRank · Local SQL research starter
+# RelayRank Studio
+
+**[Start here for Week 1](WEEK1.md)**. On Windows, double-click Start_RelayRank.cmd after installing requirements.txt. The Studio opens on your computer with saved model responses. Live inference requires locally installed Ollama models.
+
+## Original college experiment
 
 Run an SQL routing experiment from a Windows terminal, inspect each decision, then test the candidate on databases the router did not use. The code includes CLI and authenticated REST entry points. The three questions use a fixed, synthetic college schema.
 

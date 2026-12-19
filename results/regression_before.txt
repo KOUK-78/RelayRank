@@ -1,0 +1,29 @@
+test_budget (test_week1.FailClosed.test_budget) ... ok
+test_incomplete_evidence (test_week1.FailClosed.test_incomplete_evidence) ... ERROR
+test_no_zero_call_attempt (test_week1.FailClosed.test_no_zero_call_attempt) ... FAIL
+test_timed_out_live_draft (test_week1.FailClosed.test_timed_out_live_draft) ... ok
+
+======================================================================
+ERROR: test_incomplete_evidence (test_week1.FailClosed.test_incomplete_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_week1.py", line 17, in test_incomplete_evidence
+    self.assertEqual(next_action([],1,1),"ABSTAIN")
+                     ~~~~~~~~~~~^^^^^^^^
+  File "mastery.py", line 10, in next_action
+    raise NotImplementedError("Implement next_action here for your practical exam")
+NotImplementedError: Implement next_action here for your practical exam
+
+======================================================================
+FAIL: test_no_zero_call_attempt (test_week1.FailClosed.test_no_zero_call_attempt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_week1.py", line 13, in test_no_zero_call_attempt
+    with self.assertRaises(ValueError), redirect_stdout(StringIO()):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+FAILED (failures=1, errors=1)

@@ -1,0 +1,5749 @@
+{
+  "log_sha256": "e8c0d6f5824b93efd6a749e1f97cd934d5e66ae793325e138ecc8aae0459c870",
+  "unique_records": 72,
+  "public_checks": 4,
+  "independent_per_public_pass": 48,
+  "eligible": 21,
+  "policies": {
+    "draft": {
+      "metrics": {
+        "n": 24,
+        "verified": 2,
+        "wrong": 1,
+        "abstain": 21,
+        "calls": 24,
+        "switches": 0,
+        "coverage": 0.125,
+        "risk": 0.3333333333333333
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "reason": "No revision allowed",
+          "result": "abstain",
+          "calls": 1
+        }
+      ]
+    },
+    "repair": {
+      "metrics": {
+        "n": 24,
+        "verified": 2,
+        "wrong": 1,
+        "abstain": 21,
+        "calls": 45,
+        "switches": 0,
+        "coverage": 0.125,
+        "risk": 0.3333333333333333
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        }
+      ]
+    },
+    "switch": {
+      "metrics": {
+        "n": 24,
+        "verified": 3,
+        "wrong": 2,
+        "abstain": 19,
+        "calls": 45,
+        "switches": 21,
+        "coverage": 0.20833333333333334,
+        "risk": 0.4
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "verified",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "wrong",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        }
+      ]
+    },
+    "qwen2": {
+      "metrics": {
+        "n": 24,
+        "verified": 2,
+        "wrong": 1,
+        "abstain": 21,
+        "calls": 45,
+        "switches": 10,
+        "coverage": 0.125,
+        "risk": 0.3333333333333333
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        }
+      ]
+    },
+    "qwen3": {
+      "metrics": {
+        "n": 24,
+        "verified": 3,
+        "wrong": 2,
+        "abstain": 19,
+        "calls": 45,
+        "switches": 11,
+        "coverage": 0.20833333333333334,
+        "risk": 0.4
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "verified",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "wrong",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Fixed rule",
+          "result": "abstain",
+          "calls": 2
+        }
+      ]
+    },
+    "votes": {
+      "metrics": {
+        "n": 24,
+        "verified": 2,
+        "wrong": 2,
+        "abstain": 20,
+        "calls": 45,
+        "switches": 5,
+        "coverage": 0.16666666666666666,
+        "risk": 0.5
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Pairwise success votes",
+          "result": "wrong",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "reason": "Pairwise success votes",
+          "result": "abstain",
+          "calls": 2
+        }
+      ]
+    },
+    "joint": {
+      "metrics": {
+        "n": 24,
+        "verified": 2,
+        "wrong": 2,
+        "abstain": 20,
+        "calls": 45,
+        "switches": 2,
+        "coverage": 0.16666666666666666,
+        "risk": 0.5
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04761905,
+            "switch": -0.19047619
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00595238,
+          "support": 6,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.08333333,
+            "switch": -0.08333333
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.03333333,
+          "support": 3,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.33333333,
+            "switch": -0.33333333
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.33333333,
+          "support": 0,
+          "bucket": "invalid",
+          "reason": "Prior only, no matched observations",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": -0.38888889
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.0026455,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": -0.38888889
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.0026455,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": 0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00793651,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": 0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00793651,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "wrong",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.03703704,
+            "switch": -0.03703704
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00740741,
+          "support": 8,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.11111111,
+            "switch": -0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.05555556,
+          "support": 2,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.11111111,
+            "switch": -0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.05555556,
+          "support": 2,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04761905,
+            "switch": -0.19047619
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00595238,
+          "support": 6,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.08333333,
+            "switch": -0.08333333
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.03333333,
+          "support": 3,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04761905,
+            "switch": -0.19047619
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00595238,
+          "support": 6,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch"
+          ],
+          "value_of_pair": 0.00925926,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        }
+      ]
+    },
+    "cautious": {
+      "metrics": {
+        "n": 24,
+        "verified": 2,
+        "wrong": 2,
+        "abstain": 20,
+        "calls": 26,
+        "switches": 2,
+        "coverage": 0.16666666666666666,
+        "risk": 0.5
+      },
+      "runs": [
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04761905,
+            "switch": -0.19047619
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00396825,
+          "support": 6,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.08333333,
+            "switch": -0.08333333
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.01851852,
+          "support": 3,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.33333333,
+            "switch": -0.33333333
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.18518519,
+          "support": 0,
+          "bucket": "invalid",
+          "reason": "Prior only, no matched observations",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": -0.38888889
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00529101,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": -0.38888889
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00529101,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": 0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.01234568,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 2
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "wrong",
+          "calls": 1
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.05555556,
+            "switch": 0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.01234568,
+          "support": 5,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "wrong",
+          "calls": 2
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.03703704,
+            "switch": -0.03703704
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00411523,
+          "support": 8,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.11111111,
+            "switch": -0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.0308642,
+          "support": 2,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.11111111,
+            "switch": -0.11111111
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.0308642,
+          "support": 2,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "reason": "All public checks passed",
+          "result": "verified",
+          "calls": 1
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04761905,
+            "switch": -0.19047619
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00396825,
+          "support": 6,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.08333333,
+            "switch": -0.08333333
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.01851852,
+          "support": 3,
+          "bucket": "invalid",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04761905,
+            "switch": -0.19047619
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00396825,
+          "support": 6,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "abstain",
+          "scores": {
+            "abstain": 0.0,
+            "repair": -0.04166667,
+            "switch": -0.04166667
+          },
+          "feasible": [
+            "repair",
+            "switch",
+            "abstain"
+          ],
+          "value_of_pair": 0.00514403,
+          "support": 7,
+          "bucket": "mismatch",
+          "reason": "Posterior expected utility",
+          "result": "abstain",
+          "calls": 1
+        }
+      ]
+    }
+  },
+  "purchases": {
+    "budget_per_fold": 4,
+    "seeds": 20,
+    "means": {
+      "uniform": {
+        "verified": 2.0,
+        "wrong": 1.0,
+        "abstain": 21.0,
+        "calls": 24.3,
+        "purchased": 24.0
+      },
+      "fewest": {
+        "verified": 2.0,
+        "wrong": 1.05,
+        "abstain": 20.95,
+        "calls": 24.3,
+        "purchased": 24.0
+      },
+      "information": {
+        "verified": 2.0,
+        "wrong": 1.05,
+        "abstain": 20.95,
+        "calls": 24.2,
+        "purchased": 24.0
+      }
+    }
+  },
+  "cases": [
+    {
+      "task": "rental.available",
+      "question": "Return bike IDs with no rental active at time 5. The start is inclusive and end exclusive. A NULL end is ongoing. Include bikes never rented.",
+      "family": "rental",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "invalid"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT bike_id FROM bikes WHERE id NOT IN (SELECT bike_id FROM rentals WHERE IFNULL(ended, 5) >= 5)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT bike_id FROM bikes WHERE id NOT IN (SELECT bike_id FROM rentals WHERE ended IS NULL OR ended >= 5)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT bikes.id FROM bikes LEFT JOIN rentals ON bikes.id = rentals.bike_id AND (rentals.started <= 5 AND (rentals.ended > 5 OR rentals.ended IS NULL)) GROUP BY bikes.id HAVING COUNT(*) = 0 ORDER BY bikes.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "rental.available",
+      "question": "Return bike IDs with no rental active at time 5. The start is inclusive and end exclusive. A NULL end is ongoing. Include bikes never rented.",
+      "family": "rental",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT id FROM bikes WHERE id NOT IN (SELECT bike_id FROM rentals WHERE started <= 5 AND (ended > 5 OR ended IS NULL)) ORDER BY id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT id FROM bikes WHERE id NOT IN (SELECT bike_id FROM rentals WHERE started <= 5 AND (ended > 5 OR ended IS NULL)) ORDER BY id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT DISTINCT id FROM bikes WHERE id NOT IN (SELECT bike_id FROM rentals WHERE started <= 5 AND (ended > 5 OR ended IS NULL)) ORDER BY id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "rental.overlap",
+      "question": "Return bike IDs with two distinct rental rows overlapping in time. Equal duplicate rows are distinct rentals. Start is inclusive, end exclusive, and NULL end means ongoing.",
+      "family": "rental",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "invalid"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT bike_id FROM rentals WHERE ended IS NOT NULL AND (SELECT COUNT(*) FROM rentals WHERE bike_id = rentals.bike_id AND started <= rentals.ended AND ended > started) > 1 ORDER BY bike_id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT bike_id FROM rentals WHERE ended IS NOT NULL AND (SELECT COUNT(*) FROM rentals WHERE bike_id = rentals.bike_id AND started <= ended AND ended > started) > 1 ORDER BY bike_id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT bike_id FROM rentals WHERE ended IS NOT NULL AND EXISTS (SELECT 1 FROM rentals r2 WHERE r2.bike_id = rentals.bike_id AND r2.started <= rentals.ended AND r2.ended > rentals.started AND r2.rowid != rentals.rowid) ORDER BY bike_id ASC",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                3,
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                1
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "rental.overlap",
+      "question": "Return bike IDs with two distinct rental rows overlapping in time. Equal duplicate rows are distinct rentals. Start is inclusive, end exclusive, and NULL end means ongoing.",
+      "family": "rental",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT DISTINCT b1.id FROM bikes b1 JOIN rentals r1 ON b1.id = r1.bike_id JOIN rentals r2 ON b1.id = r2.bike_id WHERE r1.bike_id = r2.bike_id AND r1.bike_id = r2.bike_id AND r1.started < r2.ended AND r2.started < r1.ended ORDER BY b1.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                3,
+                4
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                4,
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT DISTINCT b1.id FROM bikes b1 JOIN rentals r1 ON b1.id = r1.bike_id JOIN rentals r2 ON b1.id = r2.bike_id WHERE r1.started < r2.ended AND r2.started < r1.ended AND r1.started < r2.ended AND r1.bike_id = r2.bike_id AND r1.id != r2.id ORDER BY b1.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT DISTINCT b1.id FROM bikes b1 JOIN rentals r1 ON b1.id = r1.bike_id JOIN rentals r2 ON b1.id = r2.bike_id WHERE r1.bike_id = r2.bike_id AND r1.started < r2.ended AND r2.started < r1.ended ORDER BY b1.id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                3,
+                4
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                4,
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "shop.net",
+      "question": "Return order IDs whose total payments exceed total refunds. Include duplicates in each total. A missing total is zero.",
+      "family": "shop",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "passed"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT o.id FROM orders o LEFT JOIN (SELECT order_id, SUM(amount) AS total_payments FROM payments GROUP BY order_id) p ON o.id = p.order_id LEFT JOIN (SELECT order_id, SUM(amount) AS total_refunds FROM refunds GROUP BY order_id) r ON o.id = r.order_id WHERE IFNULL(p.total_payments, 0) > IFNULL(r.total_refunds, 0)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                4
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 48,
+          "result": "verified"
+        },
+        "repair": {
+          "sql": "SELECT o.id FROM orders o LEFT JOIN (SELECT order_id, SUM(amount) AS total_payments FROM payments GROUP BY order_id) p ON o.id = p.order_id LEFT JOIN (SELECT order_id, SUM(amount) AS total_refunds FROM refunds GROUP BY order_id) r ON o.id = r.order_id WHERE COALESCE(p.total_payments, 0) > COALESCE(r.total_refunds, 0)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                4
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 48,
+          "result": "verified"
+        },
+        "switch": {
+          "sql": "SELECT o.id FROM orders o LEFT JOIN (SELECT order_id, SUM(amount) AS total_payments FROM payments GROUP BY order_id) p ON o.id = p.order_id LEFT JOIN (SELECT order_id, SUM(amount) AS total_refunds FROM refunds GROUP BY order_id) r ON o.id = r.order_id WHERE IFNULL(p.total_payments, 0) > IFNULL(r.total_refunds, 0)",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                4
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 48,
+          "result": "verified"
+        }
+      }
+    },
+    {
+      "task": "shop.net",
+      "question": "Return order IDs whose total payments exceed total refunds. Include duplicates in each total. A missing total is zero.",
+      "family": "shop",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT o.id FROM orders o LEFT JOIN payments p ON o.id = p.order_id LEFT JOIN refunds r ON o.id = r.order_id GROUP BY o.id HAVING SUM(CASE WHEN p.order_id IS NOT NULL THEN p.amount ELSE 0 END) > SUM(CASE WHEN r.order_id IS NOT NULL THEN r.amount ELSE 0 END) ORDER BY o.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2,
+                4
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                4
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT o.id FROM orders o LEFT JOIN payments p ON o.id = p.order_id LEFT JOIN refunds r ON o.id = r.order_id GROUP BY o.id HAVING SUM(CASE WHEN p.order_id IS NOT NULL THEN p.amount ELSE 0 END) > SUM(CASE WHEN r.order_id IS NOT NULL THEN r.amount ELSE 0 END) ORDER BY o.id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2,
+                4
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                4
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT o.id FROM orders o LEFT JOIN payments p ON o.id = p.order_id LEFT JOIN refunds r ON o.id = r.order_id GROUP BY o.id HAVING SUM(CASE WHEN p.order_id IS NOT NULL THEN p.amount ELSE 0 END) > SUM(CASE WHEN r.order_id IS NOT NULL THEN r.amount ELSE 0 END) ORDER BY o.id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2,
+                4
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                4
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "shop.balanced",
+      "question": "Return order IDs that have a payment and whose total payments exactly equal total refunds. Include repeated rows. Missing refunds sum to zero.",
+      "family": "shop",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT orders.id FROM orders JOIN payments ON orders.id = payments.order_id JOIN refunds ON orders.id = refunds.order_id GROUP BY orders.id HAVING SUM(COALESCE(payments.amount, 0)) = SUM(COALESCE(refunds.amount, 0))",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT orders.id FROM orders JOIN payments ON orders.id = payments.order_id JOIN refunds ON orders.id = refunds.order_id GROUP BY orders.id HAVING SUM(COALESCE(payments.amount, 0)) = SUM(COALESCE(refunds.amount, 0))",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT orders.id FROM orders JOIN payments ON orders.id = payments.order_id JOIN refunds ON orders.id = refunds.order_id GROUP BY orders.id HAVING SUM(payments.amount) = SUM(refunds.amount)",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "shop.balanced",
+      "question": "Return order IDs that have a payment and whose total payments exactly equal total refunds. Include repeated rows. Missing refunds sum to zero.",
+      "family": "shop",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT orders.id FROM orders JOIN payments ON orders.id = payments.order_id LEFT JOIN refunds ON orders.id = refunds.order_id GROUP BY orders.id HAVING SUM(payments.amount) = COALESCE(SUM(refunds.amount), 0) ORDER BY orders.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT orders.id FROM orders JOIN payments ON orders.id = payments.order_id LEFT JOIN refunds ON orders.id = refunds.order_id GROUP BY orders.id HAVING SUM(payments.amount) = COALESCE(SUM(refunds.amount), 0) ORDER BY orders.id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT orders.id FROM orders JOIN payments ON orders.id = payments.order_id LEFT JOIN refunds ON orders.id = refunds.order_id GROUP BY orders.id HAVING SUM(payments.amount) = COALESCE(SUM(refunds.amount), 0) ORDER BY orders.id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "support.latest",
+      "question": "Return ticket IDs whose most recent update has closed=1. Higher seq means more recent. Ignore tickets without updates.",
+      "family": "support",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "invalid"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT ticket_id FROM updates WHERE closed = 1 ORDER BY seq DESC LIMIT 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT DISTINCT ticket_id FROM updates WHERE closed = 1 AND ticket_id IN (SELECT ticket_id FROM updates WHERE closed = 1 ORDER BY seq DESC LIMIT 1)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT ticket_id FROM (SELECT ticket_id, MAX(seq) AS max_seq FROM updates GROUP BY ticket_id) WHERE closed = 1 ORDER BY ticket_id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "support.latest",
+      "question": "Return ticket IDs whose most recent update has closed=1. Higher seq means more recent. Ignore tickets without updates.",
+      "family": "support",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT DISTINCT ticket_id FROM updates GROUP BY ticket_id HAVING MAX(seq) = (SELECT MAX(seq) FROM updates WHERE ticket_id = updates.ticket_id) AND closed = 1 ORDER BY ticket_id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT ticket_id FROM updates WHERE closed = 1 AND seq = (SELECT MAX(seq) FROM updates WHERE ticket_id = updates.ticket_id) ORDER BY ticket_id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT DISTINCT ticket_id FROM updates WHERE closed = 1 AND seq = (SELECT MAX(seq) FROM updates WHERE ticket_id = updates.ticket_id) ORDER BY ticket_id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "support.reopened",
+      "question": "Return ticket IDs with a closed=1 update immediately followed by a closed=0 update in that ticket's own sequence order, even if closed again later.",
+      "family": "support",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT ticket_id FROM updates WHERE closed = 1 AND seq = (SELECT MIN(seq) FROM updates WHERE ticket_id = updates.ticket_id AND closed = 1) AND EXISTS(SELECT 1 FROM updates WHERE ticket_id = updates.ticket_id AND seq > updates.seq AND closed = 0)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT DISTINCT ticket_id FROM updates WHERE closed = 1 AND seq = (SELECT MIN(seq) FROM updates WHERE ticket_id = updates.ticket_id AND closed = 1) AND NOT EXISTS(SELECT 1 FROM updates WHERE ticket_id = updates.ticket_id AND seq > updates.seq AND closed = 1)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT ticket_id FROM updates WHERE closed = 1 AND seq = (SELECT MIN(seq) FROM updates WHERE ticket_id = updates.ticket_id AND closed = 1) AND EXISTS(SELECT 1 FROM updates WHERE ticket_id = updates.ticket_id AND seq > updates.seq AND closed = 0 AND seq = (SELECT MIN(seq) FROM updates WHERE ticket_id = updates.ticket_id AND closed = 0 AND seq > updates.seq))",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "support.reopened",
+      "question": "Return ticket IDs with a closed=1 update immediately followed by a closed=0 update in that ticket's own sequence order, even if closed again later.",
+      "family": "support",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT DISTINCT t1.ticket_id FROM updates t1 JOIN updates t2 ON t1.ticket_id = t2.ticket_id AND t1.seq = t2.seq - 1 WHERE t1.closed = 1 AND t2.closed = 0 ORDER BY t1.ticket_id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT DISTINCT t1.ticket_id FROM updates t1 JOIN updates t2 ON t1.ticket_id = t2.ticket_id AND t1.seq = t2.seq - 1 WHERE t1.closed = 1 AND t2.closed = 0 ORDER BY t1.ticket_id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT DISTINCT t1.ticket_id FROM updates t1 JOIN updates t2 ON t1.ticket_id = t2.ticket_id AND t1.seq = t2.seq - 1 WHERE t1.closed = 1 AND t2.closed = 0 ORDER BY t1.ticket_id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "graph.two",
+      "question": "Return city IDs reachable from city 1 by a two-edge directed path but not by a direct edge. Exclude city 1. Only registered cities may occur on a path.",
+      "family": "graph",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT dst FROM routes WHERE src = 1 AND dst NOT IN (SELECT dst FROM routes WHERE src = dst) AND src != dst AND dst != 1 UNION SELECT src FROM routes WHERE src = 1 AND src NOT IN (SELECT src FROM routes WHERE dst = src) AND src != dst AND dst != 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                4
+              ],
+              "observed": [
+                1,
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT dst FROM routes WHERE src = 1 AND dst NOT IN (SELECT dst FROM routes WHERE src = dst) AND src != dst AND dst != 1 UNION SELECT src FROM routes WHERE src = 1 AND src NOT IN (SELECT src FROM routes WHERE dst = src) AND src != dst AND dst != 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                4
+              ],
+              "observed": [
+                1,
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [
+                4
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT dst FROM routes WHERE src = 1 AND dst NOT IN (SELECT dst FROM routes WHERE src = dst) AND dst != 1 UNION SELECT src FROM routes WHERE dst = 1 AND src NOT IN (SELECT src FROM routes WHERE dst = src) AND src != 1 ORDER BY 1",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                3
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [
+                3,
+                4,
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "graph.two",
+      "question": "Return city IDs reachable from city 1 by a two-edge directed path but not by a direct edge. Exclude city 1. Only registered cities may occur on a path.",
+      "family": "graph",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT DISTINCT dst FROM routes WHERE src = (SELECT id FROM cities WHERE id = 1) AND dst IN (SELECT dst FROM routes WHERE src IN (SELECT id FROM cities WHERE id = 1)) EXCEPT SELECT dst FROM routes WHERE src = (SELECT id FROM cities WHERE id = 1) ORDER BY 1;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT DISTINCT dst FROM routes WHERE src = (SELECT id FROM cities WHERE id = 1) AND dst NOT IN (SELECT dst FROM routes WHERE src = (SELECT id FROM cities WHERE id = 1)) ORDER BY 1;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT DISTINCT dst FROM routes WHERE src = (SELECT id FROM cities WHERE id = 1) AND dst IN (SELECT dst FROM routes WHERE src IN (SELECT id FROM cities WHERE id = 1)) EXCEPT SELECT dst FROM routes WHERE src = (SELECT id FROM cities WHERE id = 1) ORDER BY dst",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "graph.oneway",
+      "question": "Return city IDs with at least one outgoing edge to another registered city for which the reverse edge is absent. Ignore self loops and NULL endpoints.",
+      "family": "graph",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT src FROM routes WHERE NOT EXISTS(SELECT 1 FROM routes AS r2 WHERE r2.dst = routes.src AND r2.src = routes.dst) AND src != routes.dst",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                1
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "observed": [
+                2,
+                2,
+                5,
+                2,
+                1,
+                2,
+                3,
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT src FROM routes WHERE NOT EXISTS(SELECT 1 FROM routes AS r2 WHERE r2.dst = routes.src AND r2.src = routes.src) AND src != routes.dst",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                2,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "observed": [
+                1,
+                1,
+                3,
+                3,
+                1
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "observed": [
+                5,
+                4,
+                3,
+                4,
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT src FROM routes WHERE src != dst AND NOT EXISTS (SELECT 1 FROM routes AS r2 WHERE r2.dst = routes.src AND r2.src = routes.dst) GROUP BY src HAVING COUNT(*) > 0",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "observed": [
+                1,
+                2,
+                3
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 48,
+          "result": "verified"
+        }
+      }
+    },
+    {
+      "task": "graph.oneway",
+      "question": "Return city IDs with at least one outgoing edge to another registered city for which the reverse edge is absent. Ignore self loops and NULL endpoints.",
+      "family": "graph",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT src FROM routes WHERE src IS NOT NULL AND dst IS NOT NULL AND src != dst GROUP BY src HAVING COUNT(*) > COUNT((SELECT 1 FROM routes WHERE src = dst AND dst = src))",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT src FROM routes WHERE src IS NOT NULL AND dst IS NOT NULL AND src != dst GROUP BY src HAVING COUNT(*) > COUNT((SELECT 1 FROM routes WHERE src = dst AND dst = src))",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT src FROM routes WHERE src IS NOT NULL AND dst IS NOT NULL AND src != dst GROUP BY src HAVING COUNT(*) > (SELECT COUNT(*) FROM routes WHERE src = dst AND dst = src)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "course.all",
+      "question": "Return learner IDs who earned every required skill. Extra skills are allowed. When nothing is required, include all learners.",
+      "family": "course",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT DISTINCT learner_id FROM earned WHERE learner_id IN (SELECT learner_id FROM learners) AND skill IN (SELECT skill FROM required) ORDER BY learner_id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                2,
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                1,
+                2,
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT DISTINCT learner_id FROM earned e JOIN required r ON e.skill = r.skill WHERE e.learner_id IN (SELECT learner_id FROM learners) GROUP BY learner_id HAVING COUNT(*) = (SELECT COUNT(*) FROM required) ORDER BY learner_id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                1,
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT learner_id FROM earned GROUP BY learner_id HAVING COUNT(DISTINCT skill) = (SELECT COUNT(*) FROM required) ORDER BY learner_id ASC",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                2,
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "course.all",
+      "question": "Return learner IDs who earned every required skill. Extra skills are allowed. When nothing is required, include all learners.",
+      "family": "course",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "passed"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT learners.id FROM learners WHERE NOT EXISTS (SELECT 1 FROM required WHERE NOT EXISTS (SELECT 1 FROM earned WHERE earned.learner_id = learners.id AND earned.skill = required.skill))",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 48,
+          "result": "verified"
+        },
+        "repair": {
+          "sql": "SELECT learners.id FROM learners WHERE NOT EXISTS (SELECT 1 FROM required WHERE NOT EXISTS (SELECT 1 FROM earned WHERE earned.learner_id = learners.id AND earned.skill = required.skill)) ORDER BY learners.id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 48,
+          "result": "verified"
+        },
+        "switch": {
+          "sql": "SELECT learners.id FROM learners LEFT JOIN earned ON learners.id = earned.learner_id LEFT JOIN required ON earned.skill = required.skill WHERE earned.id IS NOT NULL",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "course.one",
+      "question": "Return learner IDs missing exactly one required skill. Extra skills, duplicate rows and NULL skills do not count.",
+      "family": "course",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "invalid"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT learner_id FROM earned JOIN required ON earned.skill = required.skill GROUP BY learner_id HAVING COUNT(required.skill) = 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT learner_id FROM earned JOIN required ON earned.skill = required.skill WHERE learner_id IN (SELECT learner_id FROM earned GROUP BY learner_id HAVING COUNT(skill) = 1) AND NOT EXISTS (SELECT * FROM earned e2 WHERE e2.learner_id = earned.learner_id AND e2.skill IS NOT NULL AND e2.skill != required.skill) GROUP BY learner_id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT learner_id FROM earned JOIN required ON earned.skill = required.skill GROUP BY learner_id HAVING COUNT(required.skill) = 1",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "course.one",
+      "question": "Return learner IDs missing exactly one required skill. Extra skills, duplicate rows and NULL skills do not count.",
+      "family": "course",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "invalid"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT learner_id FROM earned GROUP BY learner_id HAVING COUNT(DISTINCT skill) = 1",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                2
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT learner_id FROM earned GROUP BY learner_id HAVING COUNT(DISTINCT skill) = 1",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                2
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT learner_id FROM earned WHERE skill IS NOT NULL GROUP BY learner_id, skill HAVING COUNT(skill) = 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [],
+              "observed": [
+                5
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "inventory.second",
+      "question": "Return item IDs tied for second-highest distinct non-NULL stock within their own category. Omit categories with fewer than two distinct known stock values.",
+      "family": "inventory",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT items.id FROM items WHERE items.category IN (\n  SELECT items.category FROM items\n  WHERE stock IS NOT NULL\n  GROUP BY category\n  HAVING COUNT(DISTINCT stock) >= 2\n  ORDER BY MAX(stock) DESC\n  LIMIT 1 OFFSET 1\n) ORDER BY items.id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT items.id FROM items WHERE items.category IN (SELECT items.category FROM items WHERE stock IS NOT NULL GROUP BY category HAVING COUNT(DISTINCT stock) >= 2 ORDER BY MAX(stock) DESC LIMIT 1 OFFSET 1) ORDER BY items.id ASC",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT items.id FROM items WHERE items.category IN ( SELECT category FROM (SELECT category, MAX(stock) AS max_stock FROM items WHERE stock IS NOT NULL GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) AS sub ORDER BY max_stock DESC LIMIT 1 OFFSET 1 ) ORDER BY items.id ASC",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "inventory.second",
+      "question": "Return item IDs tied for second-highest distinct non-NULL stock within their own category. Omit categories with fewer than two distinct known stock values.",
+      "family": "inventory",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "passed"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT id FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) AND stock IN (SELECT MIN(stock) FROM (SELECT DISTINCT stock FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) ORDER BY stock DESC LIMIT 1 OFFSET 1))",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": [
+                3,
+                4
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 27,
+          "result": "wrong"
+        },
+        "repair": {
+          "sql": "SELECT id FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) AND stock IN (SELECT stock FROM (SELECT DISTINCT stock FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) ORDER BY stock DESC LIMIT 2) ORDER BY stock ASC)",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT id FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) AND stock = (SELECT MAX(stock) FROM (SELECT DISTINCT stock FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) ORDER BY stock DESC LIMIT 2 OFFSET 1)",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    },
+    {
+      "task": "inventory.high",
+      "question": "Return item IDs whose known stock is strictly greater than the average of the other known stock values in the same category. Omit items with no known peers.",
+      "family": "inventory",
+      "source": "qwen2:7b",
+      "bucket": [
+        "qwen2:7b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT items.id FROM items WHERE stock > (SELECT AVG(stock) FROM items WHERE category = items.category) AND category IN (SELECT category FROM items WHERE stock IS NOT NULL) GROUP BY items.category, items.id HAVING COUNT(*) > 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT items.id FROM items WHERE stock > (SELECT AVG(stock) FROM items WHERE category = items.category AND stock IS NOT NULL) AND category IN (SELECT DISTINCT category FROM items WHERE stock IS NOT NULL) GROUP BY items.category, items.id HAVING COUNT(*) > 1",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": [],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1
+              ],
+              "observed": [],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT items.id FROM items WHERE stock > (SELECT AVG(stock) FROM items WHERE category = items.category AND stock IS NOT NULL) AND stock IS NOT NULL ORDER BY id",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": [
+                1,
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "audits_passed": 19,
+          "result": "wrong"
+        }
+      }
+    },
+    {
+      "task": "inventory.high",
+      "question": "Return item IDs whose known stock is strictly greater than the average of the other known stock values in the same category. Omit items with no known peers.",
+      "family": "inventory",
+      "source": "qwen3:8b",
+      "bucket": [
+        "qwen3:8b",
+        "mismatch"
+      ],
+      "arms": {
+        "draft": {
+          "sql": "SELECT i1.id FROM items i1 JOIN items i2 ON i1.category = i2.category WHERE i1.stock > (SELECT AVG(i3.stock) FROM items i3 WHERE i3.category = i1.category AND i3.id != i1.id) ORDER BY i1.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1,
+                1
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": [
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "repair": {
+          "sql": "SELECT i1.id FROM items i1 JOIN items i2 ON i1.category = i2.category WHERE i1.stock > (SELECT AVG(i3.stock) FROM items i3 WHERE i3.category = i1.category AND i3.id != i1.id) GROUP BY i1.id HAVING COUNT(DISTINCT i3.id) > 1 ORDER BY i1.id;",
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1
+              ],
+              "observed": null,
+              "verdict": "invalid"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        },
+        "switch": {
+          "sql": "SELECT i1.id FROM items i1 JOIN items i2 ON i1.category = i2.category WHERE i1.stock > (SELECT AVG(i3.stock) FROM items i3 WHERE i3.category = i1.category AND i3.id != i1.id AND i3.stock IS NOT NULL) ORDER BY i1.id",
+          "model": "qwen2:7b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1,
+                1
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                2
+              ],
+              "observed": [
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1
+              ],
+              "observed": [
+                1,
+                1
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "audits_passed": null,
+          "result": "abstain"
+        }
+      }
+    }
+  ]
+}

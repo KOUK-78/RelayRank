@@ -1,0 +1,111 @@
+RelayRank | Week 1 | Worked verification
+Python 3.14.8 / SQLite 3.50.4 / Windows
+fastapi 0.147.0  uvicorn 0.54.0  pydantic 2.13.5  httpx 0.28.1
+
+python day1.py --calls 1
+List the IDs of students who never submitted assignment 3, including those with no submissions.
+Attempt 1 | qwen2:7b | replay
+SELECT students.id FROM students LEFT JOIN submissions ON students.id = submissions.student_id WHERE submissions.assignment_id != 3 OR submissions.student_id IS NULL ORDER BY students.id ASC
+  basic: pass
+  mixed: fail
+  nullable: pass
+  duplicates: fail
+ABSTAIN
+
+python day1.py --calls 2
+List the IDs of students who never submitted assignment 3, including those with no submissions.
+Attempt 1 | qwen2:7b | replay
+SELECT students.id FROM students LEFT JOIN submissions ON students.id = submissions.student_id WHERE submissions.assignment_id != 3 OR submissions.student_id IS NULL ORDER BY students.id ASC
+  basic: pass
+  mixed: fail
+  nullable: pass
+  duplicates: fail
+SWITCH
+Attempt 2 | qwen3:8b | replay
+SELECT students.id FROM students WHERE NOT EXISTS (SELECT 1 FROM submissions WHERE submissions.student_id = students.id AND submissions.assignment_id = 3) ORDER BY students.id ASC
+  basic: pass
+  mixed: pass
+  nullable: pass
+  duplicates: pass
+ACCEPT
+
+python practice.py --calls 1
+qwen2:7b {'basic': 'pass', 'mixed': 'fail', 'nullable': 'pass', 'duplicates': 'fail'}
+ABSTAIN
+
+python practice.py --calls 2
+qwen2:7b {'basic': 'pass', 'mixed': 'fail', 'nullable': 'pass', 'duplicates': 'fail'}
+SWITCH
+qwen3:8b {'basic': 'pass', 'mixed': 'pass', 'nullable': 'pass', 'duplicates': 'pass'}
+ACCEPT
+
+python -m unittest discover -v
+test_budgeted_reveals (test_bench.DecisionTests.test_budgeted_reveals) ... ok
+test_correlation_can_change_information_value (test_bench.DecisionTests.test_correlation_can_change_information_value) ... ok
+test_empty_risk (test_bench.DecisionTests.test_empty_risk) ... ok
+test_information_value (test_bench.DecisionTests.test_information_value) ... ok
+test_marginal_identity (test_bench.DecisionTests.test_marginal_identity) ... ok
+test_single_call (test_bench.DecisionTests.test_single_call) ... ok
+test_symmetric_no_data (test_bench.DecisionTests.test_symmetric_no_data) ... ok
+test_time_budget (test_bench.DecisionTests.test_time_budget) ... ok
+test_holdouts (test_bench.MatchedReplay.test_holdouts) ... ok
+test_replay_and_cost (test_bench.MatchedReplay.test_replay_and_cost) ... ok
+test_audit_reveals_bad_acceptance (test_bench.SQLQuality.test_audit_reveals_bad_acceptance) ... ok
+test_reference_agreement (test_bench.SQLQuality.test_reference_agreement) ... ok
+test_unsafe_and_malformed_rejected (test_bench.SQLQuality.test_unsafe_and_malformed_rejected) ... ok
+test_action_changes_with_cost (test_day1.Lesson.test_action_changes_with_cost) ... ok
+test_missing_is_not_a_tie (test_day1.Lesson.test_missing_is_not_a_tie) ... ok
+test_never_fit_on_same_task (test_day1.Lesson.test_never_fit_on_same_task) ... ok
+test_one_call (test_day1.Lesson.test_one_call) ... ok
+test_pilot (test_day1.Lesson.test_pilot) ... ok
+test_public_sql (test_day1.Lesson.test_public_sql) ... ok
+test_two_calls (test_day1.Lesson.test_two_calls) ... ok
+test_worked_example (test_day1.Lesson.test_worked_example) ... ok
+test_wrong_accepted_tracked_separately (test_day1.Lesson.test_wrong_accepted_tracked_separately) ... ok
+test_all_profiles (test_relay.CoreTests.test_all_profiles) ... ok
+test_control_and_boundaries (test_relay.CoreTests.test_control_and_boundaries) ... ok
+test_deadline_and_queue_cancel (test_relay.CoreTests.test_deadline_and_queue_cancel) ... ok
+test_http (test_relay.CoreTests.test_http) ... ok
+test_pair_fallback (test_relay.CoreTests.test_pair_fallback) ... ok
+test_queue_and_disabled_model (test_relay.CoreTests.test_queue_and_disabled_model) ... ok
+test_recovery (test_relay.CoreTests.test_recovery) ... ok
+test_api (test_release.Serving.test_api) ... ok
+test_cli_matches_research (test_release.Serving.test_cli_matches_research) ... ok
+test_diagnostic_cases (test_release.Serving.test_diagnostic_cases) ... ok
+test_heldout_not_graded (test_release.Serving.test_heldout_not_graded) ... ok
+test_mock_generation (test_release.Serving.test_mock_generation) ... ok
+test_new_reference_checks (test_release.Serving.test_new_reference_checks) ... ok
+test_stress_withholds_sql (test_release.Serving.test_stress_withholds_sql) ... ok
+test_cancel_is_exclusive_and_discards_output (test_studio.Studio.test_cancel_is_exclusive_and_discards_output) ... ok
+test_gpu_optional_and_float_temperature (test_studio.Studio.test_gpu_optional_and_float_temperature) ... ok
+test_one_attempt_and_strict_gate (test_studio.Studio.test_one_attempt_and_strict_gate) ... ok
+test_request_boundaries (test_studio.Studio.test_request_boundaries) ... ok
+test_saved_episode_survives_restart (test_studio.Studio.test_saved_episode_survives_restart) ... ok
+test_two_attempt_trace (test_studio.Studio.test_two_attempt_trace) ... ok
+test_workshop_and_video (test_studio.Studio.test_workshop_and_video) ... ok
+test_budget (test_week1.FailClosed.test_budget) ... ok
+test_incomplete_evidence (test_week1.FailClosed.test_incomplete_evidence) ... ok
+test_no_zero_call_attempt (test_week1.FailClosed.test_no_zero_call_attempt) ... ok
+test_practice_matches_day1 (test_week1.FailClosed.test_practice_matches_day1) ... ok
+test_sql_and_counts (test_week1.FailClosed.test_sql_and_counts) ... ok
+test_three_college_answers (test_week1.FailClosed.test_three_college_answers) ... ok
+test_timed_out_live_draft (test_week1.FailClosed.test_timed_out_live_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.963s
+
+OK
+
+python mastery.py
+test_empty (__main__.Practical.test_empty) ... ok
+test_error (__main__.Practical.test_error) ... ok
+test_fail (__main__.Practical.test_fail) ... ok
+test_incomplete (__main__.Practical.test_incomplete) ... ok
+test_last_chance (__main__.Practical.test_last_chance) ... ok
+test_limit (__main__.Practical.test_limit) ... ok
+test_pass (__main__.Practical.test_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

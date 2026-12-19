@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RelayRank • SQL playground</title>
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/studio.css">
+<script type="module" src="/assets/app.js"></script>
+</head><body>
+<a href="#content" class="skip">Skip to workspace</a>
+<aside>
+<a href="#play" id="brand"><img alt="" src="/assets/mark.svg">RelayRank</a>
+<nav aria-label="Main"><small>Workspace</small>
+<a href="#play" data-icon="flow">Playground</a><a href="#history" data-icon="clock">Run history</a><a href="#bench" data-icon="chart">Benchmarks</a>
+<small>Learn</small><a href="#week" data-icon="book">Week 1</a><a href="#quiz" data-icon="list">Mastery test</a>
+</nav>
+<div id="gpu"><div class="flex"><span data-icon="chip">GPU monitor</span><span class="dot" id="gpuDot"></span></div>
+<p id="device">Reading device…</p>
+<div class="flex"><strong id="load">—</strong><span id="temp">—</span></div>
+<svg id="spark" viewBox="0 0 200 45" role="img" aria-label="Recent GPU utilization"><path class="grid" d="M0 1H200M0 22H200M0 44H200"/><path id="fill"/><path id="line"/></svg>
+<div class="flex"><span>VRAM</span><span id="ram">—</span></div>
+<meter id="memory" min="0" max="100" value="0" aria-label="GPU memory usage"></meter>
+</div>
+<div class="local"><span class="dot" id="serverDot"></span><span id="serverLabel">Connecting</span><span class="version">v3.0</span></div>
+</aside>
+<main id="content">
+<header><div class="crumb"><span data-icon="layers">RelayRank</span><b>/</b><span id="crumb">Playground</span></div>
+<div class="tools"><span class="mobileGPU" id="mini">GPU —</span><button class="bare" id="gpuView" data-icon="pulse">System</button><button class="bare" id="help" data-icon="help">Guide</button></div></header>
+<div class="wrap">
+<div class="alert" id="alert" role="alert" hidden></div>
+<section id="play">
+<div class="title"><div><h1>SQL playground</h1><p>Inspect a model’s first answer, routing decision and final checks.</p></div>
+<div class="segment" id="mode"><button data-mode="replay" aria-pressed="true" data-icon="history">Replay</button><button data-mode="live" aria-pressed="false" data-icon="bolt">Live</button></div></div>
+<div class="layout">
+<form id="settings" class="box">
+<div class="bar"><h2 data-icon="tune">Run settings</h2><button class="link" id="reset" type="button">Reset</button></div>
+<fieldset id="config">
+<label for="task">SQL task</label><select id="task" name="task"></select>
+<p id="prompt"></p><button class="link" id="schema" type="button" data-icon="database">View schema</button>
+<label for="first">Starting model</label><select id="first" name="first"></select>
+<label for="policy">Routing policy</label><select id="policy" name="policy"></select>
+<p id="hint"></p>
+<div class="flex cap"><label for="calls">Call limit</label><select name="calls" id="calls"><option value="1">1 call</option><option value="2" selected>2 calls</option></select></div>
+<label class="switch">Strict verification<input id="strict" type="checkbox" name="strict" checked><span></span></label>
+<details id="more"><summary>Advanced settings</summary>
+<div class="pairs">
+<label>Deadline (s)<input name="deadline_s" type="number" required min="1" max="600" value="420"></label>
+<label>Error penalty<input name="harm" type="number" required min="0" max="100" step="any" value="2"></label>
+<label>Repair time (s)<input name="repair_s" type="number" required min="0" max="600" step="any" value="0"></label>
+<label>Switch time (s)<input name="switch_s" type="number" required min="0" max="600" step="any" value="0"></label>
+<label>Time cost / s<input name="price" type="number" required min="0" max="100" step="any" value="0"></label>
+</div><p class="muted">Times are estimates for feasibility. The two utility policies use the penalty and time cost.</p></details>
+</fieldset>
+<div class="foot"><button class="primary" id="submit" type="submit"><span data-icon="play" id="runText">Run replay</span><kbd>Ctrl ↵</kbd></button>
+<button id="cancel" type="button" hidden>Cancel run</button><p id="runHint"></p></div>
+</form>
+<div class="outputs">
+<div class="box">
+<div class="bar"><h2 data-icon="flow">Decision path</h2><span id="status" class="badge">Ready</span></div>
+<div id="path"></div><div id="rationale" aria-live="polite"></div>
+<div id="metrics"></div>
+</div>
+<div id="answer" class="box">
+<div class="bar"><h2 data-icon="code">Run output</h2><button class="bare" id="export" data-icon="download" disabled>Export</button></div>
+<div class="sub" id="sub"><button data-show="sql" aria-pressed="true">SQL</button><button data-show="checks" aria-pressed="false">Checks</button><button data-show="events" aria-pressed="false">Event log</button></div>
+<div id="results"></div>
+</div></div></div>
+</section>
+<section id="history" hidden><div class="title"><div><h1>Run history</h1><p>Reopen your last 100 local runs. Select a row to inspect its trace.</p></div><button id="refresh" data-icon="history">Refresh</button></div>
+<div class="box"><div class="bar"><h2>Local episodes</h2><select id="filter" aria-label="Mode filter"><option value="all">All modes</option><option value="live">Live</option><option value="replay">Replay</option></select></div><div class="scroll" id="historyList"></div></div></section>
+<section id="bench" hidden><div class="title"><div><h1>Benchmarks</h1><p>Compare seven routing policies on 24 recorded starts across six schemas.</p></div><label class="switch">Strict verification<input type="checkbox" id="benchGate" checked><span></span></label></div><div id="benchView"></div></section>
+<section id="week" hidden><div class="title"><div><h1>Week 1</h1><p>Follow the seven worked exercises and check the evidence behind each result.</p></div><a class="action" href="#quiz">Take mastery test</a></div>
+<div class="two"><div class="box"><div class="bar"><h2>Two-minute walkthrough</h2></div><video controls playsinline preload="metadata" src="/assets/walkthrough.mp4" aria-label="SQL routing walkthrough"></video><div class="pad"><details><summary>Read the transcript</summary><div id="transcript"></div></details></div></div><div id="lessons"></div></div><div id="worked"></div></section>
+<section id="quiz" hidden><div class="title"><div><h1>Mastery test</h1><p>Answer all ten questions. Aim for 8/10 before trying the coding exercise independently.</p></div></div>
+<form id="quizForm"></form></section>
+</div></main>
+<dialog id="dialog"><div class="bar"><h2 id="dialogTitle"></h2><button class="bare" id="close" aria-label="Close dialog" data-icon="x"></button></div><div class="pad" id="dialogBody"></div></dialog>
+</body></html>

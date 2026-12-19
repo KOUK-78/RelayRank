@@ -1,4 +1,6 @@
-# RelayRank v2 | Start here
+# RelayRank research tools
+
+Start with [WEEK1.md](WEEK1.md) for the interactive Studio, the worked exercises and verification log. The commands below run the earlier CLI, study and authenticated API separately.
 
 Open RelayRank_Lab.html in a browser for a standalone replay explorer, quiz, 30-day roadmap and study notes. Open RelayRank_Lesson.html for the original college SQL lesson. The lab embeds a snapshot of the experiment. The Python programs rerun the SQLite checks for the recorded candidates. No online service or GPU is needed for replay.
 
@@ -23,7 +25,7 @@ The original study compares eight policies across six held-out families. The fol
 
 ## Your mastery test
 
-Take the closed-book quiz in the lab. Then implement next_action in mastery.py without looking at solution_day1.py. Run `python mastery.py`. The exercise intentionally starts incomplete and is excluded from software regression discovery. The reference implementation can be checked separately with `python solution_day1.py`. Require 8/10 on the quiz and 7/7 on the practical. A score on the quiz without the coding results is provisional.
+Take the quiz under Mastery test. The worked implementation in mastery.py already passes its seven checks. For independent practice rebuild next_action in a copy of that file, then run your copy directly with Python. The targets are 8/10 on the quiz and 7/7 on the practical.
 
 ## API and full tests
 

@@ -46,7 +46,8 @@ def training_for(held_out):
 
 
 def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
-        repair_s=0., switch_s=0., port=None, deadline_s=300., strict=False):
+        repair_s=0., switch_s=0., port=None, deadline_s=300., strict=False,
+        observe=None, cancelled=None):
     if (task not in QUESTIONS or first not in MODELS or policy not in OPTIONS or calls not in (1,2)
         or not 0<deadline_s<=600 or not all(0<=n<=1e6 for n in (price,harm,repair_s,switch_s))):
         raise ValueError("Invalid request")
@@ -54,7 +55,13 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
     trace=[]
     out={"task":task,"question":QUESTIONS[task],"source":first,"policy":policy,
          "mode":"replay" if port is None else "live","trace":trace,"answer":None,"state":"abstain"}
+    def emit(kind,**payload):
+        if cancelled and cancelled():
+            raise InterruptedError("Cancelled")
+        if observe:
+            observe(kind,payload)
     def ask(model,text,example=False):
+        emit("generate",model=model,attempt=len(trace)+1)
         if len(trace)>=calls or time.monotonic()>=deadline:
             raise TimeoutError
         if port is None:
@@ -62,8 +69,11 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
         else:
             raw=generate(port,model,text,deadline-time.monotonic())
         sql=raw["sql"]
+        emit("candidate",model=model,sql=sql,attempt=len(trace)+1,
+             tokens=raw.get("output_tokens"),generation_ms=raw.get("wall_ms"),load_ms=raw.get("load_ms"))
         tests=public(task,sql)
         trace.append({"model":model,"checks":tests,"candidate":sql})
+        emit("checks",model=model,checks=tests,attempt=len(trace))
         if time.monotonic()>=deadline:
             raise TimeoutError
         return sql,tests
@@ -81,10 +91,14 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
             target=first if info["action"]=="repair" else next(m for m in MODELS if m!=first)
             if use_example:
                 info["reason"]="Qwen3 with one public counterexample"
+            emit("decision",**info)
             sql,tests=ask(target,build(task,sql) if use_example else message(task,sql),use_example)
+        else:
+            emit("decision",**info)
         if info["action"]!="abstain" and len(tests)==4 and all(r["verdict"]=="pass" for r in tests):
             if strict:
                 out["gate"]=stress(task,sql)
+                emit("gate",**out["gate"])
                 if not out["gate"]["passed"]:
                     out["reason"]="Extra verification failed"
                     return out

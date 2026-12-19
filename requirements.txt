@@ -1,4 +1,4 @@
-# Only needed for the optional HTTP API. Core CLI uses Python's standard library.
+# Studio, HTTP API and full test suite. Core CLI uses Python's standard library.
 fastapi==0.147.0
 uvicorn==0.54.0
 pydantic==2.13.5

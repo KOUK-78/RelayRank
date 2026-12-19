@@ -1,0 +1,27 @@
+{
+  "draft_fingerprints": {
+    "finished": "ae78008f1653035ff083a475a7464f61a5d9e87ca7c7c833e31b336837330755",
+    "overdue": "91df896e26a68f2ab346d518ae0f74b0893e755a24b64e371d9486c5e2e1a9ea"
+  },
+  "models": {
+    "qwen2:7b": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+    "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+  },
+  "options": {
+    "num_ctx": 2048,
+    "num_predict": 160,
+    "seed": 42,
+    "temperature": 0
+  },
+  "reference_checks": 120,
+  "sha256_lf": {
+    "PROTOCOL.md": "fdd9e041b3227240c6b355af1150f8a1408ddcac1c38e385b0da42880ac04183",
+    "diagnostic_records.jsonl": "6b6b154b8767f9f3cb229c66d7b6a790575f64a64765ca78dd453eb398027203",
+    "holdout.py": "15226e126e5024d6289cf6f836d2af8da4fbf62e8d6a8bc6a8b127540859c9d4",
+    "models.py": "0bf1d844a8bfbd5406b5631e67154abdb6fb2e9d2aa89e609fb839568501b811",
+    "relay_smoke.py": "27077c54f201707a30d0e070aff2c0554f392e7adbbd38630e77fe0a23901ec7",
+    "routing_records.jsonl": "e883d5c9d25afba9b63af4f5dde8f4cf7aad92b9fb07dfe9869aee568f14c49e",
+    "smoke_results.jsonl": "447e0e6718d73b8e1a2867a3b1261430d6d4573354007059d0f4ccb45dbaa509",
+    "verify_sql.py": "f5e0f4563eef7780af0d316a5da13a738a275cd17ca15748f10794c08b3cb49c"
+  }
+}

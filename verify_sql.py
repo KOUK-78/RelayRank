@@ -100,6 +100,11 @@ def expected(task, data):
 
 
 def run_sql(family, data, sql):
+    return execute_fixture(SCHEMAS[family], data, sql)
+
+
+def execute_fixture(schema, data, sql):
+    """The schema and rows come only from locally defined synthetic fixtures."""
     if not isinstance(sql,str) or len(sql)>2048 or not re.match(r"^\s*SELECT\b",sql,re.I):
         return None
     def authorize(code,a,b,*unused):
@@ -108,7 +113,7 @@ def run_sql(family, data, sql):
               code==sqlite3.SQLITE_FUNCTION and (b or "").lower() in ALLOW)
         return sqlite3.SQLITE_OK if ok else sqlite3.SQLITE_DENY
     with closing(sqlite3.connect(":memory:")) as db:
-        db.executescript(SCHEMAS[family])
+        db.executescript(schema)
         for name, entries in data.items():
             if entries:
                 placeholders=",".join("?" for _ in entries[0])

@@ -1,6 +1,49 @@
 # RelayRank Studio
 
-**[Start here for Week 1](WEEK1.md)**. On Windows, double-click Start_RelayRank.cmd after installing requirements.txt. The Studio opens on your computer with saved model responses. Live inference requires locally installed Ollama models.
+Decide whether to spend another model call on a failed SQL draft. RelayRank runs local checks, ranks available corrections, and withholds candidates that fail the release tests. You can inspect the proposed query, the expected rows and the evidence behind the decision.
+
+**[Week 1 from scratch](LESSONS.md)** · [Week 2 ranking lab](WEEK2.md) · [Research results and interview demo](PORTFOLIO.md) · [Setup and troubleshooting](WEEK1.md)
+
+## Run in PowerShell
+
+Use Python 3.11+ with SQLite 3.37+. In the extracted RelayRank directory, run the following commands. The launcher opens [Studio](http://127.0.0.1:8792/) on Windows. Replay requires no GPU or model downloads.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe week2.py --check
+.\Start_RelayRank.cmd
+```
+
+Open **Week 2 → Day 10 → Run ranked replay** and inspect the event log. Try **1 call** to see a failed draft withheld. The live option needs both pinned local Ollama models. The main demo uses saved candidates and runs the SQL checks again.
+
+## System design
+
+```mermaid
+flowchart TD
+    A["Registered SQL task"] --> B["Recorded draft or local Ollama"]
+    B --> C{"Four public checks pass?"}
+    C -->|Yes| H{"Extra gate enabled?"}
+    C -->|No| D{"Call and time remaining?"}
+    D -->|No| X["Withhold answer"]
+    D -->|Yes| E["Choose repair, switch, guided feedback or stop"]
+    T["Other families only"] --> E
+    E -->|Stop| X
+    E -->|Revise once| F{"Revised SQL passes?"}
+    F -->|No| X
+    F -->|Yes| H
+    H -->|Yes| G{"Extra fixtures pass?"}
+    G -->|No| X
+    G -->|Yes| R["Release checked SQL"]
+    H -->|No| R
+    R --> I["Independent offline audit"]
+```
+
+## Evidence
+
+The strict guided policy verified 4 of 24 recorded starts with 45 calls. Pairwise logistic ranking verified 3 with 45 calls. Utility regression verified 3 with 39 calls. Each withheld the remaining cases, so limited coverage is the main obstacle. These are exploratory results on synthetic workloads.
+
+The [per-start CSV](results/week2_runs.csv) has 528 rows covering 11 policies and two gate settings on the same 24 starts. The [report](results/week2.json) lists all six held-out splits and the paired comparisons. Run `python -m unittest discover -v` and `python mastery.py` in the environment with requirements installed. The Week 1 offline HTML is a historical snapshot. Use Studio for the new policies and lessons.
 
 ## Original college experiment
 

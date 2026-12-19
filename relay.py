@@ -11,8 +11,9 @@ from policy import context
 from study import choose, grade, RULES
 from diagnostics import EXAMPLES, build, TARGET
 from stress import stress
+import learned
 
-OPTIONS=RULES+("diagnostic",)
+OPTIONS=RULES+("diagnostic",)+learned.METHODS
 
 
 @lru_cache(maxsize=1)
@@ -48,7 +49,7 @@ def training_for(held_out):
 def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
         repair_s=0., switch_s=0., port=None, deadline_s=300., strict=False,
         observe=None, cancelled=None):
-    if (task not in QUESTIONS or first not in MODELS or policy not in OPTIONS or calls not in (1,2)
+    if (task not in QUESTIONS or first not in MODELS or policy not in OPTIONS or type(calls) is not int or calls not in (1,2)
         or not 0<deadline_s<=600 or not all(0<=n<=1e6 for n in (price,harm,repair_s,switch_s))):
         raise ValueError("Invalid request")
     deadline=time.monotonic()+deadline_s
@@ -61,9 +62,9 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
         if observe:
             observe(kind,payload)
     def ask(model,text,example=False):
-        emit("generate",model=model,attempt=len(trace)+1)
         if len(trace)>=calls or time.monotonic()>=deadline:
             raise TimeoutError
+        emit("generate",model=model,attempt=len(trace)+1)
         if port is None:
             raw=(diagnostic_records() if example else records())[model,fingerprint(text)]
         else:
@@ -85,11 +86,18 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
         if left<=0:
             raise TimeoutError
         use_example=policy=="diagnostic"
-        info=choose("qwen3" if use_example else policy,key,train,calls,harm,price,(repair_s,switch_s),left)
+        if policy in learned.METHODS:
+            if calls==1 or key[1]=="passed":
+                info=choose("draft",key,(),calls)
+            else:
+                info=learned.select(task,first,tests,policy,harm,price,(repair_s,switch_s),left)
+                use_example=info["selected"]=="diagnostic"
+        else:
+            info=choose("qwen3" if use_example else policy,key,train,calls,harm,price,(repair_s,switch_s),left)
         out["decision"]=info
         if info["action"] in ("repair","switch"):
             target=first if info["action"]=="repair" else next(m for m in MODELS if m!=first)
-            if use_example:
+            if use_example and policy=="diagnostic":
                 info["reason"]="Qwen3 with one public counterexample"
             emit("decision",**info)
             sql,tests=ask(target,build(task,sql) if use_example else message(task,sql),use_example)

@@ -11,7 +11,7 @@
 <a href="#play" id="brand"><img alt="" src="/assets/mark.svg">RelayRank</a>
 <nav aria-label="Main"><small>Workspace</small>
 <a href="#play" data-icon="flow">Playground</a><a href="#history" data-icon="clock">Run history</a><a href="#bench" data-icon="chart">Benchmarks</a>
-<small>Learn</small><a href="#week" data-icon="book">Week 1</a><a href="#quiz" data-icon="list">Mastery test</a>
+<small>Learn</small><a href="#week" data-icon="book">Week 1</a><a href="#ranking" data-icon="layers">Week 2</a><a href="#quiz" data-icon="list">Mastery test</a>
 </nav>
 <div id="gpu"><div class="flex"><span data-icon="chip">GPU monitor</span><span class="dot" id="gpuDot"></span></div>
 <p id="device">Reading device…</p>
@@ -20,7 +20,7 @@
 <div class="flex"><span>VRAM</span><span id="ram">—</span></div>
 <meter id="memory" min="0" max="100" value="0" aria-label="GPU memory usage"></meter>
 </div>
-<div class="local"><span class="dot" id="serverDot"></span><span id="serverLabel">Connecting</span><span class="version">v3.0</span></div>
+<div class="local"><span class="dot" id="serverDot"></span><span id="serverLabel">Connecting</span><span class="version">v3.1</span></div>
 </aside>
 <main id="content">
 <header><div class="crumb"><span data-icon="layers">RelayRank</span><b>/</b><span id="crumb">Playground</span></div>
@@ -67,7 +67,13 @@
 </section>
 <section id="history" hidden><div class="title"><div><h1>Run history</h1><p>Reopen your last 100 local runs. Select a row to inspect its trace.</p></div><button id="refresh" data-icon="history">Refresh</button></div>
 <div class="box"><div class="bar"><h2>Local episodes</h2><select id="filter" aria-label="Mode filter"><option value="all">All modes</option><option value="live">Live</option><option value="replay">Replay</option></select></div><div class="scroll" id="historyList"></div></div></section>
-<section id="bench" hidden><div class="title"><div><h1>Benchmarks</h1><p>Compare seven routing policies on 24 recorded starts across six schemas.</p></div><label class="switch">Strict verification<input type="checkbox" id="benchGate" checked><span></span></label></div><div id="benchView"></div></section>
+<section id="bench" hidden><div class="title"><div><h1>Benchmarks</h1><p>Compare eleven routing policies on 24 recorded starts across six schemas.</p></div><label class="switch">Strict verification<input type="checkbox" id="benchGate" checked><span></span></label></div><div id="benchView"></div></section>
+<section id="ranking" hidden>
+<div class="title"><div><h1>Ranking lab</h1><p>Week 2 · Follow a failed draft from model selection to independent evaluation.</p></div>
+<button id="tryRpc" class="primary" data-icon="play">Run ranked replay</button></div>
+<div class="box"><div id="dayPicker" role="group" aria-label="Week 2 lessons"></div><div id="dayContent"></div></div>
+<div id="labPanel"></div>
+</section>
 <section id="week" hidden><div class="title"><div><h1>Week 1</h1><p>Follow the seven worked exercises and check the evidence behind each result.</p></div><a class="action" href="#quiz">Take mastery test</a></div>
 <div class="two"><div class="box"><div class="bar"><h2>Two-minute walkthrough</h2></div><video controls playsinline preload="metadata" src="/assets/walkthrough.mp4" aria-label="SQL routing walkthrough"></video><div class="pad"><details><summary>Read the transcript</summary><div id="transcript"></div></details></div></div><div id="lessons"></div></div><div id="worked"></div></section>
 <section id="quiz" hidden><div class="title"><div><h1>Mastery test</h1><p>Answer all ten questions. Aim for 8/10 before trying the coding exercise independently.</p></div></div>

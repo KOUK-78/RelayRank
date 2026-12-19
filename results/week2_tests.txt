@@ -1,0 +1,185 @@
+RelayRank Week 2 / Python 3.14.8 / SQLite 3.50.4 / Windows
+
+python -m unittest discover -v
+test_budgeted_reveals (test_bench.DecisionTests.test_budgeted_reveals) ... ok
+test_correlation_can_change_information_value (test_bench.DecisionTests.test_correlation_can_change_information_value) ... ok
+test_empty_risk (test_bench.DecisionTests.test_empty_risk) ... ok
+test_information_value (test_bench.DecisionTests.test_information_value) ... ok
+test_marginal_identity (test_bench.DecisionTests.test_marginal_identity) ... ok
+test_single_call (test_bench.DecisionTests.test_single_call) ... ok
+test_symmetric_no_data (test_bench.DecisionTests.test_symmetric_no_data) ... ok
+test_time_budget (test_bench.DecisionTests.test_time_budget) ... ok
+test_holdouts (test_bench.MatchedReplay.test_holdouts) ... ok
+test_replay_and_cost (test_bench.MatchedReplay.test_replay_and_cost) ... ok
+test_audit_reveals_bad_acceptance (test_bench.SQLQuality.test_audit_reveals_bad_acceptance) ... ok
+test_reference_agreement (test_bench.SQLQuality.test_reference_agreement) ... ok
+test_unsafe_and_malformed_rejected (test_bench.SQLQuality.test_unsafe_and_malformed_rejected) ... ok
+test_action_changes_with_cost (test_day1.Lesson.test_action_changes_with_cost) ... ok
+test_missing_is_not_a_tie (test_day1.Lesson.test_missing_is_not_a_tie) ... ok
+test_never_fit_on_same_task (test_day1.Lesson.test_never_fit_on_same_task) ... ok
+test_one_call (test_day1.Lesson.test_one_call) ... ok
+test_pilot (test_day1.Lesson.test_pilot) ... ok
+test_public_sql (test_day1.Lesson.test_public_sql) ... ok
+test_two_calls (test_day1.Lesson.test_two_calls) ... ok
+test_worked_example (test_day1.Lesson.test_worked_example) ... ok
+test_wrong_accepted_tracked_separately (test_day1.Lesson.test_wrong_accepted_tracked_separately) ... ok
+test_all_profiles (test_relay.CoreTests.test_all_profiles) ... ok
+test_control_and_boundaries (test_relay.CoreTests.test_control_and_boundaries) ... ok
+test_deadline_and_queue_cancel (test_relay.CoreTests.test_deadline_and_queue_cancel) ... ok
+test_http (test_relay.CoreTests.test_http) ... ok
+test_pair_fallback (test_relay.CoreTests.test_pair_fallback) ... ok
+test_queue_and_disabled_model (test_relay.CoreTests.test_queue_and_disabled_model) ... ok
+test_recovery (test_relay.CoreTests.test_recovery) ... ok
+test_api (test_release.Serving.test_api) ... ok
+test_cli_matches_research (test_release.Serving.test_cli_matches_research) ... ok
+test_diagnostic_cases (test_release.Serving.test_diagnostic_cases) ... ok
+test_heldout_not_graded (test_release.Serving.test_heldout_not_graded) ... ok
+test_mock_generation (test_release.Serving.test_mock_generation) ... ok
+test_new_reference_checks (test_release.Serving.test_new_reference_checks) ... ok
+test_stress_withholds_sql (test_release.Serving.test_stress_withholds_sql) ... ok
+test_cancel_is_exclusive_and_discards_output (test_studio.Studio.test_cancel_is_exclusive_and_discards_output) ... ok
+test_gpu_optional_and_float_temperature (test_studio.Studio.test_gpu_optional_and_float_temperature) ... ok
+test_one_attempt_and_strict_gate (test_studio.Studio.test_one_attempt_and_strict_gate) ... ok
+test_ranked_episode_and_lesson (test_studio.Studio.test_ranked_episode_and_lesson) ... ok
+test_request_boundaries (test_studio.Studio.test_request_boundaries) ... ok
+test_saved_episode_survives_restart (test_studio.Studio.test_saved_episode_survives_restart) ... ok
+test_two_attempt_trace (test_studio.Studio.test_two_attempt_trace) ... ok
+test_workshop_and_video (test_studio.Studio.test_workshop_and_video) ... ok
+test_budget (test_week1.FailClosed.test_budget) ... ok
+test_incomplete_evidence (test_week1.FailClosed.test_incomplete_evidence) ... ok
+test_no_zero_call_attempt (test_week1.FailClosed.test_no_zero_call_attempt) ... ok
+test_practice_matches_day1 (test_week1.FailClosed.test_practice_matches_day1) ... ok
+test_sql_and_counts (test_week1.FailClosed.test_sql_and_counts) ... ok
+test_three_college_answers (test_week1.FailClosed.test_three_college_answers) ... ok
+test_timed_out_live_draft (test_week1.FailClosed.test_timed_out_live_draft) ... ok
+test_evidence_and_comparison (test_week2.Exercises.test_evidence_and_comparison) ... ok
+test_metrics_and_calls (test_week2.Exercises.test_metrics_and_calls) ... ok
+test_posterior_hand_calculation (test_week2.Exercises.test_posterior_hand_calculation) ... ok
+test_all_six_holdouts_excluded_before_any_grading (test_week2.Ranking.test_all_six_holdouts_excluded_before_any_grading) ... ok
+test_constant_column_and_first_gradient (test_week2.Ranking.test_constant_column_and_first_gradient) ... ok
+test_live_and_replay_rankings_use_same_features (test_week2.Ranking.test_live_and_replay_rankings_use_same_features) ... ok
+test_missing_evidence_forces_abstention (test_week2.Ranking.test_missing_evidence_forces_abstention) ... ok
+test_model_actions_and_budget (test_week2.Ranking.test_model_actions_and_budget) ... ok
+test_no_future_fields (test_week2.Ranking.test_no_future_fields) ... ok
+test_synthetic_partial_rankings (test_week2.Ranking.test_synthetic_partial_rankings) ... ok
+test_tie_missing_decisive_and_inverted (test_week2.Ranking.test_tie_missing_decisive_and_inverted) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 9.990s
+
+OK
+
+
+python mastery.py
+test_empty (__main__.Practical.test_empty) ... ok
+test_error (__main__.Practical.test_error) ... ok
+test_fail (__main__.Practical.test_fail) ... ok
+test_incomplete (__main__.Practical.test_incomplete) ... ok
+test_last_chance (__main__.Practical.test_last_chance) ... ok
+test_limit (__main__.Practical.test_limit) ... ok
+test_pass (__main__.Practical.test_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+
+python week2.py --check
+Follow-up | strict gate enabled | replay of 24 starts
+policy        verified wrong withheld calls    coverage   risk
+draft                2     0       22    24        8.3%   0.0%
+repair               2     0       22    45        8.3%   0.0%
+switch               2     0       22    45        8.3%   0.0%
+qwen2                2     0       22    45        8.3%   0.0%
+qwen3                2     0       22    45        8.3%   0.0%
+votes                2     0       22    45        8.3%   0.0%
+joint                2     0       22    45        8.3%   0.0%
+cautious             2     0       22    26        8.3%   0.0%
+diagnostic           4     0       20    45       16.7%   0.0%
+rpc                  3     0       21    45       12.5%   0.0%
+ridge                3     0       21    39       12.5%   0.0%
+Evidence matches.
+
+
+python study.py
+72 unique model outputs | 21 failed drafts
+policy      verified  wrong  abstain  calls  switches
+draft              2      1       21     24         0
+repair             2      1       21     45         0
+switch             3      2       19     45        21
+qwen2              2      1       21     45        10
+qwen3              3      2       19     45        11
+votes              2      2       20     45         5
+joint              2      2       20     45         2
+cautious           2      2       20     26         2
+Simulated label purchases | equal unit costs | means across seeds
+{
+  "budget_per_fold": 4,
+  "seeds": 20,
+  "means": {
+    "uniform": {
+      "verified": 2.0,
+      "wrong": 1.0,
+      "abstain": 21.0,
+      "calls": 24.3,
+      "purchased": 24.0
+    },
+    "fewest": {
+      "verified": 2.0,
+      "wrong": 1.05,
+      "abstain": 20.95,
+      "calls": 24.3,
+      "purchased": 24.0
+    },
+    "information": {
+      "verified": 2.0,
+      "wrong": 1.05,
+      "abstain": 20.95,
+      "calls": 24.2,
+      "purchased": 24.0
+    }
+  }
+}
+
+
+python rank.py
+{
+  "order": [
+    "verify_more",
+    "repair",
+    "switch"
+  ],
+  "votes": {
+    "verify_more": 1.8228752136482456,
+    "repair": 1.0606276070241203,
+    "switch": 0.11649717932763426
+  },
+  "comparisons": [
+    {
+      "a": "verify_more",
+      "b": "repair",
+      "rows": 4,
+      "p_a_beats_b": 0.9309136884717056,
+      "source": "logistic"
+    },
+    {
+      "a": "verify_more",
+      "b": "switch",
+      "rows": 3,
+      "p_a_beats_b": 0.8919615251765398,
+      "source": "logistic"
+    },
+    {
+      "a": "repair",
+      "b": "switch",
+      "rows": 4,
+      "p_a_beats_b": 0.9915412954958259,
+      "source": "logistic"
+    }
+  ]
+}
+
+Node module syntax passed for app.js
+Node module syntax passed for ranking.js
+Node module syntax passed for workshop.js

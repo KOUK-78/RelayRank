@@ -26,6 +26,8 @@ list('[data-icon]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.
 const taskTitles=['Available bikes','Overlapping rentals','Net payments','Balanced orders','Latest ticket status','Reopened tickets','Two-hop destinations','One-way routes','All required skills','One missing skill','Second-highest stock','Above-average stock'];
 const policies={diagnostic:'Guided repair · Qwen3',cautious:'Cautious routing',joint:'Joint expected utility',votes:'Pairwise voting',draft:'Draft only',switch:'Switch model',repair:'Same-model repair',qwen2:'Always revise with Qwen2',qwen3:'Always revise with Qwen3'};
 const hints={diagnostic:'Send one failing example to Qwen3 to guide the correction.',cautious:'Choose the highest utility action, including withholding the answer.',joint:'Compare the estimated reward of repair and switch.',votes:'Use observed wins between repair and switch.',draft:'Check the first draft without spending another model call.',switch:'Ask the other model for a revision after failure.',repair:'Retry with the starting model after a failed check.'};
+Object.assign(policies,{rpc:'Pairwise logistic',ridge:'Utility regression'});
+Object.assign(hints,{rpc:'Rank three revisions from public checks. Uses time limits and relative wins, without a time price.',ridge:'Predict each revision’s reward after estimated time cost. Stop when none is positive.'});
 const statuses={running:'Running',cancelling:'Cancelling',cancelled:'Cancelled',public_pass:'Checks passed',abstain:'Withheld',failed:'Run failed'};
 const model=m=>m==='qwen3:8b'?'Qwen3 8B':'Qwen2 7B';
 let setup,display,live=false,active=null,view='sql',gpu={},names={},currentPage='play',waiting=false;
@@ -112,7 +114,11 @@ function output(){
  if(view==='events'){
    html='<div class="events">'+events.map(e=>'<time>'+duration(e.ms)+'</time><span>'+esc(eventText(e))+'</span>').join('')+'</div>';
    const d=events.find(e=>e.kind==='decision');
-   if(d?.scores)html+='<details><summary>Expected utility and support</summary><pre>'+esc(JSON.stringify(d,null,2))+'</pre></details>';
+   if(d?.ranking){
+    html+='<h3>Revision ranking</h3><p class="muted">'+d.support+' training starts · '+(r.settings.policy==='rpc'?'Pairwise votes':'Predicted net utility')+'</p>'+
+     d.ranking.map((name,i)=>'<div class="rankrow"><span>'+ (i+1)+'. '+esc(name)+'</span><b>'+d.scores[name].toFixed(4)+'</b></div>').join('');
+   }
+   if(d?.scores)html+='<details><summary>Decision evidence</summary><pre>'+esc(JSON.stringify(d,null,2))+'</pre></details>';
  }else if(view==='checks'){
    for(const e of events.filter(x=>x.kind==='checks')){
     html+='<h3>Attempt '+e.attempt+' · '+model(e.model)+'</h3><div class="scroll"><table><thead><tr><th>Fixture</th><th>Expected</th><th>Observed</th><th>Verdict</th></tr></thead><tbody>'+e.checks.map(t=>'<tr><td>'+t.name+'</td><td>'+JSON.stringify(t.expected)+'</td><td>'+(t.observed===null?'Invalid':JSON.stringify(t.observed))+'</td><td>'+badge(t.verdict)+'</td></tr>').join('')+'</tbody></table></div>';
@@ -157,7 +163,7 @@ async function historyView(){
  });
 }
 async function navigate(){
- currentPage=['history','bench','week','quiz'].includes(location.hash.slice(1))?location.hash.slice(1):'play';
+ currentPage=['history','bench','week','quiz','ranking'].includes(location.hash.slice(1))?location.hash.slice(1):'play';
  if(currentPage!=='week')document.querySelector('#week video').pause();
  list('main section').forEach(s=>s.hidden=s.id!==currentPage);
  list('nav a').forEach(a=>{if(a.hash==='#'+currentPage){a.setAttribute('aria-current','page');$('crumb').textContent=a.textContent}else a.removeAttribute('aria-current')});
@@ -165,6 +171,10 @@ async function navigate(){
  try{
   if(currentPage==='history')await historyView();
   if(currentPage==='bench')await benchmark(api,policies);
+  if(currentPage==='ranking'){
+   const {rankingLab}=await import('./ranking.js');
+   await rankingLab(api,policies);
+  }
   if(['week','quiz'].includes(currentPage))await workshop(api,esc);
  }catch(e){alertUser(e)}
  window.scrollTo(0,0);
@@ -196,6 +206,10 @@ $('settings').onchange=hintsFor;
 $('settings').addEventListener('invalid',()=>{$('more').open=true},true);
 $('cancel').onclick=async()=>{if(active){$('cancel').disabled=true;$('cancel').textContent='Cancelling…';try{await api('runs/'+active+'/cancel',{})}catch(e){alertUser(e)}}};
 $('reset').onclick=()=>apply();
+$('tryRpc').onclick=async()=>{
+ if(active||waiting){alertUser(Error('A run is already in progress. Check Playground first.'));return}
+ apply({policy:'rpc'});location.hash='play';await start();view='events';output();
+};
 $('filter').onchange=$('refresh').onclick=()=>historyView().catch(alertUser);
 $('export').onclick=()=>{
  if(!display)return;
@@ -206,6 +220,10 @@ list('[data-show]').forEach(b=>b.onclick=()=>{view=b.dataset.show;output()});
 document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='Enter'&&currentPage==='play'&&!$('dialog').open&&!active)$('settings').requestSubmit()});
 async function init(){
  setup=await api('setup');
+ if(!setup.policies.includes('rpc')){
+  $('config').disabled=true;$('submit').disabled=true;$('reset').disabled=true;
+  throw Error('This window is connected to an older Studio server. Start the current launcher and open http://127.0.0.1:8792/ for Week 2.');
+ }
  Object.keys(setup.tasks).forEach((id,i)=>{names[id]=taskTitles[i];$('task').add(new Option(names[id],id))});
  setup.models.forEach(m=>$('first').add(new Option(model(m),m)));
  for(const [id,label] of Object.entries(policies))$('policy').add(new Option(label,id));

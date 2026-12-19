@@ -211,7 +211,7 @@ def create_app(path=None):
 
     @app.get("/assets/{name}")
     def asset(name:str):
-        if name not in ("app.js","studio.css","workshop.js","mark.svg","walkthrough.mp4"):
+        if name not in ("app.js","studio.css","workshop.js","ranking.js","mark.svg","walkthrough.mp4"):
             raise HTTPException(404)
         return FileResponse(WEB/name)
 
@@ -222,13 +222,19 @@ def create_app(path=None):
 
     @app.get("/api/workshop")
     def workshop():
+        chapters=(ROOT/"LESSONS.md").read_text(encoding="utf8").split("\n## ")[1:]
         return dict(week=evidence(),quiz=json.loads((ROOT/"quiz.json").read_text(encoding="utf8")),
+                    chapters=[c.partition("\n")[2].strip().split("\n\n") for c in chapters],
                     plan=json.loads((ROOT/"plan.json").read_text(encoding="utf8")),
                     script=json.loads((WEB/"script.json").read_text(encoding="utf8")))
 
+    @app.get("/api/week2")
+    def ranking_lab():
+        return json.loads((ROOT/"results"/"week2.json").read_text(encoding="utf8"))
+
     @app.get("/api/benchmark")
     def metrics():
-        return json.loads((WEB/"benchmarks.json").read_text(encoding="utf8"))
+        return {k:v["metrics"] for k,v in ranking_lab()["comparison"].items()}
 
     @app.get("/api/gpu")
     def hardware():

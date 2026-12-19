@@ -6,8 +6,13 @@ import math
 from pathlib import Path
 
 
-def logistic(xs, ys, query):
-    """Small L2-regularized logistic baseline, standardized on observed rows only."""
+def standardize(xs, ys, query):
+    """Fit scaling only on observed training rows. Leave the bias column unscaled."""
+    if not xs or not query or len(xs)!=len(ys) or any(
+        len(row)!=len(query) or any(not math.isfinite(v) for v in row)
+        for row in [*xs, query]
+    ) or any(not math.isfinite(y) for y in ys):
+        raise ValueError("Require equally sized, finite training rows, targets and query")
     means = [sum(col) / len(xs) for col in zip(*xs)]
     scales = [math.sqrt(sum((v - mean)**2 for v in col) / len(xs)) or 1
               for col, mean in zip(zip(*xs), means)]
@@ -15,20 +20,45 @@ def logistic(xs, ys, query):
     def features(x):
         return [1.0] + [(v - mu) / s for v, mu, s in zip(x, means, scales)]
 
-    data = [features(row) for row in xs]
+    return [features(row) for row in xs], features(query), means, scales
+
+
+def fit_linear(xs, ys, query, *, binary, trace=None):
+    """Full-batch gradient descent on cross-entropy or half squared error plus L2."""
+    if binary and any(not 0<=y<=1 for y in ys):
+        raise ValueError("Expected probabilities or binary labels")
+    data, query_row, means, scales = standardize(xs, ys, query)
     weights = [0.0] * (1 + len(query))
 
     def predict(row):
         value = sum(w * x for w, x in zip(weights, row))
+        if not binary:
+            return value
         return 1 / (1 + math.exp(-max(-50, min(50, value))))
 
-    for _ in range(300):
+    for step in range(300):
         errors = [predict(row) - y for row, y in zip(data, ys)]
+        gradients = []
         for j, column in enumerate(zip(*data)):
             grad = sum(e * x for e, x in zip(errors, column)) / len(data)
             penalty = 0.02 * weights[j] if j else 0.0
-            weights[j] -= (grad + penalty) / len(weights)
-    return predict(features(query))
+            gradients.append(grad + penalty)
+        weights = [w-g/len(weights) for w,g in zip(weights, gradients)]
+        if trace is not None and step==0:
+            trace.update(means=means, scales=scales, standardized=data, query=query_row,
+                         errors=errors, gradients=gradients, weights=weights,
+                         after_first_step=predict(query_row))
+    return predict(query_row)
+
+
+def logistic(xs, ys, query, trace=None):
+    """Binary logistic regression. Observed ties may contribute a half target."""
+    return fit_linear(xs, ys, query, binary=True, trace=trace)
+
+
+def ridge(xs, ys, query):
+    """Regularized least squares for a label's observed utility."""
+    return fit_linear(xs, ys, query, binary=False)
 
 
 def tabpfn(xs, ys, query):

@@ -1,0 +1,4450 @@
+{
+  "comparison": {
+    "cautious": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 6,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 2,
+          "risk": 1.0,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 20,
+        "calls": 26,
+        "coverage": 0.166666667,
+        "n": 24,
+        "revisions": 2,
+        "risk": 0.5,
+        "switches": 2,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 2
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "cautious_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 6,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 2,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 26,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 2,
+        "risk": 0.0,
+        "switches": 2,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "diagnostic": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 1,
+          "calls": 7,
+          "coverage": 0.75,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.666666667,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 2,
+          "calls": 8,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 4,
+          "risk": 0.5,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 1
+        }
+      },
+      "metrics": {
+        "abstain": 17,
+        "calls": 45,
+        "coverage": 0.291666667,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.428571429,
+        "switches": 11,
+        "verified": 4,
+        "verified_fraction": 0.166666667,
+        "wrong": 3
+      },
+      "versus_guided": {
+        "changes": [],
+        "fewer": 0,
+        "more": 0,
+        "same": 24
+      }
+    },
+    "diagnostic_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 3,
+          "calls": 8,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 4,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 20,
+        "calls": 45,
+        "coverage": 0.166666667,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 11,
+        "verified": 4,
+        "verified_fraction": 0.166666667,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [],
+        "fewer": 0,
+        "more": 0,
+        "same": 24
+      }
+    },
+    "draft": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 1.0,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 1
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 21,
+        "calls": 24,
+        "coverage": 0.125,
+        "n": 24,
+        "revisions": 0,
+        "risk": 0.333333333,
+        "switches": 0,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 1
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "draft_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 4,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 0,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 4,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 0,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 24,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 0,
+        "risk": 0.0,
+        "switches": 0,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "joint": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 7,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 20,
+        "calls": 45,
+        "coverage": 0.166666667,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.5,
+        "switches": 2,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 2
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "joint_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 45,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 2,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "qwen2": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 1,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 1
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 21,
+        "calls": 45,
+        "coverage": 0.125,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.333333333,
+        "switches": 10,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 1
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "qwen2_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 1,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 45,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 10,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "qwen3": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 3,
+          "calls": 8,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 4,
+          "risk": 1.0,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 1
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 7,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 19,
+        "calls": 45,
+        "coverage": 0.208333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.6,
+        "switches": 11,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 3
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "qwen3_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 45,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 11,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "repair": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 1
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 21,
+        "calls": 45,
+        "coverage": 0.125,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.333333333,
+        "switches": 0,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 1
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "repair_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 45,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 0,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "ridge": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 6,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 2,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 7,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 3,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 6,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 2,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 3,
+          "calls": 6,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 2,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 19,
+        "calls": 39,
+        "coverage": 0.208333333,
+        "n": 24,
+        "revisions": 15,
+        "risk": 0.4,
+        "switches": 8,
+        "verified": 3,
+        "verified_fraction": 0.125,
+        "wrong": 2
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 1,
+        "more": 0,
+        "same": 23
+      }
+    },
+    "ridge_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 6,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 2,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 3,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 6,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 2,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 3,
+          "calls": 6,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 2,
+          "risk": 0.0,
+          "switches": 0,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 21,
+        "calls": 39,
+        "coverage": 0.125,
+        "n": 24,
+        "revisions": 15,
+        "risk": 0.0,
+        "switches": 8,
+        "verified": 3,
+        "verified_fraction": 0.125,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 1,
+        "more": 0,
+        "same": 23
+      }
+    },
+    "rpc": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 7,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 3,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 3,
+          "calls": 8,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 4,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 19,
+        "calls": 45,
+        "coverage": 0.208333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.4,
+        "switches": 9,
+        "verified": 3,
+        "verified_fraction": 0.125,
+        "wrong": 2
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 1,
+        "more": 0,
+        "same": 23
+      }
+    },
+    "rpc_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 3,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 3,
+          "calls": 8,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 4,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 21,
+        "calls": 45,
+        "coverage": 0.125,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 9,
+        "verified": 3,
+        "verified_fraction": 0.125,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 1,
+        "more": 0,
+        "same": 23
+      }
+    },
+    "switch": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 3,
+          "calls": 8,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 4,
+          "risk": 1.0,
+          "switches": 4,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 1
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 7,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 3,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 4,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 4,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 19,
+        "calls": 45,
+        "coverage": 0.208333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.6,
+        "switches": 21,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 3
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "switch_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 4,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 3,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 4,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 3,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 4,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 45,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 21,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "votes": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 2,
+          "calls": 7,
+          "coverage": 0.5,
+          "n": 4,
+          "revisions": 3,
+          "risk": 1.0,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 2
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 1,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 20,
+        "calls": 45,
+        "coverage": 0.166666667,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.5,
+        "switches": 5,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 2
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    },
+    "votes_strict": {
+      "families": {
+        "course": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "graph": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "inventory": {
+          "abstain": 4,
+          "calls": 7,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 3,
+          "risk": null,
+          "switches": 2,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "rental": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 0,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        },
+        "shop": {
+          "abstain": 3,
+          "calls": 7,
+          "coverage": 0.25,
+          "n": 4,
+          "revisions": 3,
+          "risk": 0.0,
+          "switches": 1,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "wrong": 0
+        },
+        "support": {
+          "abstain": 4,
+          "calls": 8,
+          "coverage": 0.0,
+          "n": 4,
+          "revisions": 4,
+          "risk": null,
+          "switches": 1,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "wrong": 0
+        }
+      },
+      "metrics": {
+        "abstain": 22,
+        "calls": 45,
+        "coverage": 0.083333333,
+        "n": 24,
+        "revisions": 21,
+        "risk": 0.0,
+        "switches": 5,
+        "verified": 2,
+        "verified_fraction": 0.083333333,
+        "wrong": 0
+      },
+      "versus_guided": {
+        "changes": [
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "support.latest"
+          },
+          {
+            "delta": -1,
+            "source": "qwen3:8b",
+            "task": "inventory.high"
+          }
+        ],
+        "fewer": 2,
+        "more": 0,
+        "same": 22
+      }
+    }
+  },
+  "costs": {
+    "assumptions_s": [
+      4,
+      8
+    ],
+    "bucket": "mismatch",
+    "counts": [
+      0,
+      0,
+      0,
+      1,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "harm": 2,
+    "mass": [
+      0.111111111,
+      0.111111111,
+      0.111111111,
+      1.111111111,
+      4.111111111,
+      0.111111111,
+      0.111111111,
+      0.111111111,
+      0.111111111
+    ],
+    "posterior": [
+      0.018518519,
+      0.018518519,
+      0.018518519,
+      0.185185185,
+      0.685185185,
+      0.018518519,
+      0.018518519,
+      0.018518519,
+      0.018518519
+    ],
+    "scenarios": [
+      {
+        "price": 0,
+        "results": {
+          "cautious": {
+            "metrics": {
+              "abstain": 20,
+              "calls": 26,
+              "coverage": 0.166666667,
+              "n": 24,
+              "revisions": 2,
+              "risk": 0.5,
+              "switches": 2,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 2
+            },
+            "point": {
+              "action": "switch",
+              "bucket": "mismatch",
+              "calls": 2,
+              "feasible": [
+                "repair",
+                "switch",
+                "abstain"
+              ],
+              "reason": "Posterior expected utility",
+              "result": "wrong",
+              "scores": {
+                "abstain": 0.0,
+                "repair": -0.05555556,
+                "switch": 0.11111111
+              },
+              "source": "qwen2:7b",
+              "support": 5,
+              "task": "inventory.high",
+              "value_of_pair": 0.01234568
+            }
+          },
+          "draft": {
+            "metrics": {
+              "abstain": 21,
+              "calls": 24,
+              "coverage": 0.125,
+              "n": 24,
+              "revisions": 0,
+              "risk": 0.333333333,
+              "switches": 0,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 1
+            },
+            "point": {
+              "action": "abstain",
+              "calls": 1,
+              "reason": "No revision allowed",
+              "result": "abstain",
+              "source": "qwen2:7b",
+              "task": "inventory.high"
+            }
+          },
+          "joint": {
+            "metrics": {
+              "abstain": 20,
+              "calls": 45,
+              "coverage": 0.166666667,
+              "n": 24,
+              "revisions": 21,
+              "risk": 0.5,
+              "switches": 2,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 2
+            },
+            "point": {
+              "action": "switch",
+              "bucket": "mismatch",
+              "calls": 2,
+              "feasible": [
+                "repair",
+                "switch"
+              ],
+              "reason": "Posterior expected utility",
+              "result": "wrong",
+              "scores": {
+                "abstain": 0.0,
+                "repair": -0.05555556,
+                "switch": 0.11111111
+              },
+              "source": "qwen2:7b",
+              "support": 5,
+              "task": "inventory.high",
+              "value_of_pair": 0.00793651
+            }
+          },
+          "repair": {
+            "metrics": {
+              "abstain": 21,
+              "calls": 45,
+              "coverage": 0.125,
+              "n": 24,
+              "revisions": 21,
+              "risk": 0.333333333,
+              "switches": 0,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 1
+            },
+            "point": {
+              "action": "repair",
+              "calls": 2,
+              "reason": "Fixed rule",
+              "result": "abstain",
+              "source": "qwen2:7b",
+              "task": "inventory.high"
+            }
+          },
+          "switch": {
+            "metrics": {
+              "abstain": 19,
+              "calls": 45,
+              "coverage": 0.208333333,
+              "n": 24,
+              "revisions": 21,
+              "risk": 0.4,
+              "switches": 21,
+              "verified": 3,
+              "verified_fraction": 0.125,
+              "wrong": 2
+            },
+            "point": {
+              "action": "switch",
+              "calls": 2,
+              "reason": "Fixed rule",
+              "result": "wrong",
+              "source": "qwen2:7b",
+              "task": "inventory.high"
+            }
+          }
+        }
+      },
+      {
+        "price": 0.02,
+        "results": {
+          "cautious": {
+            "metrics": {
+              "abstain": 21,
+              "calls": 24,
+              "coverage": 0.125,
+              "n": 24,
+              "revisions": 0,
+              "risk": 0.333333333,
+              "switches": 0,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 1
+            },
+            "point": {
+              "action": "abstain",
+              "bucket": "mismatch",
+              "calls": 1,
+              "feasible": [
+                "repair",
+                "switch",
+                "abstain"
+              ],
+              "reason": "Posterior expected utility",
+              "result": "abstain",
+              "scores": {
+                "abstain": 0.0,
+                "repair": -0.13555556,
+                "switch": -0.04888889
+              },
+              "source": "qwen2:7b",
+              "support": 5,
+              "task": "inventory.high",
+              "value_of_pair": 0.01791887
+            }
+          },
+          "draft": {
+            "metrics": {
+              "abstain": 21,
+              "calls": 24,
+              "coverage": 0.125,
+              "n": 24,
+              "revisions": 0,
+              "risk": 0.333333333,
+              "switches": 0,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 1
+            },
+            "point": {
+              "action": "abstain",
+              "calls": 1,
+              "reason": "No revision allowed",
+              "result": "abstain",
+              "source": "qwen2:7b",
+              "task": "inventory.high"
+            }
+          },
+          "joint": {
+            "metrics": {
+              "abstain": 20,
+              "calls": 45,
+              "coverage": 0.166666667,
+              "n": 24,
+              "revisions": 21,
+              "risk": 0.5,
+              "switches": 2,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 2
+            },
+            "point": {
+              "action": "switch",
+              "bucket": "mismatch",
+              "calls": 2,
+              "feasible": [
+                "repair",
+                "switch"
+              ],
+              "reason": "Posterior expected utility",
+              "result": "wrong",
+              "scores": {
+                "abstain": 0.0,
+                "repair": -0.13555556,
+                "switch": -0.04888889
+              },
+              "source": "qwen2:7b",
+              "support": 5,
+              "task": "inventory.high",
+              "value_of_pair": 0.01238095
+            }
+          },
+          "repair": {
+            "metrics": {
+              "abstain": 21,
+              "calls": 45,
+              "coverage": 0.125,
+              "n": 24,
+              "revisions": 21,
+              "risk": 0.333333333,
+              "switches": 0,
+              "verified": 2,
+              "verified_fraction": 0.083333333,
+              "wrong": 1
+            },
+            "point": {
+              "action": "repair",
+              "calls": 2,
+              "reason": "Fixed rule",
+              "result": "abstain",
+              "source": "qwen2:7b",
+              "task": "inventory.high"
+            }
+          },
+          "switch": {
+            "metrics": {
+              "abstain": 19,
+              "calls": 45,
+              "coverage": 0.208333333,
+              "n": 24,
+              "revisions": 21,
+              "risk": 0.4,
+              "switches": 21,
+              "verified": 3,
+              "verified_fraction": 0.125,
+              "wrong": 2
+            },
+            "point": {
+              "action": "switch",
+              "calls": 2,
+              "reason": "Fixed rule",
+              "result": "wrong",
+              "source": "qwen2:7b",
+              "task": "inventory.high"
+            }
+          }
+        }
+      }
+    ],
+    "source": "qwen2:7b",
+    "task": "inventory.high"
+  },
+  "example": {
+    "action": "repair",
+    "comparisons": [
+      {
+        "a": "repair",
+        "b": "switch",
+        "estimate": 0.504842705,
+        "losses": 1,
+        "missing": 0,
+        "n": 17,
+        "source": "logistic",
+        "ties": 15,
+        "wins": 1
+      },
+      {
+        "a": "repair",
+        "b": "diagnostic",
+        "estimate": 0.449443127,
+        "losses": 1,
+        "missing": 0,
+        "n": 17,
+        "source": "logistic",
+        "ties": 15,
+        "wins": 1
+      },
+      {
+        "a": "switch",
+        "b": "diagnostic",
+        "estimate": 0.444167853,
+        "losses": 1,
+        "missing": 0,
+        "n": 17,
+        "source": "logistic",
+        "ties": 15,
+        "wins": 1
+      }
+    ],
+    "features": {
+      "failed_checks": 2,
+      "invalid_result": 0,
+      "starts_with_qwen3": 1,
+      "table_count": 2
+    },
+    "ranking": [
+      "diagnostic",
+      "repair",
+      "switch"
+    ],
+    "reason": "Pairwise votes / diagnostic",
+    "scores": {
+      "diagnostic": 1.10638902,
+      "repair": 0.954285832,
+      "switch": 0.939325148
+    },
+    "selected": "diagnostic",
+    "support": 17
+  },
+  "folds": {
+    "course": {
+      "already_passed": [
+        "shop.net|qwen2:7b",
+        "inventory.second|qwen3:8b"
+      ],
+      "held": [
+        "course.all|qwen2:7b",
+        "course.all|qwen3:8b",
+        "course.one|qwen2:7b",
+        "course.one|qwen3:8b"
+      ],
+      "training": [
+        {
+          "id": "rental.available|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            4,
+            2
+          ]
+        },
+        {
+          "id": "rental.available|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "shop.net|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "support.latest|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.latest|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "verified"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "inventory.second|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "wrong"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    "graph": {
+      "already_passed": [
+        "shop.net|qwen2:7b",
+        "course.all|qwen3:8b",
+        "inventory.second|qwen3:8b"
+      ],
+      "held": [
+        "graph.two|qwen2:7b",
+        "graph.two|qwen3:8b",
+        "graph.oneway|qwen2:7b",
+        "graph.oneway|qwen3:8b"
+      ],
+      "training": [
+        {
+          "id": "rental.available|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            4,
+            2
+          ]
+        },
+        {
+          "id": "rental.available|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "shop.net|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "support.latest|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.latest|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "course.all|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "inventory.second|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "wrong"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    "inventory": {
+      "already_passed": [
+        "shop.net|qwen2:7b",
+        "course.all|qwen3:8b"
+      ],
+      "held": [
+        "inventory.second|qwen2:7b",
+        "inventory.second|qwen3:8b",
+        "inventory.high|qwen2:7b",
+        "inventory.high|qwen3:8b"
+      ],
+      "training": [
+        {
+          "id": "rental.available|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            4,
+            2
+          ]
+        },
+        {
+          "id": "rental.available|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "shop.net|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "support.latest|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.latest|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "verified"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "course.all|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "rental": {
+      "already_passed": [
+        "shop.net|qwen2:7b",
+        "course.all|qwen3:8b",
+        "inventory.second|qwen3:8b"
+      ],
+      "held": [
+        "rental.available|qwen2:7b",
+        "rental.available|qwen3:8b",
+        "rental.overlap|qwen2:7b",
+        "rental.overlap|qwen3:8b"
+      ],
+      "training": [
+        {
+          "id": "shop.net|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "support.latest|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.latest|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "verified"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "course.all|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "inventory.second|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "wrong"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    "shop": {
+      "already_passed": [
+        "course.all|qwen3:8b",
+        "inventory.second|qwen3:8b"
+      ],
+      "held": [
+        "shop.net|qwen2:7b",
+        "shop.net|qwen3:8b",
+        "shop.balanced|qwen2:7b",
+        "shop.balanced|qwen3:8b"
+      ],
+      "training": [
+        {
+          "id": "rental.available|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            4,
+            2
+          ]
+        },
+        {
+          "id": "rental.available|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "support.latest|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.latest|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "support.reopened|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "verified"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "course.all|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "inventory.second|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "wrong"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    "support": {
+      "already_passed": [
+        "shop.net|qwen2:7b",
+        "course.all|qwen3:8b",
+        "inventory.second|qwen3:8b"
+      ],
+      "held": [
+        "support.latest|qwen2:7b",
+        "support.latest|qwen3:8b",
+        "support.reopened|qwen2:7b",
+        "support.reopened|qwen3:8b"
+      ],
+      "training": [
+        {
+          "id": "rental.available|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            4,
+            2
+          ]
+        },
+        {
+          "id": "rental.available|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "rental.overlap|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "shop.net|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "shop.balanced|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "graph.two|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.two|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "verified"
+          },
+          "x": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "id": "graph.oneway|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "id": "course.all|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "course.one|qwen3:8b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "inventory.second|qwen2:7b",
+          "labels": {
+            "diagnostic": "abstain",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen2:7b",
+          "labels": {
+            "diagnostic": "wrong",
+            "repair": "abstain",
+            "switch": "wrong"
+          },
+          "x": [
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "id": "inventory.high|qwen3:8b",
+          "labels": {
+            "diagnostic": "verified",
+            "repair": "abstain",
+            "switch": "abstain"
+          },
+          "x": [
+            1,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "inputs_lf_sha256": {
+    "diagnostic_records.jsonl": "6b6b154b8767f9f3cb229c66d7b6a790575f64a64765ca78dd453eb398027203",
+    "example.json": "e6f5227be2bbf925039db90bd46e81daac5986ad42b37ac8d782d88e2cbc5e7d",
+    "routing_records.jsonl": "e883d5c9d25afba9b63af4f5dde8f4cf7aad92b9fb07dfe9869aee568f14c49e"
+  },
+  "lesson": {
+    "example": {
+      "comparisons": [
+        {
+          "a": "verify_more",
+          "b": "repair",
+          "missing_ids": [
+            "b",
+            "d",
+            "f",
+            "h"
+          ],
+          "p_a_beats_b": 0.930913688,
+          "rows": 4,
+          "source": "logistic"
+        },
+        {
+          "a": "verify_more",
+          "b": "switch",
+          "missing_ids": [
+            "b",
+            "c",
+            "f",
+            "g",
+            "h"
+          ],
+          "p_a_beats_b": 0.891961525,
+          "rows": 3,
+          "source": "logistic"
+        },
+        {
+          "a": "repair",
+          "b": "switch",
+          "missing_ids": [
+            "c",
+            "d",
+            "f",
+            "g"
+          ],
+          "p_a_beats_b": 0.991541295,
+          "rows": 4,
+          "source": "logistic"
+        }
+      ],
+      "order": [
+        "verify_more",
+        "repair",
+        "switch"
+      ],
+      "votes": {
+        "repair": 1.060627607,
+        "switch": 0.116497179,
+        "verify_more": 1.822875214
+      }
+    },
+    "probability": 0.943598829,
+    "trace": {
+      "after_first_step": 0.541570483,
+      "errors": [
+        0.5,
+        -0.5
+      ],
+      "gradients": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "means": [
+        2.0,
+        7.0
+      ],
+      "query": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "scales": [
+        1.0,
+        1
+      ],
+      "standardized": [
+        [
+          1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "weights": [
+        0.0,
+        0.166666667,
+        0.0
+      ]
+    }
+  },
+  "original": {
+    "cautious": {
+      "abstain": 20,
+      "calls": 26,
+      "coverage": 0.166666667,
+      "n": 24,
+      "revisions": 2,
+      "risk": 0.5,
+      "switches": 2,
+      "verified": 2,
+      "verified_fraction": 0.083333333,
+      "wrong": 2
+    },
+    "draft": {
+      "abstain": 21,
+      "calls": 24,
+      "coverage": 0.125,
+      "n": 24,
+      "revisions": 0,
+      "risk": 0.333333333,
+      "switches": 0,
+      "verified": 2,
+      "verified_fraction": 0.083333333,
+      "wrong": 1
+    },
+    "joint": {
+      "abstain": 20,
+      "calls": 45,
+      "coverage": 0.166666667,
+      "n": 24,
+      "revisions": 21,
+      "risk": 0.5,
+      "switches": 2,
+      "verified": 2,
+      "verified_fraction": 0.083333333,
+      "wrong": 2
+    },
+    "qwen2": {
+      "abstain": 21,
+      "calls": 45,
+      "coverage": 0.125,
+      "n": 24,
+      "revisions": 21,
+      "risk": 0.333333333,
+      "switches": 10,
+      "verified": 2,
+      "verified_fraction": 0.083333333,
+      "wrong": 1
+    },
+    "qwen3": {
+      "abstain": 19,
+      "calls": 45,
+      "coverage": 0.208333333,
+      "n": 24,
+      "revisions": 21,
+      "risk": 0.4,
+      "switches": 11,
+      "verified": 3,
+      "verified_fraction": 0.125,
+      "wrong": 2
+    },
+    "repair": {
+      "abstain": 21,
+      "calls": 45,
+      "coverage": 0.125,
+      "n": 24,
+      "revisions": 21,
+      "risk": 0.333333333,
+      "switches": 0,
+      "verified": 2,
+      "verified_fraction": 0.083333333,
+      "wrong": 1
+    },
+    "switch": {
+      "abstain": 19,
+      "calls": 45,
+      "coverage": 0.208333333,
+      "n": 24,
+      "revisions": 21,
+      "risk": 0.4,
+      "switches": 21,
+      "verified": 3,
+      "verified_fraction": 0.125,
+      "wrong": 2
+    },
+    "votes": {
+      "abstain": 20,
+      "calls": 45,
+      "coverage": 0.166666667,
+      "n": 24,
+      "revisions": 21,
+      "risk": 0.5,
+      "switches": 5,
+      "verified": 2,
+      "verified_fraction": 0.083333333,
+      "wrong": 2
+    }
+  },
+  "protocol": {
+    "evaluation": [
+      3000,
+      3047
+    ],
+    "features": [
+      "starts_with_qwen3",
+      "invalid_result",
+      "failed_checks",
+      "table_count"
+    ],
+    "methods": [
+      "draft",
+      "repair",
+      "switch",
+      "qwen2",
+      "qwen3",
+      "votes",
+      "joint",
+      "cautious",
+      "diagnostic",
+      "rpc",
+      "ridge"
+    ],
+    "starts": 24,
+    "strict_gate": [
+      2000,
+      2007
+    ],
+    "training_audit": [
+      1000,
+      1047
+    ]
+  },
+  "version": 1
+}

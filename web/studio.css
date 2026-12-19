@@ -88,4 +88,22 @@ dialog pre{background:var(--wash);padding:12px;border-radius:7px}#mini{display:n
 @media(max-width:990px){:root{--side:0px}aside{position:static;width:100%;display:flex;flex-direction:row;align-items:center;padding:9px 15px;gap:22px}#brand{padding:0;font-size:19px}nav{display:flex;overflow:auto;gap:6px;font-size:13px;margin:0}nav a{gap:6px!important;white-space:nowrap;width:auto;padding:8px 10px}nav small,#gpu,.local{display:none}#mini{display:inline;font-size:12px}.tools{gap:7px}header{height:47px;padding-inline:20px}.two{grid-template-columns:1fr}}
 @media(max-width:760px){aside{display:block;padding:12px 14px 7px}nav{margin-top:8px}nav a{font-size:13px}.crumb{display:none}header{justify-content:flex-end;padding:0 12px}.tools{width:100%;justify-content:flex-end}#mini{margin-right:auto}.wrap{padding:17px 13px 30px}.title{margin-bottom:14px}.layout{display:flex;flex-direction:column;gap:16px}.outputs,#settings{width:100%}.outputs{gap:16px}.node strong{font-size:12px}.node span{font-size:11px}.stats{grid-template-columns:1fr 1fr}h1{font-size:27px}#metrics div{padding:0 8px}#metrics b{font-size:16px}#metrics small{font-size:11px}.bar{padding-inline:14px}#settings fieldset,.foot{padding-inline:14px}#path{padding:20px 0}.node i{width:36px;height:36px}.node:not(:last-child):after{top:18px}.node .ico{width:19px;height:19px}#rationale{padding:11px 14px}.sub{gap:16px;padding-left:14px}#results{padding:13px}.editor pre{font-size:12px;padding:12px}.editor pre>span{padding-left:21px}.editor .flex{padding:8px}.title .segment{width:100%}.segment button{flex:1}.foot button{min-height:44px}#hint{min-height:auto}}
 @media(max-width:440px){.node span{display:none}.node strong{font-size:10.5px}.node{overflow-wrap:anywhere}#metrics{grid-template-columns:1fr 1fr;gap:9px}#metrics div:nth-child(2){border:0}.bar h2{font-size:15px}.bar{gap:6px}.bare{font-size:12px}.sub{gap:11px}#mini{font-size:11px}.tools button{padding:5px}.two{display:block}.two>.box{margin-bottom:15px}}
+#dayPicker{display:grid;grid-template-columns:repeat(7,1fr);border-bottom:1px solid var(--line)}
+#dayPicker button{display:block;border:0;border-radius:0;border-bottom:3px solid transparent;padding:15px 6px;font-size:14px}
+#dayPicker button span,.statgrid small{display:block;font-size:11px;color:var(--quiet);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+#dayPicker button[aria-pressed=true]{background:#edf9f6;color:var(--teal);border-color:var(--teal)}
+#dayContent{padding:20px 23px}#dayContent h2{font-size:20px;letter-spacing:-.3px}#dayContent p{margin-top:6px;color:var(--quiet);max-width:85ch}
+#labPanel{display:grid;gap:18px;margin-top:18px;grid-template-columns:minmax(0,1fr)}
+#labPanel .two{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+#labPanel .segment{display:inline-flex;flex-wrap:wrap}#labPanel .segment button{padding-inline:12px}
+#labPanel th,#labPanel td{padding:10px 12px}#labPanel .scroll{margin:10px 0}
+#labPanel .pad p,#dayContent p{line-height:1.65;font-size:14px}#labPanel h3{margin-top:18px}
+#labPanel #family{max-width:220px;display:block}#split p{overflow-wrap:anywhere}
+.statgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.statgrid div{background:#f2f7f7;border-radius:9px;padding:16px}.statgrid strong{display:block;font-size:24px;color:var(--teal);font-weight:620}
+.statgrid span{font-family:var(--mono);color:var(--quiet);font-size:13px}
+.vote,.rankrow{display:grid;grid-template-columns:95px 1fr 56px;align-items:center;gap:12px;font-size:14px;margin:10px 0;font-variant-numeric:tabular-nums}
+.rankrow{grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:8px 0}.vote meter{height:16px;margin:0}.vote meter::-webkit-meter-bar{background:#e3eeec}.vote meter::-webkit-meter-optimum-value{background:#0b907b}
+@media(max-width:920px){#labPanel .two{grid-template-columns:minmax(0,1fr)}#dayPicker{display:flex;flex-wrap:wrap}#dayPicker button{flex:1 1 24%;font-size:13px;padding:8px 4px}#labPanel .pad{padding:12px}.statgrid div{padding:10px}.statgrid strong{font-size:18px}.statgrid small{font-size:10px;letter-spacing:0}}
+@media(max-width:460px){.statgrid{grid-template-columns:1fr}#labPanel .segment button{font-size:12px;padding-inline:6px}#dayContent{padding:16px}#dayPicker button{font-size:12px}.statgrid div{display:flex;align-items:center;gap:12px}.statgrid small{margin:0 auto 0 0}.vote{grid-template-columns:80px 1fr 48px;gap:7px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

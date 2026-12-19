@@ -4,7 +4,7 @@ RelayRank helps developers catch SQL that executes successfully but returns the 
 
 ## Open the project, start the server and inspect a run
 
-On the development computer, open [Studio](http://127.0.0.1:8790/) while the launcher is running. Choose **Week 1** for the video, transcript, seven exercises, SQL examples and model records.
+On the development computer, open [Studio](http://127.0.0.1:8792/) while the launcher is running. Choose **Week 1** for the video, transcript, seven exercises, SQL examples and model records.
 
 On a new Windows machine, extract the ZIP and open the RelayRank directory in VS Code. Use Python 3.11 or newer with SQLite 3.37 or newer. From a PowerShell terminal in that directory, run these commands once.
 
@@ -14,7 +14,7 @@ python -m venv .venv
 .\Start_RelayRank.cmd
 ```
 
-For later sessions, double-click **Start_RelayRank.cmd**. The launcher prefers the local virtual environment. Leave its console open while you use the app. Stop it with Ctrl+C. If the port is occupied, run `.\.venv\Scripts\python.exe studio.py --port 8792 --open`. After a restart, refresh the browser to get the new session key. The bundled RelayRank_Lab.html provides a separate offline snapshot if you do not want to install packages.
+For later sessions, double-click **Start_RelayRank.cmd**. The launcher prefers the local virtual environment. Leave its console open while you use the app. Stop it with Ctrl+C. If the port is occupied, run `.\.venv\Scripts\python.exe studio.py --port 8793 --open`. After a restart, refresh the browser to get the new session key. The bundled RelayRank_Lab.html provides a separate offline snapshot if you do not want to install packages.
 
 ### Demo in under a minute
 

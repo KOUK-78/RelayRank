@@ -37,9 +37,10 @@ class Studio(unittest.TestCase):
 
     def test_workshop_and_video(self):
         self.assertEqual(len(self.config["tasks"]), 12)
-        self.assertEqual(len(self.config["policies"]), 9)
+        self.assertEqual(set(self.config["policies"]), set(studio.relay.OPTIONS))
+        self.assertTrue({"rpc","ridge"}.issubset(self.config["policies"]))
         self.assertIn("SQL playground", self.client.get("/").text)
-        for file in ("app.js", "workshop.js", "studio.css", "mark.svg"):
+        for file in ("app.js", "workshop.js", "ranking.js", "studio.css", "mark.svg"):
             self.assertEqual(self.client.get("/assets/"+file).status_code, 200)
         video = self.client.get("/assets/walkthrough.mp4", headers={"Range":"bytes=0-11"})
         self.assertEqual(video.status_code, 206)
@@ -47,8 +48,21 @@ class Studio(unittest.TestCase):
         self.assertEqual(self.client.get("/assets/studio.py").status_code, 404)
         lesson = self.client.get("/api/workshop").json()
         self.assertEqual(lesson["week"]["total"], 111)
+        self.assertEqual(len(lesson["chapters"]), 7)
         self.assertEqual((len(lesson["script"]), len(lesson["quiz"])), (8, 10))
         self.assertEqual(self.client.get("/api/benchmark").json()["diagnostic_strict"]["verified"], 4)
+
+    def test_ranked_episode_and_lesson(self):
+        data = self.client.get("/api/week2").json()
+        self.assertEqual(len(data["folds"]),6)
+        self.assertEqual(len(data["comparison"]),22)
+        for method in ("rpc","ridge"):
+            row = wait_for_completion(self.client, self.submit(policy=method))
+            self.assertEqual(row["status"], "public_pass")
+            d = row["result"]["decision"]
+            self.assertEqual(d["support"],17)
+            self.assertEqual(d["ranking"][0],"diagnostic")
+            self.assertEqual(len(d["comparisons"]),3)
 
     def test_request_boundaries(self):
         for headers in ({}, self.headers | {"Origin":"https://example.org"}):

@@ -4,6 +4,8 @@ from tasks import QUESTIONS, check, prompt, revision_prompt
 
 
 def run(calls):
+    if type(calls) is not int or calls not in (1, 2):
+        raise ValueError("Choose one or two calls")
     task = "college.never_submitted.v1"
     records = replay_index()
     first, second = "qwen2:7b", "qwen3:8b"

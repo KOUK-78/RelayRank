@@ -6,9 +6,28 @@ from unittest.mock import patch
 from day1 import run
 from mastery import next_action
 from relay import run as route
+from practice import replay
+from week1 import evidence
 
 
 class FailClosed(unittest.TestCase):
+    def test_practice_matches_day1(self):
+        for calls in (1,2):
+            with redirect_stdout(StringIO()) as captured:
+                decision=run(calls)
+            previous=[line for line in captured.getvalue().splitlines() if line=="SWITCH"]+[decision]
+            self.assertEqual([a["action"] for a in replay(calls)],previous)
+
+    def test_sql_and_counts(self):
+        data=evidence()
+        self.assertEqual(data["total"],18+72+21)
+        for variants in data["sql"].values():
+            self.assertEqual(variants["NOT EXISTS"]["verdict"],"pass")
+            self.assertEqual(variants["invalid"]["verdict"],"invalid")
+        combined=data["sql"]["combined"]
+        self.assertEqual(combined["NOT IN"]["got"],[])
+        self.assertEqual(combined["row filter"]["got"],[1,2,3])
+        self.assertEqual(combined["NOT EXISTS"]["got"],[2,3])
     def test_no_zero_call_attempt(self):
         with self.assertRaises(ValueError), redirect_stdout(StringIO()):
             run(0)

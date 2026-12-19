@@ -1,4 +1,4 @@
-"""Day 1 hard-mode practical. Run python mastery.py after implementing the function."""
+"""Week 1 worked practical and seven executable checks."""
 import unittest
 
 
@@ -7,7 +7,11 @@ def next_action(verdicts, used, limit):
     call is possible and ABSTAIN if not. Reject invalid budgets with ValueError.
     used and limit are integers and must satisfy 1 <= used <= limit <= 2.
     """
-    raise NotImplementedError("Implement next_action here for your practical exam")
+    if type(used) is not int or type(limit) is not int or not 1 <= used <= limit <= 2:
+        raise ValueError("Require one or two attempts within the call budget")
+    if list(verdicts) == ["pass"] * 4:
+        return "ACCEPT"
+    return "ABSTAIN" if used == limit else "SWITCH"
 
 
 class Practical(unittest.TestCase):

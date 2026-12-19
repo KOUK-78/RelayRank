@@ -1,0 +1,6 @@
+*
+!*.py
+!*.sql
+!*.json
+!*.jsonl
+!Dockerfile

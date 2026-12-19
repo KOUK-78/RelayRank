@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RelayRank · SQL routing lab</title>
+<style>
+:root{--ink:#152d35;--quiet:#48636a;--line:#d3dedb;--sea:#086554;--paper:#f6f7f3;--pale:#e3f3ea;--bad:#943515}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}
+main,header>div,nav{max-width:1110px;margin:auto;padding:0 24px}header{background:#102e36;color:white}
+header>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:19px;padding-bottom:17px}
+header strong{font:600 23px/1.2 Georgia,serif;letter-spacing:-.7px}header em{color:#9ae7cd;font-style:normal}
+small,.eyebrow,header span,th{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}
+header span{color:#c1dad6}nav{display:flex;overflow:auto;gap:21px}
+nav button{border:none;background:transparent;color:var(--quiet);border-bottom:3px solid transparent;border-radius:0;padding:16px 1px;font-size:15px;white-space:nowrap}
+nav button.on{color:var(--sea);border-color:var(--sea)}.bar{background:white;border-bottom:1px solid var(--line)}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.15}h1{font-size:clamp(35px,5vw,55px);margin:10px 0}h2{font-size:27px;margin:32px 0 13px}h3{font-size:18px;line-height:1.28}
+section{padding:33px 0 55px}.lede{color:var(--quiet);font-size:17px;max-width:800px;margin:8px 0 22px}
+.eyebrow,a{color:var(--sea)}.small{font-size:14px;color:var(--quiet);margin:10px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:#153941;color:white;border-radius:12px;margin:21px 0 14px}
+.stats div{padding:16px 22px;display:flex;flex-direction:column;gap:2px}.stats span{font-size:14px;color:#d4e4e3}.stats b{font:500 37px/1.18 Georgia,serif;color:#a5efd1}
+.panel,fieldset,details{border:1px solid var(--line);padding:18px 22px;background:white;border-radius:10px;margin:12px 0;min-width:0}
+label{font-weight:550;font-size:14px}button,select{font:inherit;border:1px solid #95aca9;border-radius:7px;background:white;color:var(--ink);padding:9px 12px;cursor:pointer}
+select{display:block;width:100%;margin-top:4px}.controls{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:16px}
+input{accent-color:var(--sea);width:17px;height:17px;vertical-align:middle;margin:0 7px 2px 0}
+.row{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.cols{display:grid;gap:21px;grid-template-columns:1fr 1fr}.cols>div{min-width:0}
+pre{background:#102e36;border-radius:8px;color:#e6faf2;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 Consolas,monospace}
+code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+th,td{text-align:left;padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e5eeec;color:#355b5c}td:first-child{font-weight:550}
+.scroll{overflow:auto}tr.chosen{background:var(--pale)}.flag{padding:5px 10px;font-weight:650;border-radius:6px;font-size:14px;background:#f4edda;color:#755128}
+.good,.verified,.pass{color:var(--sea);background:var(--pale)}.wrong,.fail,.invalid{color:var(--bad);background:#ffebe3}
+.primary{background:var(--sea);color:white;border-color:var(--sea);font-weight:600}.primary:hover{background:#064d42}
+fieldset{margin:20px 0}legend{font-weight:650;padding:0 6px}fieldset label{display:block;padding:9px 11px;background:#f5f8f7;border-radius:6px;margin:7px 0;font-size:15px;font-weight:400}
+summary{cursor:pointer;font-weight:650}details p{margin:.7em 0}#research,#test{max-width:870px;margin:auto}#plan progress{accent-color:var(--sea);width:100%}
+#examResult{padding:9px;font-weight:650}p{margin:11px 0}.score{border-left:4px solid var(--sea);background:#e5f1ed;padding:10px 14px;margin:14px 0}
+#checks{display:flex;gap:7px;flex-wrap:wrap}.label{font-weight:600;font-size:14px}.day{display:grid;grid-template-columns:40px 1fr;gap:9px;align-items:baseline}.day span{font:600 14px Consolas,monospace;color:var(--sea)}
+#research h1{font-size:40px}#research pre{font-size:15px}#research li{margin-bottom:12px}footer{font-size:13px;color:var(--quiet);padding:18px 0 30px;border-top:1px solid var(--line)}
+@media(max-width:710px){main,header>div,nav{padding-left:15px;padding-right:15px}.stats{grid-template-columns:1fr 1fr}.stats div{padding:13px 17px}.controls,.cols{grid-template-columns:1fr}.panel,fieldset,details{padding:15px}.cols{gap:0}section{padding-top:23px}header span{font-size:10px}th,td{padding:8px}#research table{display:block;overflow:auto}}
+@media print{section[hidden]{display:block}section{break-before:page}nav,.bar{display:none}body{background:white}pre{color:#182930;background:#e1eeeb}}
+</style></head>
+<body><header><div><strong>Relay<em>Rank</em></strong><span>SQL routing lab &nbsp; / &nbsp; V2</span></div></header>
+<div class="bar"><nav aria-label="Lab sections">
+<button class="on" data-page="lab">Replay explorer</button><button data-page="test">01 &nbsp; Mastery test</button><button data-page="plan">02 &nbsp; 30-day plan</button><button data-page="research">03 &nbsp; Research</button>
+</nav></div>
+<main>
+<section id="lab">
+<div class="eyebrow">12 SQL tasks &nbsp; / &nbsp; 6 schemas &nbsp; / &nbsp; 2 starting models</div>
+<h1>Should we trust the revision?</h1>
+<p class="lede">Inspect a real model response on a synthetic database. Change the revision rule or verification checks to see which answers survive an independent audit.</p>
+<noscript>Open this file in a browser with JavaScript enabled for interactive exercises. The research section is also available as RESEARCH.md in the ZIP.</noscript>
+<div class="panel">
+<div class="controls">
+<label>SQL task<select id="task"></select></label>
+<label>First model<select id="first"><option>qwen2:7b</option><option selected>qwen3:8b</option></select></label>
+<label>Revision rule<select id="method"></select></label>
+</div>
+<div class="row" style="margin-top:17px"><label><input type="checkbox" id="strict" checked>Apply eight extra checks before release</label><button id="mistake">Show a missed error</button></div>
+</div>
+<div class="stats" id="stats"></div>
+<p class="small">Totals above use all 24 starts under the selected rule. Calls are the model requests the policy would have used. This page reads recorded results offline.</p>
+<div class="panel">
+<div class="row"><div class="eyebrow">Selected case</div><span id="verdict" class="flag"></span></div>
+<h3 id="request"></h3>
+<div class="cols"><div><span class="label" id="draftTitle"></span><pre id="draft"></pre></div><div><span class="label" id="revisionTitle"></span><pre id="revision"></pre></div></div>
+<div id="checks"></div><p id="reason"></p>
+<details><summary>Inspect the first draft’s test results</summary><div class="scroll"><table><thead><tr><th>Test</th><th>Expected IDs</th><th>Returned IDs</th></tr></thead><tbody id="evidence"></tbody></table></div></details>
+</div>
+<h2>Policy comparison</h2>
+<div class="scroll"><table><thead><tr><th>Rule</th><th>Verified</th><th>Wrong</th><th>Withheld</th><th>Calls</th><th>Coverage</th></tr></thead><tbody id="board"></tbody></table></div>
+<p class="small">A verified answer passed 48 fresh generated databases. A wrong answer passed the selected public checks and then failed at least one fresh database. Withheld cases stay out of the answer. This is the follow-up protocol. The original pilot has different tests.</p>
+</section>
+<section id="test" hidden>
+<div class="eyebrow">01 / Hard mode · 20 min quiz + 40 min practical</div>
+<h1>Day 1 mastery test</h1>
+<p>Answer all ten questions from memory before you reveal the explanations. Each correct answer earns one point. Aim for 8/10 and all seven Python tests.</p>
+<form id="exam"><div id="questions"></div><button class="primary" type="submit">Grade my answers</button> <button type="button" id="reset">Try again</button><div role="status" id="examResult"></div></form>
+<h2>Write the decision function</h2>
+<p>In the extracted project, implement <code>next_action(verdicts, used, limit)</code> in <code>mastery.py</code>. Require four passes, respect the call limit and reject invalid budgets. Run the command below. The exercise starts incomplete by design.</p>
+<pre>python mastery.py</pre>
+<label><input type="checkbox" id="practical">I independently passed all seven practical tests.</label>
+<div id="ready" class="score" role="status"></div>
+<p class="small">The Python result is self-reported here. The quiz is automatically graded in this browser. Your answers stay on this device.</p>
+</section>
+<section id="plan" hidden>
+<div class="eyebrow">02 / 30 study days · start whenever ready</div>
+<h1>From first replay to demo</h1>
+<p class="lede">Use two focused hours on college days. Add an hour on weekends for a new test or a second implementation. Keep the rest of your placement-prep time for DSA, core CS and speaking.</p>
+<div class="panel"><div class="row"><strong id="progressText"></strong><button id="export">Save progress as text</button></div><progress value="0" max="30" id="progress"></progress>
+<p class="small" id="saveHint">Tick a day only after producing its evidence. Progress is saved in this browser when local storage is available.</p></div>
+<p>Each day, spend the first hour reading the named source and predicting its behavior. Use the second hour to implement, test, and explain what changed. On a missed checkpoint, repeat that block before advancing.</p>
+<div id="calendar"></div>
+</section>
+<section id="research" hidden><div class="eyebrow">03 / A testable research direction</div>@@RESEARCH@@</section>
+<footer>RelayRank · Archived local model outputs · Synthetic SQLite fixtures · No network requests required</footer>
+</main>
+<script type="application/json" id="payload">@@DATA@@</script>
+<script>
+const data=JSON.parse(document.getElementById('payload').textContent);
+const $=id=>document.getElementById(id);
+const names={draft:'Draft only',repair:'Same-model repair',switch:'Switch model',qwen3:'Qwen3 revision',joint:'Joint expected utility',cautious:'Cautious routing',diagnostic:'Qwen3 + failing example'};
+const buttons=document.querySelectorAll('nav button');
+function tab(id){
+ for(const item of document.querySelectorAll('main section'))item.hidden=item.id!==id;
+ for(const b of buttons){b.classList.toggle('on',b.dataset.page===id);b.setAttribute('aria-pressed',String(b.dataset.page===id))}
+}
+buttons.forEach(b=>b.onclick=()=>tab(b.dataset.page));
+for(const task of Object.keys(data.tasks))$('task').add(new Option(task,task));
+for(const [k,v] of Object.entries(names))$('method').add(new Option(v,k));
+$('task').value='support.latest';$('method').value='diagnostic';
+function show(){
+ const meth=$('method').value, suffix=$('strict').checked?'_strict':'', selected=data.scores[meth+suffix];
+ const r=selected.runs.find(x=>x.task===$('task').value&&x.source===$('first').value),m=selected.metrics;
+ const state=data.states[r.task+'|'+r.source], revised=r.action==='repair'||r.action==='switch';
+ const cand=revised?state[meth==='diagnostic'?'diagnostic':r.action]:state.draft;
+ $('stats').innerHTML=[['Verified',m.verified],['Wrong',m.wrong],['Withheld',m.abstain],['Model calls',m.calls]].map(([k,v])=>'<div><b>'+v+'</b><span>'+k+'</span></div>').join('');
+ $('verdict').className='flag '+r.result;
+ $('verdict').textContent={verified:'Verified',wrong:'Incorrect release',abstain:'Withheld'}[r.result];
+ $('request').textContent=data.tasks[r.task];
+ $('draftTitle').textContent='Draft · '+r.source;
+ $('draft').textContent=state.draft.sql||'No usable SQL';
+ $('revisionTitle').textContent=revised?(r.action==='switch'?'Switch':'Repair')+' · '+cand.model:'No second call';
+ $('revision').textContent=revised?(cand.sql||'No usable SQL'):r.action==='draft'?'The draft passed the four public fixtures.':'The policy chose to stop after the failed draft.';
+ $('checks').innerHTML=cand.checks.map(t=>'<span class="flag '+t.verdict+'">'+t.name+' · '+t.verdict+'</span>').join('');
+ $('reason').textContent=r.blocked?'The extra gate caught a failure and withheld this candidate.':r.passed===null?'No query was released.':('Independent audit passed '+r.passed+' of 48 databases. '+(r.result==='wrong'?'The public tests missed an error.':'This evidence is limited to these fixtures.'));
+ $('evidence').innerHTML=state.draft.checks.map(t=>'<tr><td>'+t.name+'</td><td>'+JSON.stringify(t.expected)+'</td><td>'+(t.observed===null?'Invalid result':JSON.stringify(t.observed))+'</td></tr>').join('');
+ $('board').innerHTML=Object.entries(names).map(([k,v])=>{let a=data.scores[k+suffix].metrics;return '<tr class="'+(k===meth?'chosen':'')+'"><td>'+v+'</td><td>'+a.verified+'</td><td>'+a.wrong+'</td><td>'+a.abstain+'</td><td>'+a.calls+'</td><td>'+(a.coverage*100).toFixed(1)+'%</td></tr>'}).join('');
+}
+for(const id of ['method','strict','task','first'])$(id).onchange=show;
+$('mistake').onclick=()=>{$('strict').checked=false;$('task').value='inventory.second';$('first').value='qwen3:8b';$('method').value='diagnostic';show()};
+show();
+let score=null;
+function mark(){
+ $('ready').textContent=score===null?'Ready for grading once you complete the quiz.':score<8?'Review the missed concepts, then try again.':$('practical').checked?'Day 2 threshold met based on quiz and self-reported practical.':'Quiz passed. Complete all seven practical tests to qualify for Day 2.';
+}
+function drawQuiz(){
+ $('questions').innerHTML=data.quiz.map(([q,options],i)=>'<fieldset><legend>'+(i+1)+'. '+q+'</legend>'+options.map((s,j)=>'<label><input required type="radio" name="q'+i+'" value="'+j+'">'+s+'</label>').join('')+'<p id="ex'+i+'" hidden></p></fieldset>').join('');
+ $('examResult').textContent=''; score=null;mark();
+}
+drawQuiz();
+$('exam').onsubmit=e=>{
+ e.preventDefault();const answers=new FormData($('exam'));score=0;
+ data.quiz.forEach(([q,options,correct,why],i)=>{
+  const ok=answers.get('q'+i)===String(correct);score+=Number(ok);
+  const p=$('ex'+i);p.hidden=false;p.textContent=(ok?'Correct. ':'Review. ')+why;p.className=ok?'good':'wrong';
+ });
+ $('examResult').textContent='Your quiz score is '+score+'/10.';mark();
+};
+$('questions').onchange=()=>{if(score!==null){score=null;$('examResult').textContent='Answers changed. Grade again.';mark()}};
+$('practical').onchange=mark;
+$('reset').onclick=()=>{drawQuiz();$('test').scrollIntoView()};
+const key='relayrank.lab.2.days';let done=new Set();
+try{done=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(i=>Number.isInteger(i)&&i>=0&&i<30))}catch(e){$('saveHint').textContent='Browser storage unavailable. Save progress as text before closing.'}
+function update(){ $('progress').value=done.size;$('progressText').textContent=done.size+' of 30 study days complete';try{localStorage.setItem(key,JSON.stringify([...done]))}catch(e){$('saveHint').textContent='Use the progress export to retain this checklist.'} }
+const phases={0:'Week 1 · Python and SQL',7:'Week 2 · Machine learning',14:'Week 3 · Transformers and research',21:'Week 4 · Backend and deployment',28:'Portfolio and interview'};
+data.plan.forEach(([title,job,check,source],i)=>{
+ if(phases[i]){const h=document.createElement('h2');h.textContent=phases[i];$('calendar').append(h)}
+ let box=document.createElement('div');box.className='panel day';box.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span><div><label><input type="checkbox">'+title+'</label><p>'+job+'</p><p><strong>Evidence</strong> · '+check+'</p><code>'+source+'</code></div>';
+ const cb=box.querySelector('input');cb.checked=done.has(i);cb.onchange=()=>{if(cb.checked)done.add(i);else done.delete(i);update()};$('calendar').append(box);
+});update();
+$('export').onclick=()=>{
+ const txt=data.plan.map(([title],i)=>(done.has(i)?'[x] ':'[ ] ')+(i+1)+' '+title).join('\n');
+ const uri=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));const a=document.createElement('a');a.href=uri;a.download='RelayRank_progress.txt';a.click();setTimeout(()=>URL.revokeObjectURL(uri),2000);
+};
+</script></body></html>

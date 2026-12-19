@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.db*
+*.log
+runtime/
+export/
+.vscode/
+new_*.jsonl

@@ -1,0 +1,112 @@
+{
+  "notice": "Synthetic format example only. X = [number of schema tables, number of visible check failures, seconds left]. Query is a new state. Missing arms are unobserved.",
+  "arms": [
+    "verify_more",
+    "repair",
+    "switch"
+  ],
+  "rows": [
+    {
+      "id": "a",
+      "x": [
+        2,
+        0,
+        60
+      ],
+      "order": [
+        "verify_more",
+        "repair",
+        "switch"
+      ]
+    },
+    {
+      "id": "b",
+      "x": [
+        6,
+        1,
+        140
+      ],
+      "order": [
+        "switch",
+        "repair"
+      ]
+    },
+    {
+      "id": "c",
+      "x": [
+        2,
+        1,
+        18
+      ],
+      "order": [
+        "repair",
+        "verify_more"
+      ]
+    },
+    {
+      "id": "d",
+      "x": [
+        5,
+        0,
+        100
+      ],
+      "order": [
+        "switch",
+        "verify_more"
+      ]
+    },
+    {
+      "id": "e",
+      "x": [
+        7,
+        1,
+        160
+      ],
+      "order": [
+        "switch",
+        "repair",
+        "verify_more"
+      ]
+    },
+    {
+      "id": "f",
+      "x": [
+        2,
+        0,
+        45
+      ],
+      "order": [
+        "verify_more"
+      ]
+    },
+    {
+      "id": "g",
+      "x": [
+        2,
+        0,
+        30
+      ],
+      "order": [
+        "verify_more",
+        "repair"
+      ]
+    },
+    {
+      "id": "h",
+      "x": [
+        4,
+        1,
+        50
+      ],
+      "order": [
+        "repair",
+        "switch"
+      ]
+    }
+  ],
+  "query": [
+    3,
+    0,
+    35
+  ]
+}

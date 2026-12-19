@@ -55,6 +55,7 @@ class History:
         self.lock=threading.RLock()
         self.pool=ThreadPoolExecutor(max_workers=1,thread_name_prefix="routing")
         self.current=None
+        self.unsaved={}
         self.stop=threading.Event()
 
     def submit(self,spec):
@@ -114,6 +115,14 @@ class History:
                     with self.db:
                         self.db.execute("INSERT INTO episodes VALUES (?,?)",(item["id"],json.dumps(item)))
                         self.db.execute("DELETE FROM episodes WHERE rowid NOT IN (SELECT rowid FROM episodes ORDER BY rowid DESC LIMIT 100)")
+                except sqlite3.Error as exc:
+                    LOG.warning("Could not save episode %s (%s)",item["id"],type(exc).__name__)
+                    # A failed write must leave a pollable terminal state without releasing a query.
+                    item.update(status="failed",result=None,events=[],
+                                message="History write failed. No answer released. Check storage and retry.")
+                    self.unsaved[item["id"]]=item
+                    if len(self.unsaved)>100:
+                        del self.unsaved[next(iter(self.unsaved))]
                 finally:
                     self.current=None
 
@@ -121,6 +130,8 @@ class History:
         with self.lock:
             if self.current and self.current["id"]==uid:
                 return copy.deepcopy(self.current)
+            if uid in self.unsaved:
+                return copy.deepcopy(self.unsaved[uid])
             row=self.db.execute("SELECT body FROM episodes WHERE id=?",(uid,)).fetchone()
             if row:
                 return json.loads(row[0])
@@ -129,6 +140,8 @@ class History:
     def history(self):
         with self.lock:
             items=[json.loads(x[0]) for x in self.db.execute("SELECT body FROM episodes ORDER BY rowid DESC LIMIT 100")]
+            items.extend(self.unsaved.values())
+            items=sorted(items,key=lambda row:row["started"],reverse=True)[:100]
             if self.current:
                 items.insert(0,self.current)
             return [{k:v[k] for k in ["id","started","settings","status","duration_ms"]} for v in items]

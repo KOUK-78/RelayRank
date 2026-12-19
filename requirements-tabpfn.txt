@@ -1,0 +1,4 @@
+# Optional CPU experiment. No model weights are distributed.
+tabpfn==9.0.0
+torch
+numpy

@@ -62,14 +62,9 @@ def ridge(xs, ys, query):
 
 
 def tabpfn(xs, ys, query):
-    """Optional non-commercial experiment. Requires separate package and model access."""
-    import numpy as np
-    from tabpfn import TabPFNClassifier
-    from tabpfn.constants import ModelVersion
-    model = TabPFNClassifier.create_default_for_version(ModelVersion.V3_5)
-    model.fit(np.asarray(xs, dtype=float), np.asarray(ys, dtype=int))
-    prob = model.predict_proba(np.asarray([query], dtype=float))
-    return float(prob[0, list(model.classes_).index(1)])
+    """Optional model with an explicitly configured local checkpoint."""
+    from tabular import local_model, predict
+    return predict(local_model(),xs,ys,[query])[0]
 
 
 def rank(arms, rows, query, predict=logistic):
@@ -119,4 +114,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     data = json.loads(args.file.read_text(encoding="utf-8"))
     backend = tabpfn if args.backend == "tabpfn" else logistic
+    if backend is tabpfn:
+        from tabular import availability
+        if availability()["status"]!="ready":
+            parser.error("TabPFN unavailable. Run python tabular.py for dependency and checkpoint status.")
     print(json.dumps(rank(data["arms"], data["rows"], data["query"], backend), indent=2))

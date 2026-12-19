@@ -18,7 +18,8 @@ REVISIONS = ("repair","switch")
 def grade(task, record):
     sql=record["sql"]
     tests=public(task,sql)
-    passed=all(t["verdict"]=="pass" for t in tests)
+    passed=(len(tests)==4 and tuple(t["name"] for t in tests)==PUBLIC
+            and all(t["verdict"]=="pass" for t in tests))
     count=audit(task,sql) if passed else None
     label=("verified" if count==AUDITS else "wrong") if passed else "abstain"
     return dict(sql=sql,model=record["model"],checks=tests,audits_passed=count,result=label)

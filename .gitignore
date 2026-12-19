@@ -2,9 +2,16 @@ __pycache__/
 *.py[cod]
 .env*
 .venv/
+.venv-*/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
 *.db*
 *.log
 runtime/
 export/
 .vscode/
 new_*.jsonl
+RelayRank_Practice.html
+runtime-practice.html

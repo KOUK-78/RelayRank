@@ -4,6 +4,15 @@ Decide whether to spend another model call on a failed SQL draft. RelayRank runs
 
 **[Week 1 from scratch](LESSONS.md)** · [Week 2 ranking lab](WEEK2.md) · [Research results and interview demo](PORTFOLIO.md) · [Setup and troubleshooting](WEEK1.md)
 
+**[Week 3 experiments](WEEK3.md)** · [Engineering review](REVIEW.md) · [Frozen pilot](PROTOCOL.md)
+
+Open **RelayRank_Practice.html** from the extracted package to work through 21 lessons offline. From a source checkout, run the following commands to create the same practice book and your first editable exercise.
+
+```powershell
+python coach.py --html RelayRank_Practice.html
+python coach.py 1
+```
+
 ## Run in PowerShell
 
 Use Python 3.11+ with SQLite 3.37+. In the extracted RelayRank directory, run the following commands. The launcher opens [Studio](http://127.0.0.1:8792/) on Windows. Replay requires no GPU or model downloads.
@@ -201,4 +210,4 @@ The full suite includes the API packages. For a standard-library-only start, use
 
 Read tasks.py and predict whether a student who submitted both assignments should appear for each question. Write those three expected ID lists before reading FIXTURES. Check your answer against the mixed fixture. Then explain why a SQL predicate on an individual row can disagree with a condition about the whole student.
 
-The next engineering milestone is adding new schema families and independent tests, then collecting matched training outcomes. The proposed full research stack, offline database migration in evaluation.sql, TabPFN comparison and production training pipeline are future work.
+The new library pilot withheld all four starts. The next milestone is to test the ordering failure on fresh families and measure whether guidance beats a fixed rule at the same cost. The optional TabPFN adapter still needs a real checkpoint run. See WEEK3.md and REVIEW.md.

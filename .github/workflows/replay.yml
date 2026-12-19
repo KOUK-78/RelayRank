@@ -11,10 +11,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.14'
-      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install -r requirements.txt numpy
       - run: python -m unittest discover -v
       - run: python mastery.py
       - run: python week2.py --check
+      - run: python week3.py --check
+      - run: python coach.py --html runtime-practice.html
+      - run: node test_practice.cjs runtime-practice.html
       - name: Check JavaScript syntax
         shell: pwsh
         run: |

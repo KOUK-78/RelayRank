@@ -1,6 +1,6 @@
 # RelayRank research tools
 
-Start with [WEEK1.md](WEEK1.md) for the interactive Studio, the worked exercises and verification log. The commands below run the earlier CLI, study and authenticated API separately.
+Start the combined release with [WEEK4.md](WEEK4.md). It serves Studio on port 8794 and the authenticated API on 8765. The commands below run the earlier CLI, study and API separately. Stop the combined deployment before starting another server on 8765.
 
 Open RelayRank_Lab.html in a browser for a standalone replay explorer, quiz, 30-day roadmap and study notes. Open RelayRank_Lesson.html for the original college SQL lesson. The lab embeds a snapshot of the experiment. The Python programs rerun the SQLite checks for the recorded candidates. No online service or GPU is needed for replay.
 
@@ -21,7 +21,7 @@ python -m unittest -v test_day1 test_bench
 
 The first pair ends in ACCEPT and ABSTAIN. The ticket example passes after a revision and the inventory case is withheld despite four public passes. A returned SQL statement is a candidate for this finite exercise. The exploratory router is unsuitable for arbitrary production queries. The only tasks are the entries in catalog.py. Trace candidates include rejected SQL, so use only the answer field as an accepted output.
 
-The original study compares eight policies across six held-out families. The follow-up reevaluates seven policies with and without the extra gate on a fresh suite. Use RESEARCH.md to interpret the different audit distributions. The machine-readable results are in results. The older README.md describes the v1 college service.
+The original study compares eight policies across six held-out families. The follow-up reevaluates seven policies with and without the extra gate on a fresh suite. Use RESEARCH.md to interpret the different audit distributions. The machine-readable results are in results. The README also covers the separate v1 college service.
 
 ## Your mastery test
 
@@ -60,13 +60,6 @@ python relay.py --task support.latest --first qwen3:8b --policy diagnostic --str
 
 This command generates one new episode. The revision decision uses the archived training folds. Live results can vary. To collect a separate batch use `python catalog.py --out new_routing_records.jsonl`. The counterexample collector `python diagnostics.py --out new_diagnostics.jsonl` always uses the bundled initial drafts. Both resume from matching prompt hashes. Keep original and new generations separate. The optional TabPFN backend in rank.py is a separate research dependency. No TabPFN results are reported.
 
-## Optional offline container
+## Optional container
 
-The Dockerfile packages the replay CLI only. Run with a local Docker Linux daemon and access to the base image during the build.
-
-```powershell
-docker build -t relayrank-lab .
-docker run --rm --network none relayrank-lab
-```
-
-The host Python path was tested. The Docker build remains unverified because the local Docker engine was unavailable.
+The current Dockerfile packages Studio and the replay API together. See [the release runbook](WEEK4.md#monitoring-and-deployment) for Compose startup, the named volume and probes. The local validation used the files listed in the Dockerfile in an empty directory. The local Docker engine was unavailable for image verification.

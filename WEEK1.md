@@ -4,7 +4,7 @@ RelayRank helps developers catch SQL that executes successfully but returns the 
 
 ## Open the project, start the server and inspect a run
 
-On the development computer, open [Studio](http://127.0.0.1:8792/) while the launcher is running. Choose **Week 1** for the video, transcript, seven exercises, SQL examples and model records.
+On the development computer, open [Studio](http://127.0.0.1:8794/) while the launcher is running. Choose **Week 1** for the video, transcript, seven exercises, SQL examples and model records.
 
 On a new Windows machine, extract the ZIP and open the RelayRank directory in VS Code. Use Python 3.11 or newer with SQLite 3.37 or newer. From a PowerShell terminal in that directory, run these commands once.
 
@@ -21,7 +21,7 @@ For later sessions, double-click **Start_RelayRank.cmd**. The launcher prefers t
 1. Open **Playground**, choose **Replay** and press **Reset**. The default task is **Latest ticket status**, with Qwen3 8B, guided repair, two calls and strict verification.
 2. Click **Run replay** or press Ctrl+Enter. Inspect **Checks**. The first query passes two of four fixtures. The repaired SQL passes all four and eight additional checks. **Event log** shows the sequence. **Export** saves the episode as JSON.
 3. Choose **1 call** and run again. RelayRank withholds the failed draft. You can still inspect the rejected candidate. Only the `result.answer` field represents released SQL.
-4. Reset, select **Second-highest stock** and run it. The draft passes the initial checks, then fails the extra gate. Open **Run history** to compare episodes and **Benchmarks** to compare seven policies.
+4. Reset, select **Second-highest stock** and run it. The draft passes the initial checks, then fails the extra gate. Open **Run history** to compare episodes and **Benchmarks** to compare eleven policies.
 
 The initial screen can reopen a saved successful demo. Click **Run replay** for a new measurement. The elapsed time for replay measures local lookup and verification. Model generation time is separate.
 

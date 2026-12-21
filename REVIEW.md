@@ -1,6 +1,6 @@
 # RelayRank engineering review
 
-**Hiring decision for a campus AI/ML role — advance to a technical interview.** The strongest evidence is a reproducible experiment that found a failure, traced it to a query and kept the original result intact. The current scope supports a portfolio demonstration. It does not yet establish reliable service on unfamiliar databases or an advantage for a learned router.
+**Ready for a local portfolio demo.** The key remaining product risk is low coverage on unfamiliar schemas. The [Week 4 release](WEEK4.md) includes a combined launcher, measured ranker optimization, authenticated API metrics, restart tests and an interactive comparison. Shared production deployment remains unverified.
 
 RelayRank helps a developer decide whether to use a second model call after a SQL draft fails. The system can repair the query, switch models, supply one failed public example, or withhold the answer. It operates on registered synthetic tasks with known answers. An arbitrary production question rarely comes with those answers. That gap defines the product boundary.
 
@@ -41,15 +41,17 @@ A cost-sensitive customer may prefer the draft. Guided correction used 21 extra 
 
 ### 4 · Cost and latency need separate measurements
 
-**Medium priority.** `learned.scores_for` calls the classifier for each request. `rank.fit_linear` runs 300 optimization steps. Training rows are cached, while fitted parameters are recomputed. The four draft timings include 97.4 s and 143.4 s for the first request to each model and 1.8 s and 0.9 s for the following requests. Those were different tasks with very different loading times. Six total calls cannot establish a dependable p95.
+**Measured in Week 4.** The ranker previously ran 300 gradient steps per fit on each request. A bounded cache now retains the fitted weights and training scales. Across 528 matched local HTTP replays, p95 changed from 35.20 to 4.29 ms. All selected actions, call counts and audited results matched. The learned subset still showed a 32.37 ms p95 because the first fit has a cost. Inspect the [raw before](results/release/before_http.csv) and [after](results/release/week4_http.csv) samples.
 
-**Next change.** Cache fitted parameters by training digest, excluded schema, feature version, action pair and relevant reward settings. Keep scaling parameters with each fit. Confirm identical scores with a cold and warm cache and test invalidation when a label changes. Interleave repeated runs on identical tasks. Record load, generation, check, queue and total time separately with the sample count for each model. Keep replays and live requests in different distributions.
+**Remaining work.** Real cold and warm timings are separate. Eight archived model generations and two live smoke requests cannot characterize sustained throughput or tail latency. Run a longer workload with fixed residency, concurrency, and latency objectives before committing to a service target.
 
 ### 5 · Failure handling needs explicit operational boundaries
 
 **Fixed in this release.** The offline grader could treat a missing list of checks as a pass. `study.grade` now requires the four named checks. A failed Studio history insert could leave a completed request unreachable. `studio.History` now retains a bounded in-memory failure record and withholds the result. The regression test makes SQLite read-only, polls the failed request, restores writes and verifies a subsequent run.
 
-**Residual risk.** Those failure records disappear after restart. Studio runs one episode at a time. A model request in progress may hold the worker until the call returns. For shared use, add a durable job lifecycle, cancellation that reaches the model call, per-user isolation and a tested overload policy. Keep the current demo on loopback.
+**Week 4 fixes.** The serving path now requires all four named public fixtures. The API defaults to strict checks after an inventory draft passed the public examples and failed fixture 2006. Four concurrent v2 evaluations are allowed and a fifth gets a retryable 429. The test suite covers recovery after saturation, malformed numeric input, runtime ownership, token rotation and shutdown.
+
+**Residual risk.** Those failure records disappear after restart. Studio runs one episode at a time. A model request in progress may hold the worker until the call returns. For shared use, add a durable job lifecycle, cancellation that reaches the model call, per-user isolation and a sustained concurrent load test. Keep the current demo on loopback.
 
 ## What to show in a five-minute interview
 

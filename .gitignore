@@ -9,9 +9,12 @@ __pycache__/
 *.pth
 *.db*
 *.log
+*.token
+node_modules/
 runtime/
 export/
 .vscode/
 new_*.jsonl
 RelayRank_Practice.html
 runtime-practice.html
+runtime-dashboard.html

@@ -1,0 +1,1068 @@
+{
+  "logistic": {
+    "fitted_pairs": 16,
+    "failed_starts": 21,
+    "folds": [
+      {
+        "family": "course",
+        "pairs": [
+          {
+            "pair": [
+              "repair",
+              "switch"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 16,
+            "missing": 0,
+            "p_first": [
+              0.5,
+              0.0012245702295155768,
+              0.0012245702295155768
+            ]
+          },
+          {
+            "pair": [
+              "repair",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 14,
+            "missing": 0,
+            "p_first": [
+              0.9428042918369584,
+              0.9428042918369584,
+              0.05719570816304161
+            ]
+          },
+          {
+            "pair": [
+              "switch",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 14,
+            "missing": 0,
+            "p_first": [
+              0.8686125869178785,
+              0.979455782479838,
+              0.21427455606212895
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "task": "course.all",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 1.4428042918369584,
+              "switch": 1.3686125869178785,
+              "diagnostic": 0.1885831212451632
+            },
+            "order": [
+              "repair",
+              "switch",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "course.one",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 0.944028862066474,
+              "switch": 1.9782312122503223,
+              "diagnostic": 0.07773992568320365
+            },
+            "order": [
+              "switch",
+              "repair",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "course.one",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.05842027839255719,
+              "switch": 1.2130499858326134,
+              "diagnostic": 1.7285297357748295
+            },
+            "order": [
+              "diagnostic",
+              "switch",
+              "repair"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "graph",
+        "pairs": [
+          {
+            "pair": [
+              "repair",
+              "switch"
+            ],
+            "model": "constant",
+            "training": [
+              1,
+              4
+            ],
+            "labels": [
+              1
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 16,
+            "missing": 0,
+            "p_first": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "pair": [
+              "repair",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 13,
+            "missing": 0,
+            "p_first": [
+              0.9428042918369584,
+              0.05719570816304161,
+              0.9428042918369584,
+              0.05719570816304161
+            ]
+          },
+          {
+            "pair": [
+              "switch",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              3,
+              4
+            ],
+            "labels": [
+              3
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 14,
+            "missing": 0,
+            "p_first": [
+              0.8637461125059239,
+              0.031503365152574264,
+              0.931255481893659,
+              0.031503365152574264
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "task": "graph.two",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 1.9428042918369584,
+              "switch": 0.8637461125059239,
+              "diagnostic": 0.19344959565711772
+            },
+            "order": [
+              "repair",
+              "switch",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "graph.two",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 1.0571957081630416,
+              "switch": 0.031503365152574264,
+              "diagnostic": 1.9113009266843841
+            },
+            "order": [
+              "diagnostic",
+              "repair",
+              "switch"
+            ]
+          },
+          {
+            "task": "graph.oneway",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 1.9428042918369584,
+              "switch": 0.931255481893659,
+              "diagnostic": 0.12594022626938262
+            },
+            "order": [
+              "repair",
+              "switch",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "graph.oneway",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 1.0571957081630416,
+              "switch": 0.031503365152574264,
+              "diagnostic": 1.9113009266843841
+            },
+            "order": [
+              "diagnostic",
+              "repair",
+              "switch"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "inventory",
+        "pairs": [
+          {
+            "pair": [
+              "repair",
+              "switch"
+            ],
+            "model": "constant",
+            "training": [
+              1,
+              4
+            ],
+            "labels": [
+              1
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 17,
+            "missing": 0,
+            "p_first": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "pair": [
+              "repair",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 16,
+            "missing": 0,
+            "p_first": [
+              0.9428042918369584,
+              0.9428042918369584,
+              0.05719570816304161
+            ]
+          },
+          {
+            "pair": [
+              "switch",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              3,
+              4
+            ],
+            "labels": [
+              3
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 15,
+            "missing": 0,
+            "p_first": [
+              0.9584784998612403,
+              0.9584784998612403,
+              0.07490326165384471
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "task": "inventory.second",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 0.9428042918369584,
+              "switch": 1.9584784998612403,
+              "diagnostic": 0.0987172083018013
+            },
+            "order": [
+              "switch",
+              "repair",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "inventory.high",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 0.9428042918369584,
+              "switch": 1.9584784998612403,
+              "diagnostic": 0.0987172083018013
+            },
+            "order": [
+              "switch",
+              "repair",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "inventory.high",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.05719570816304161,
+              "switch": 1.0749032616538448,
+              "diagnostic": 1.8679010301831136
+            },
+            "order": [
+              "diagnostic",
+              "switch",
+              "repair"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "rental",
+        "pairs": [
+          {
+            "pair": [
+              "repair",
+              "switch"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 15,
+            "missing": 0,
+            "p_first": [
+              0.9661692869614014,
+              0.03383071303859869,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "pair": [
+              "repair",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 13,
+            "missing": 0,
+            "p_first": [
+              0.9428042918369584,
+              0.05719570816304161,
+              0.9428042918369584,
+              0.05719570816304161
+            ]
+          },
+          {
+            "pair": [
+              "switch",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 13,
+            "missing": 0,
+            "p_first": [
+              0.7111367927993824,
+              0.09218990321648292,
+              0.8686125869178785,
+              0.036438165453117594
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "task": "rental.available",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 1.9089735787983597,
+              "switch": 0.744967505837981,
+              "diagnostic": 0.3460589153636593
+            },
+            "order": [
+              "repair",
+              "switch",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "rental.available",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.09102642120164031,
+              "switch": 1.0583591901778844,
+              "diagnostic": 1.8506143886204756
+            },
+            "order": [
+              "diagnostic",
+              "switch",
+              "repair"
+            ]
+          },
+          {
+            "task": "rental.overlap",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 1.4428042918369584,
+              "switch": 1.3686125869178785,
+              "diagnostic": 0.1885831212451632
+            },
+            "order": [
+              "repair",
+              "switch",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "rental.overlap",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.5571957081630416,
+              "switch": 0.5364381654531176,
+              "diagnostic": 1.9063661263838407
+            },
+            "order": [
+              "diagnostic",
+              "repair",
+              "switch"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "shop",
+        "pairs": [
+          {
+            "pair": [
+              "repair",
+              "switch"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 16,
+            "missing": 0,
+            "p_first": [
+              4.29294304056612e-05,
+              4.29294304056612e-05,
+              4.29294304056612e-05
+            ]
+          },
+          {
+            "pair": [
+              "repair",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 14,
+            "missing": 0,
+            "p_first": [
+              0.05719570816304161,
+              0.9428042918369584,
+              0.05719570816304161
+            ]
+          },
+          {
+            "pair": [
+              "switch",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              4,
+              4
+            ],
+            "labels": [
+              4
+            ],
+            "query": [
+              3,
+              4
+            ],
+            "ties": 14,
+            "missing": 0,
+            "p_first": [
+              0.42274525131822205,
+              0.9922497744386753,
+              0.42274525131822205
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "task": "shop.net",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.05723863759344727,
+              "switch": 1.4227023218878165,
+              "diagnostic": 1.5200590405187362
+            },
+            "order": [
+              "diagnostic",
+              "switch",
+              "repair"
+            ]
+          },
+          {
+            "task": "shop.balanced",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 0.942847221267364,
+              "switch": 1.9922068450082697,
+              "diagnostic": 0.0649459337243663
+            },
+            "order": [
+              "switch",
+              "repair",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "shop.balanced",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.05723863759344727,
+              "switch": 1.4227023218878165,
+              "diagnostic": 1.5200590405187362
+            },
+            "order": [
+              "diagnostic",
+              "switch",
+              "repair"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "support",
+        "pairs": [
+          {
+            "pair": [
+              "repair",
+              "switch"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 15,
+            "missing": 0,
+            "p_first": [
+              0.03383071303859869,
+              0.03383071303859869,
+              0.03383071303859869,
+              0.03383071303859869
+            ]
+          },
+          {
+            "pair": [
+              "repair",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 15,
+            "missing": 0,
+            "p_first": [
+              0.9428042918369584,
+              0.05719570816304161,
+              0.9428042918369584,
+              0.05719570816304161
+            ]
+          },
+          {
+            "pair": [
+              "switch",
+              "diagnostic"
+            ],
+            "model": "logistic",
+            "training": [
+              2,
+              4
+            ],
+            "labels": [
+              2
+            ],
+            "query": [
+              4,
+              4
+            ],
+            "ties": 15,
+            "missing": 0,
+            "p_first": [
+              0.9753398162827001,
+              0.7730940912464968,
+              0.9753398162827001,
+              0.7730940912464968
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "task": "support.latest",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 0.976635004875557,
+              "switch": 1.9415091032441014,
+              "diagnostic": 0.08185589188034159
+            },
+            "order": [
+              "switch",
+              "repair",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "support.latest",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.09102642120164031,
+              "switch": 1.7392633782078981,
+              "diagnostic": 1.1697102005904616
+            },
+            "order": [
+              "switch",
+              "diagnostic",
+              "repair"
+            ]
+          },
+          {
+            "task": "support.reopened",
+            "source": "qwen2:7b",
+            "votes": {
+              "repair": 0.976635004875557,
+              "switch": 1.9415091032441014,
+              "diagnostic": 0.08185589188034159
+            },
+            "order": [
+              "switch",
+              "repair",
+              "diagnostic"
+            ]
+          },
+          {
+            "task": "support.reopened",
+            "source": "qwen3:8b",
+            "votes": {
+              "repair": 0.09102642120164031,
+              "switch": 1.7392633782078981,
+              "diagnostic": 1.1697102005904616
+            },
+            "order": [
+              "switch",
+              "diagnostic",
+              "repair"
+            ]
+          }
+        ]
+      }
+    ],
+    "strict_replay": {
+      "metrics": {
+        "n": 24,
+        "verified": 3,
+        "wrong": 0,
+        "abstain": 21,
+        "calls": 45,
+        "switches": 8,
+        "coverage": 0.125,
+        "risk": 0.0
+      },
+      "runs": [
+        {
+          "task": "rental.available",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "repair"
+        },
+        {
+          "task": "rental.available",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "repair"
+        },
+        {
+          "task": "rental.overlap",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen2:7b",
+          "action": "draft",
+          "calls": 1,
+          "result": "verified",
+          "passed": 48,
+          "blocked": false,
+          "preference": "draft"
+        },
+        {
+          "task": "shop.net",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "shop.balanced",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "support.latest",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "support.reopened",
+          "source": "qwen3:8b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "repair"
+        },
+        {
+          "task": "graph.two",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "repair"
+        },
+        {
+          "task": "graph.oneway",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "course.all",
+          "source": "qwen2:7b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "repair"
+        },
+        {
+          "task": "course.all",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "calls": 1,
+          "result": "verified",
+          "passed": 48,
+          "blocked": false,
+          "preference": "draft"
+        },
+        {
+          "task": "course.one",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "course.one",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "diagnostic"
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": false,
+          "preference": "switch"
+        },
+        {
+          "task": "inventory.second",
+          "source": "qwen3:8b",
+          "action": "draft",
+          "calls": 1,
+          "result": "abstain",
+          "passed": null,
+          "blocked": true,
+          "preference": "draft"
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen2:7b",
+          "action": "switch",
+          "calls": 2,
+          "result": "abstain",
+          "passed": null,
+          "blocked": true,
+          "preference": "switch"
+        },
+        {
+          "task": "inventory.high",
+          "source": "qwen3:8b",
+          "action": "repair",
+          "calls": 2,
+          "result": "verified",
+          "passed": 48,
+          "blocked": false,
+          "preference": "diagnostic"
+        }
+      ]
+    }
+  },
+  "tabpfn": null,
+  "checkpoint_access": "unavailable",
+  "python": "3.12.13",
+  "download_error": "URLError",
+  "preflight": {
+    "status": "unavailable",
+    "missing": [
+      "tabpfn"
+    ],
+    "checkpoint_found": false
+  }
+}

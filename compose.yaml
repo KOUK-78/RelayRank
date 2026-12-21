@@ -1,0 +1,19 @@
+services:
+  relayrank:
+    build: .
+    ports:
+      - "127.0.0.1:8794:8794"
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - relay-data:/opt/relay/runtime
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 45s
+volumes:
+  relay-data:

@@ -6,7 +6,7 @@ import json
 import time
 from catalog import QUESTIONS, load_rows, message
 from models import MODELS, fingerprint, generate, private_server
-from verify_sql import public
+from verify_sql import PUBLIC, public
 from policy import context
 from study import choose, grade, RULES
 from diagnostics import EXAMPLES, build, TARGET
@@ -14,6 +14,10 @@ from stress import stress
 import learned
 
 OPTIONS=RULES+("diagnostic",)+learned.METHODS
+
+
+class IncompleteChecks(Exception):
+    """A verifier failed to return the registered set of public results."""
 
 
 @lru_cache(maxsize=1)
@@ -75,6 +79,9 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
         tests=public(task,sql)
         trace.append({"model":model,"checks":tests,"candidate":sql})
         emit("checks",model=model,checks=tests,attempt=len(trace))
+        if (tuple(t.get("name") for t in tests) != PUBLIC
+                or any(t.get("verdict") not in ("pass","fail","invalid") for t in tests)):
+            raise IncompleteChecks
         if time.monotonic()>=deadline:
             raise TimeoutError
         return sql,tests
@@ -103,16 +110,21 @@ def run(task, first=MODELS[0], policy="cautious", calls=2, price=0., harm=2.,
             sql,tests=ask(target,build(task,sql) if use_example else message(task,sql),use_example)
         else:
             emit("decision",**info)
-        if info["action"]!="abstain" and len(tests)==4 and all(r["verdict"]=="pass" for r in tests):
+        if info["action"]!="abstain" and all(r["verdict"]=="pass" for r in tests):
             if strict:
                 out["gate"]=stress(task,sql)
                 emit("gate",**out["gate"])
-                if not out["gate"]["passed"]:
+                if out["gate"].get("passed") is not True:
                     out["reason"]="Extra verification failed"
                     return out
             if time.monotonic()>=deadline:
                 raise TimeoutError
             out.update(state="public_pass",answer=sql)
+    except IncompleteChecks:
+        out["reason"]="Incomplete public verification"
+        if "decision" not in out:
+            out["decision"]=dict(action="abstain",reason=out["reason"])
+            emit("decision",**out["decision"])
     except TimeoutError:
         out["reason"]="Time budget exhausted"
     return out

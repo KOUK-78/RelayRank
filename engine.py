@@ -7,7 +7,7 @@ from uuid import uuid4
 from models import ROOT, MODELS, generate, replay_index, fingerprint
 from rank import rank
 from store import PROFILES
-from tasks import check, prompt, revision_prompt
+from tasks import FIXTURES, check, prompt, revision_prompt
 
 
 def choose(profile, base, seconds, cap):
@@ -123,7 +123,8 @@ class Engine:
             if not extended:
                 checks.extend(self.inspect(task,aid,sql,extra=True))
             self.guard(rid)
-            if all(c.verdict=="pass" for c in checks):
+            complete = len(checks)==4 and [c.check_id for c in checks]==[f[0] for f in FIXTURES]
+            if complete and all(c.verdict=="pass" for c in checks):
                 self.decision(rid,"accept","All four public fixtures passed")
                 return self.store.finish(rid,"accepted","All four public fixtures passed",sql)
             failed = ", ".join(c.check_id for c in checks if c.verdict!="pass")

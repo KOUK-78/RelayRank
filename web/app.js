@@ -1,6 +1,7 @@
 import {workshop, benchmark} from './workshop.js';
 const $=id=>document.getElementById(id);
 const icons={
+ overview:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
  flow:'M5 6h14M5 18h14M8 6v12M16 6v12M3 4h4v4H3zM17 16h4v4h-4z',
  clock:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l4 2',
  history:'M3 10a9 9 0 1 1 2 8M3 4v6h6M12 7v5l4 2',
@@ -83,6 +84,15 @@ function eventText(e){
  }
 }
 function render(r){
+ if(r.status==='ready'){
+  display=null;
+  $('path').innerHTML='<p class="pad">Run a query to see each routing step.</p>';
+  $('status').textContent='Ready';$('status').className='badge';
+  $('rationale').textContent='Choose a task, policy and model call limit.';
+  $('metrics').replaceChildren();$('export').disabled=true;
+  $('results').textContent='SQL, checks and events appear after a run.';
+  return;
+ }
  display=r;
  const events=r.events, all=k=>events.filter(e=>e.kind===k), start=all('generate'),cand=all('candidate'),tests=all('checks'),dec=all('decision')[0],gate=all('gate')[0];
  const running=isRunning(r),pass=r.status==='public_pass',end=!running,n=start.length;
@@ -163,12 +173,21 @@ async function historyView(){
  });
 }
 async function navigate(){
- currentPage=['history','bench','week','quiz','ranking'].includes(location.hash.slice(1))?location.hash.slice(1):'play';
+ currentPage=['play','history','bench','week','quiz','ranking'].includes(location.hash.slice(1))?location.hash.slice(1):'overview';
  if(currentPage!=='week')document.querySelector('#week video').pause();
  list('main section').forEach(s=>s.hidden=s.id!==currentPage);
  list('nav a').forEach(a=>{if(a.hash==='#'+currentPage){a.setAttribute('aria-current','page');$('crumb').textContent=a.textContent}else a.removeAttribute('aria-current')});
+ document.title='RelayRank · '+$('crumb').textContent;
  alertUser(null);
  try{
+  if(currentPage==='overview'){
+   const {mountDashboard}=await import('./dashboard.js');
+   const data=await api('week4');
+   mountDashboard($('overview'),data,{operations:()=>api('operations'),replay:async spec=>{
+    if(active||waiting){alertUser(Error('Wait for the current run to finish.'));return}
+    apply(spec);location.hash='play';await start();
+   }});
+  }
   if(currentPage==='history')await historyView();
   if(currentPage==='bench')await benchmark(api,policies);
   if(currentPage==='ranking'){
@@ -176,7 +195,7 @@ async function navigate(){
    await rankingLab(api,policies);
   }
   if(['week','quiz'].includes(currentPage))await workshop(api,esc);
- }catch(e){alertUser(e)}
+ }catch(e){if(currentPage==='overview')$('overview').textContent='Check that Studio v4 is running and reload this page.';alertUser(e)}
  window.scrollTo(0,0);
 }
 async function monitor(){
@@ -222,7 +241,7 @@ async function init(){
  setup=await api('setup');
  if(!setup.policies.includes('rpc')){
   $('config').disabled=true;$('submit').disabled=true;$('reset').disabled=true;
-  throw Error('This window is connected to an older Studio server. Start the current launcher and open http://127.0.0.1:8792/ for Week 2.');
+  throw Error('This window is connected to an older Studio server. Start the current launcher and open http://127.0.0.1:8794/.');
  }
  Object.keys(setup.tasks).forEach((id,i)=>{names[id]=taskTitles[i];$('task').add(new Option(names[id],id))});
  setup.models.forEach(m=>$('first').add(new Option(model(m),m)));
@@ -233,7 +252,8 @@ async function init(){
  else{
   const example=rows.find(r=>!r.settings.live && r.settings.task==='support.latest' && r.settings.first==='qwen3:8b' && r.settings.calls===2 && r.settings.policy==='diagnostic' && r.settings.strict && r.status==='public_pass');
   if(example){apply(example.settings);render(await api('runs/'+example.id))}
-  else await start();
+  else if(currentPage==='play')await start();
+  else render({events:[],status:'ready',settings:settings(),message:'Set your budget and run a replay.'});
  }
 }
 init().catch(alertUser);

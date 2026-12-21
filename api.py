@@ -3,6 +3,7 @@ import hmac
 import re
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
+from threading import BoundedSemaphore
 from typing import Literal
 
 from fastapi import FastAPI, Header, Request
@@ -13,12 +14,14 @@ from pydantic import BaseModel, ConfigDict, Field
 from models import MODELS, installed
 from store import Fault, PROFILES
 from tasks import QUESTIONS
+from telemetry import Monitor
 
 ID_PATTERN = r"[A-Za-z0-9_.:-]{1,96}"
+REPLAY_LIMIT = 4
 
 
 class Body(BaseModel):
-    model_config = ConfigDict(extra="forbid", strict=True)
+    model_config = ConfigDict(extra="forbid", strict=True, allow_inf_nan=False)
 
 
 class Submit(Body):
@@ -33,7 +36,7 @@ class Feedback(Body):
 
 
 class Replay(Body):
-    strict: bool = False
+    strict: bool = True
     task: str = Field(max_length=80)
     first: str = Field(default=MODELS[0],max_length=40)
     policy: str = Field(default="cautious",max_length=30)
@@ -50,10 +53,11 @@ def error_response(status, code, message):
 
 
 def build(engine, token):
-    if not token or not token.isascii():
-        raise ValueError("Require a nonempty ASCII access token")
+    if not token or not token.isascii() or not token.isprintable() or any(c.isspace() for c in token):
+        raise ValueError("Require a nonempty visible ASCII access token without whitespace")
     store = engine.store
     pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="relay")
+    replay_slots = BoundedSemaphore(REPLAY_LIMIT)
 
     @asynccontextmanager
     async def lifespan(app):
@@ -61,13 +65,23 @@ def build(engine, token):
         pool.shutdown(wait=True)
 
     app = FastAPI(title="RelayRank", docs_url=None, redoc_url=None, openapi_url=None, lifespan=lifespan)
+    monitor=Monitor()
+
+    def execute_tracked(rid):
+        row=engine.execute(rid)
+        monitor.record("live" if engine.port else "replay",row["state"],len(store.trace(rid)["attempts"]))
 
     @app.middleware("http")
     async def authorize(request:Request, call_next):
         incoming = request.headers.get("Authorization", "")
         if not hmac.compare_digest(incoming.encode(), ("Bearer "+token).encode()):
             return error_response(401, "unauthorized", "Invalid bearer token")
-        return await call_next(request)
+        response = await call_next(request)
+        response.headers["Cache-Control"] = "no-store"
+        return response
+
+    # Count failed authentication too. Only resolved route templates become labels.
+    monitor.attach(app,"/metrics",store.queue_depth)
 
     @app.exception_handler(Fault)
     async def fault_handler(request, exc):
@@ -111,7 +125,7 @@ def build(engine, token):
             raise Fault(400,"invalid_key","Supply a valid Idempotency-Key")
         row, created = store.submit(body.model_dump(), idempotency_key)
         if created:
-            pool.submit(engine.execute,row["run_id"])
+            pool.submit(execute_tracked,row["run_id"])
         return JSONResponse(row, status_code=202 if created else 200)
 
     @app.get("/v1/runs/{run_id}")
@@ -142,9 +156,17 @@ def build(engine, token):
     @app.post("/v2/replay")
     def replay(body:Replay):
         from relay import run
+        if not replay_slots.acquire(blocking=False):
+            return error_response(429,"busy","Replay capacity reached. Retry later.")
         try:
-            return run(**body.model_dump())
+            result=run(**body.model_dump())
+            monitor.record("replay",result["state"],len(result["trace"]))
+            return result
         except ValueError:
             return error_response(422,"invalid","Unknown catalog identifier or invalid parameter")
+        except (KeyError, OSError):
+            return error_response(503,"unavailable","Recorded data unavailable")
+        finally:
+            replay_slots.release()
 
     return app

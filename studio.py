@@ -18,6 +18,7 @@ from datetime import datetime, timezone
 
 import uvicorn
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
@@ -26,6 +27,8 @@ import relay
 from models import ROOT, MODELS, private_server
 from catalog import QUESTIONS, SCHEMAS
 from week1 import evidence
+from telemetry import Monitor
+from export_dashboard import dashboard_data
 
 WEB=ROOT/"web"
 RUNTIME=ROOT/"runtime"
@@ -56,6 +59,7 @@ class History:
         self.pool=ThreadPoolExecutor(max_workers=1,thread_name_prefix="routing")
         self.current=None
         self.unsaved={}
+        self.monitor=Monitor()
         self.stop=threading.Event()
 
     def submit(self,spec):
@@ -111,6 +115,7 @@ class History:
                 if self.stop.is_set() or status=="cancelled":
                     status,message,result="cancelled","Cancelled. No answer released.",None
                 item.update(status=status,result=result,message=message,duration_ms=stamp())
+                attempts=sum(e["kind"]=="generate" for e in item["events"])
                 try:
                     with self.db:
                         self.db.execute("INSERT INTO episodes VALUES (?,?)",(item["id"],json.dumps(item)))
@@ -124,6 +129,7 @@ class History:
                     if len(self.unsaved)>100:
                         del self.unsaved[next(iter(self.unsaved))]
                 finally:
+                    self.monitor.record("live" if live else "replay",item["status"],attempts)
                     self.current=None
 
     def lookup(self,uid):
@@ -199,7 +205,13 @@ def create_app(path=None):
 
     app=FastAPI(lifespan=lifespan,openapi_url=None,docs_url=None,redoc_url=None)
     app.state.ledger=ledger
+    ledger.monitor.attach(app,"/api/metrics",lambda: 0)
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=["localhost","127.0.0.1"])
+
+    @app.exception_handler(RequestValidationError)
+    async def invalid_request(request, exc):
+        # Avoid echoing untrusted or non-JSON input such as NaN into an error body.
+        return JSONResponse({"detail":"Review the run settings and numeric limits."},status_code=422)
 
     @app.middleware("http")
     async def local_only(request:Request,call_next):
@@ -224,9 +236,23 @@ def create_app(path=None):
 
     @app.get("/assets/{name}")
     def asset(name:str):
-        if name not in ("app.js","studio.css","workshop.js","ranking.js","mark.svg","walkthrough.mp4"):
+        if name not in ("app.js","studio.css","workshop.js","ranking.js","mark.svg","walkthrough.mp4","dashboard.js","dashboard.css"):
             raise HTTPException(404)
         return FileResponse(WEB/name)
+
+    @app.get("/healthz")
+    def health():
+        with ledger.lock:
+            ledger.db.execute("SELECT 1 FROM episodes LIMIT 1").fetchone()
+        return {"status":"ok","version":4}
+
+    @app.get("/api/operations")
+    def operations():
+        return dict(ledger.monitor.summary(),active=ledger.current is not None)
+
+    @app.get("/api/week4")
+    def week4_data():
+        return dashboard_data()
 
     @app.get("/api/setup")
     def setup():

@@ -4,7 +4,7 @@ After a failed SQL draft, the router can ask the original model to repair it, sw
 
 ## Start here
 
-On the development machine, open [Week 2](http://127.0.0.1:8792/#ranking). For a new installation follow [the setup guide](WEEK1.md). To learn SQL, Python loops and verification first, use [the seven beginner lessons](LESSONS.md).
+On the development machine, open [Week 2](http://127.0.0.1:8794/#ranking). For a new installation follow [the setup guide](WEEK1.md). To learn SQL, Python loops and verification first, use [the seven beginner lessons](LESSONS.md).
 
 The original experiment and follow-up use different databases. Keep their metrics separate. Everything below uses archived generations. All commands run from the RelayRank directory, with Python 3.11+ and SQLite 3.37+. Only Studio and the full HTTP tests require the packages in requirements.txt.
 

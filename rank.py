@@ -4,40 +4,60 @@ from itertools import combinations
 import json
 import math
 from pathlib import Path
+from typing import NamedTuple
 
 
-def standardize(xs, ys, query):
+def _scale(row, means, scales):
+    if len(row) != len(means) or not all(math.isfinite(v) for v in row):
+        raise ValueError("Expected a matching finite feature vector")
+    return [1.0] + [(v - mu) / s for v, mu, s in zip(row, means, scales)]
+
+
+def _training_data(xs, ys):
     """Fit scaling only on observed training rows. Leave the bias column unscaled."""
-    if not xs or not query or len(xs)!=len(ys) or any(
-        len(row)!=len(query) or any(not math.isfinite(v) for v in row)
-        for row in [*xs, query]
+    if not xs or not xs[0] or len(xs)!=len(ys) or any(
+        len(row)!=len(xs[0]) or any(not math.isfinite(v) for v in row)
+        for row in xs
     ) or any(not math.isfinite(y) for y in ys):
-        raise ValueError("Require equally sized, finite training rows, targets and query")
+        raise ValueError("Require equally sized, finite training rows and targets")
     means = [sum(col) / len(xs) for col in zip(*xs)]
     scales = [math.sqrt(sum((v - mean)**2 for v in col) / len(xs)) or 1
               for col, mean in zip(zip(*xs), means)]
 
-    def features(x):
-        return [1.0] + [(v - mu) / s for v, mu, s in zip(x, means, scales)]
-
-    return [features(row) for row in xs], features(query), means, scales
+    return [_scale(row, means, scales) for row in xs], means, scales
 
 
-def fit_linear(xs, ys, query, *, binary, trace=None):
+def standardize(xs, ys, query):
+    data, means, scales = _training_data(xs, ys)
+    return data, _scale(query, means, scales), means, scales
+
+
+def _predict(weights, row, binary):
+    value = sum(w * x for w, x in zip(weights, row))
+    if not binary:
+        return value
+    return 1 / (1 + math.exp(-max(-50, min(50, value))))
+
+
+class LinearModel(NamedTuple):
+    means: tuple
+    scales: tuple
+    weights: tuple
+    binary: bool
+
+    def predict(self, query):
+        return _predict(self.weights, _scale(query, self.means, self.scales), self.binary)
+
+
+def train_linear(xs, ys, *, binary, trace=None, trace_query=None):
     """Full-batch gradient descent on cross-entropy or half squared error plus L2."""
     if binary and any(not 0<=y<=1 for y in ys):
         raise ValueError("Expected probabilities or binary labels")
-    data, query_row, means, scales = standardize(xs, ys, query)
-    weights = [0.0] * (1 + len(query))
-
-    def predict(row):
-        value = sum(w * x for w, x in zip(weights, row))
-        if not binary:
-            return value
-        return 1 / (1 + math.exp(-max(-50, min(50, value))))
+    data, means, scales = _training_data(xs, ys)
+    weights = [0.0] * (1 + len(means))
 
     for step in range(300):
-        errors = [predict(row) - y for row, y in zip(data, ys)]
+        errors = [_predict(weights, row, binary) - y for row, y in zip(data, ys)]
         gradients = []
         for j, column in enumerate(zip(*data)):
             grad = sum(e * x for e, x in zip(errors, column)) / len(data)
@@ -45,10 +65,15 @@ def fit_linear(xs, ys, query, *, binary, trace=None):
             gradients.append(grad + penalty)
         weights = [w-g/len(weights) for w,g in zip(weights, gradients)]
         if trace is not None and step==0:
+            query_row = _scale(trace_query, means, scales)
             trace.update(means=means, scales=scales, standardized=data, query=query_row,
                          errors=errors, gradients=gradients, weights=weights,
-                         after_first_step=predict(query_row))
-    return predict(query_row)
+                         after_first_step=_predict(weights, query_row, binary))
+    return LinearModel(tuple(means), tuple(scales), tuple(weights), binary)
+
+
+def fit_linear(xs, ys, query, *, binary, trace=None):
+    return train_linear(xs, ys, binary=binary, trace=trace, trace_query=query).predict(query)
 
 
 def logistic(xs, ys, query, trace=None):

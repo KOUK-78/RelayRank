@@ -16,8 +16,21 @@ jobs:
       - run: python mastery.py
       - run: python week2.py --check
       - run: python week3.py --check
+      - run: python week4.py
+      - run: python week4.py --folder results/release
+      - run: python deploy.py --smoke
       - run: python coach.py --html runtime-practice.html
       - run: node test_practice.cjs runtime-practice.html
+      - name: Verify desktop and mobile Studio and the standalone report
+        shell: pwsh
+        run: |
+          npm install --no-save --package-lock=false playwright@1.65.0
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npx playwright install chromium
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python export_dashboard.py runtime-dashboard.html
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node test_browser.cjs runtime-dashboard.html
       - name: Check JavaScript syntax
         shell: pwsh
         run: |
@@ -25,3 +38,14 @@ jobs:
             Get-Content -LiteralPath $src.FullName -Raw -Encoding utf8 | node --input-type=module --check
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           }
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose config --quiet
+      - run: docker compose -p relayrank-ci up --build --wait --wait-timeout 120
+      - run: docker compose -p relayrank-ci exec -T relayrank python deploy.py --probe
+      - run: docker compose -p relayrank-ci exec -T relayrank python deploy.py --smoke
+      - if: always()
+        run: docker compose -p relayrank-ci down -v

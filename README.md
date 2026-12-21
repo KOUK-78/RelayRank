@@ -2,9 +2,40 @@
 
 Decide whether to spend another model call on a failed SQL draft. RelayRank runs local checks, ranks available corrections, and withholds candidates that fail the release tests. You can inspect the proposed query, the expected rows and the evidence behind the decision.
 
+**[Start and operate the release](WEEK4.md)** · [Measured before and after](results/release/week4.json) · [API contract](openapi.json)
+
 **[Week 1 from scratch](LESSONS.md)** · [Week 2 ranking lab](WEEK2.md) · [Research results and interview demo](PORTFOLIO.md) · [Setup and troubleshooting](WEEK1.md)
 
 **[Week 3 experiments](WEEK3.md)** · [Engineering review](REVIEW.md) · [Frozen pilot](PROTOCOL.md)
+
+## Run in PowerShell
+
+Use Python 3.11+ with SQLite 3.37+. In the extracted RelayRank directory, run the following commands. The launcher opens [Studio](http://127.0.0.1:8794/) on Windows. Replay requires no GPU or model downloads.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe deploy.py --smoke
+.\Start_RelayRank.cmd
+```
+
+Open **Week 2 → Day 10 → Run ranked replay** and inspect the event log. Try **1 call** to see a failed draft withheld. The live option needs both pinned local Ollama models. The main demo uses saved candidates and runs the SQL checks again.
+
+The combined launcher starts Studio on 8794 and the authenticated API on 8765. Double-click **Start_RelayRank.cmd** on later visits. If you only want to explore the measurements, open **RelayRank_Overview.html** from the release ZIP. Choose **Explore replays** for 1,056 precomputed combinations of task, model, policy, budget and gate. No server is needed for this view.
+
+### What changed in this release
+
+| Check | Observed result |
+|---|---|
+| Same 528 HTTP replay requests before and after the update | p95 fell from 35.20 ms to 4.29 ms. All actions, call counts and audit outcomes matched. The timer excludes model inference. |
+| Guided repair with the extra gate, 24 starts | Four verified, zero wrong, 20 withheld, 45 calls. Coverage was 16.7% and observed risk was 0/4. |
+| Separate frozen library pilot | Guided repair withheld all four starts with six calls. Risk is undefined because it released no SQL. |
+| Failure handling | Repeated or missing public checks cannot release SQL. The v2 API enables the extra gate by default. Busy replay requests return HTTP 429. |
+| Operations | A single owner controls the runtime. Health checks, authenticated API metrics and a local activity view distinguish HTTP errors from refusals. |
+
+**Scope.** This is a single-machine tool for registered synthetic reports. The main research limitation is low coverage on unfamiliar schemas. The [release guide](WEEK4.md) lists the verification commands, genuine live examples, optional TabPFN requirements and remaining deployment work.
+
+## Practice offline
 
 Open **RelayRank_Practice.html** from the extracted package to work through 21 lessons offline. From a source checkout, run the following commands to create the same practice book and your first editable exercise.
 
@@ -12,19 +43,6 @@ Open **RelayRank_Practice.html** from the extracted package to work through 21 l
 python coach.py --html RelayRank_Practice.html
 python coach.py 1
 ```
-
-## Run in PowerShell
-
-Use Python 3.11+ with SQLite 3.37+. In the extracted RelayRank directory, run the following commands. The launcher opens [Studio](http://127.0.0.1:8792/) on Windows. Replay requires no GPU or model downloads.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe week2.py --check
-.\Start_RelayRank.cmd
-```
-
-Open **Week 2 → Day 10 → Run ranked replay** and inspect the event log. Try **1 call** to see a failed draft withheld. The live option needs both pinned local Ollama models. The main demo uses saved candidates and runs the SQL checks again.
 
 ## System design
 
@@ -55,6 +73,11 @@ The strict guided policy verified 4 of 24 recorded starts with 45 calls. Pairwis
 The [per-start CSV](results/week2_runs.csv) has 528 rows covering 11 policies and two gate settings on the same 24 starts. The [report](results/week2.json) lists all six held-out splits and the paired comparisons. Run `python -m unittest discover -v` and `python mastery.py` in the environment with requirements installed. The Week 1 offline HTML is a historical snapshot. Use Studio for the new policies and lessons.
 
 ## Original college experiment
+
+<details>
+<summary>Expand the college CLI walkthrough, v1 API and practice exercises</summary>
+
+The following standalone service also defaults to port 8765. Stop the combined release first, or use its existing API and token as shown in [the release guide](WEEK4.md).
 
 Run an SQL routing experiment from a Windows terminal, inspect each decision, then test the candidate on databases the router did not use. The code includes CLI and authenticated REST entry points. The three questions use a fixed, synthetic college schema.
 
@@ -149,7 +172,7 @@ Keep the supplied recordings immutable for reproduction. Edited prompts have new
 
 ## 5. Run local inference
 
-The developer machine has Ollama 0.40.9 and both pinned local model digests. The script starts a separate loopback-only server, disables Ollama cloud features, sets one resident model and stops its own server at exit. It does not download models. A first model load may take minutes. For a port conflict add --port 21572.
+Live inference requires Ollama with both model digests recorded in smoke_results.jsonl. The script starts a separate loopback-only server, disables Ollama cloud features, sets one resident model and stops its own server at exit. It does not download models. A first model load may take minutes. For a port conflict add --port 21572.
 
 ```powershell
 python main.py --live
@@ -161,7 +184,7 @@ The collection command invokes multiple models and can take several minutes. An 
 
 ## 6. Use the API
 
-This machine already has the required API packages. On a new machine, create an environment with `python -m venv .venv` and install with `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`. Run the optional commands with that same interpreter. In the first PowerShell window run:
+For a fresh installation, create an environment with `python -m venv .venv` and install with `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`. Run the optional commands with that same interpreter. In the first PowerShell window run:
 
 ```powershell
 python main.py --serve
@@ -211,3 +234,5 @@ The full suite includes the API packages. For a standard-library-only start, use
 Read tasks.py and predict whether a student who submitted both assignments should appear for each question. Write those three expected ID lists before reading FIXTURES. Check your answer against the mixed fixture. Then explain why a SQL predicate on an individual row can disagree with a condition about the whole student.
 
 The new library pilot withheld all four starts. The next milestone is to test the ordering failure on fresh families and measure whether guidance beats a fixed rule at the same cost. The optional TabPFN adapter still needs a real checkpoint run. See WEEK3.md and REVIEW.md.
+
+</details>

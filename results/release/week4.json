@@ -1,0 +1,696 @@
+{
+  "policies": [
+    {
+      "policy": "draft",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 24,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.345,
+      "p95_ms": 2.9408
+    },
+    {
+      "policy": "repair",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 45,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.4662,
+      "p95_ms": 3.3486
+    },
+    {
+      "policy": "switch",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 45,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.6215,
+      "p95_ms": 4.7168
+    },
+    {
+      "policy": "qwen2",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 45,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.634,
+      "p95_ms": 3.948
+    },
+    {
+      "policy": "qwen3",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 45,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.5712,
+      "p95_ms": 4.1897
+    },
+    {
+      "policy": "votes",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 45,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.6659,
+      "p95_ms": 3.7483
+    },
+    {
+      "policy": "joint",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 45,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.5507,
+      "p95_ms": 4.7834
+    },
+    {
+      "policy": "cautious",
+      "strict": true,
+      "verified": 2,
+      "wrong": 0,
+      "withheld": 22,
+      "calls": 26,
+      "coverage": 0.08333333333333333,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.3598,
+      "p95_ms": 3.8424
+    },
+    {
+      "policy": "diagnostic",
+      "strict": true,
+      "verified": 4,
+      "wrong": 0,
+      "withheld": 20,
+      "calls": 45,
+      "coverage": 0.16666666666666666,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.7812,
+      "p95_ms": 4.7959
+    },
+    {
+      "policy": "rpc",
+      "strict": true,
+      "verified": 3,
+      "wrong": 0,
+      "withheld": 21,
+      "calls": 45,
+      "coverage": 0.125,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.6084,
+      "p95_ms": 32.3676
+    },
+    {
+      "policy": "ridge",
+      "strict": true,
+      "verified": 3,
+      "wrong": 0,
+      "withheld": 21,
+      "calls": 39,
+      "coverage": 0.125,
+      "risk": 0.0,
+      "n": 24,
+      "p50_ms": 2.7745,
+      "p95_ms": 33.2737
+    },
+    {
+      "policy": "draft",
+      "strict": false,
+      "verified": 2,
+      "wrong": 1,
+      "withheld": 21,
+      "calls": 24,
+      "coverage": 0.125,
+      "risk": 0.3333333333333333,
+      "n": 24,
+      "p50_ms": 2.3605,
+      "p95_ms": 3.3519
+    },
+    {
+      "policy": "repair",
+      "strict": false,
+      "verified": 2,
+      "wrong": 1,
+      "withheld": 21,
+      "calls": 45,
+      "coverage": 0.125,
+      "risk": 0.3333333333333333,
+      "n": 24,
+      "p50_ms": 2.6269,
+      "p95_ms": 3.0766
+    },
+    {
+      "policy": "switch",
+      "strict": false,
+      "verified": 2,
+      "wrong": 3,
+      "withheld": 19,
+      "calls": 45,
+      "coverage": 0.20833333333333334,
+      "risk": 0.6,
+      "n": 24,
+      "p50_ms": 2.7043,
+      "p95_ms": 3.9688
+    },
+    {
+      "policy": "qwen2",
+      "strict": false,
+      "verified": 2,
+      "wrong": 1,
+      "withheld": 21,
+      "calls": 45,
+      "coverage": 0.125,
+      "risk": 0.3333333333333333,
+      "n": 24,
+      "p50_ms": 2.6379,
+      "p95_ms": 3.3529
+    },
+    {
+      "policy": "qwen3",
+      "strict": false,
+      "verified": 2,
+      "wrong": 3,
+      "withheld": 19,
+      "calls": 45,
+      "coverage": 0.20833333333333334,
+      "risk": 0.6,
+      "n": 24,
+      "p50_ms": 2.7352,
+      "p95_ms": 3.5904
+    },
+    {
+      "policy": "votes",
+      "strict": false,
+      "verified": 2,
+      "wrong": 2,
+      "withheld": 20,
+      "calls": 45,
+      "coverage": 0.16666666666666666,
+      "risk": 0.5,
+      "n": 24,
+      "p50_ms": 2.6141,
+      "p95_ms": 3.6517
+    },
+    {
+      "policy": "joint",
+      "strict": false,
+      "verified": 2,
+      "wrong": 2,
+      "withheld": 20,
+      "calls": 45,
+      "coverage": 0.16666666666666666,
+      "risk": 0.5,
+      "n": 24,
+      "p50_ms": 2.5368,
+      "p95_ms": 3.5147
+    },
+    {
+      "policy": "cautious",
+      "strict": false,
+      "verified": 2,
+      "wrong": 2,
+      "withheld": 20,
+      "calls": 26,
+      "coverage": 0.16666666666666666,
+      "risk": 0.5,
+      "n": 24,
+      "p50_ms": 2.5741,
+      "p95_ms": 2.9918
+    },
+    {
+      "policy": "diagnostic",
+      "strict": false,
+      "verified": 4,
+      "wrong": 3,
+      "withheld": 17,
+      "calls": 45,
+      "coverage": 0.2916666666666667,
+      "risk": 0.42857142857142855,
+      "n": 24,
+      "p50_ms": 2.4822,
+      "p95_ms": 3.3698
+    },
+    {
+      "policy": "rpc",
+      "strict": false,
+      "verified": 3,
+      "wrong": 2,
+      "withheld": 19,
+      "calls": 45,
+      "coverage": 0.20833333333333334,
+      "risk": 0.4,
+      "n": 24,
+      "p50_ms": 2.6131,
+      "p95_ms": 29.6073
+    },
+    {
+      "policy": "ridge",
+      "strict": false,
+      "verified": 3,
+      "wrong": 2,
+      "withheld": 19,
+      "calls": 39,
+      "coverage": 0.20833333333333334,
+      "risk": 0.4,
+      "n": 24,
+      "p50_ms": 2.6495,
+      "p95_ms": 30.5094
+    }
+  ],
+  "http": {
+    "n": 528,
+    "p50_ms": 2.6066,
+    "p95_ms": 4.2918
+  },
+  "health": {
+    "unauthorized": 401,
+    "metrics_unauthorized": 401,
+    "health": 200,
+    "invalid_limit": 422,
+    "replay_1": 200,
+    "replay_2": 200,
+    "created": 202,
+    "duplicate": 200,
+    "conflict": 409,
+    "metrics": 200,
+    "restart_lookup": 200,
+    "old_key_after_restart": 401
+  },
+  "live": [
+    {
+      "model": "qwen2:7b",
+      "residency": "cold",
+      "round": 1,
+      "wall_ms": 77128.37,
+      "load_ms": 50931.65,
+      "decode_ms": 3445.57,
+      "output_tokens": 49,
+      "public_passes": 1
+    },
+    {
+      "model": "qwen2:7b",
+      "residency": "warm",
+      "round": 1,
+      "wall_ms": 636.99,
+      "load_ms": 10.22,
+      "decode_ms": 558.7,
+      "output_tokens": 26,
+      "public_passes": 2
+    },
+    {
+      "model": "qwen3:8b",
+      "residency": "cold",
+      "round": 1,
+      "wall_ms": 78764.56,
+      "load_ms": 40220.33,
+      "decode_ms": 15660.91,
+      "output_tokens": 47,
+      "public_passes": 4
+    },
+    {
+      "model": "qwen3:8b",
+      "residency": "warm",
+      "round": 1,
+      "wall_ms": 1292.46,
+      "load_ms": 24.77,
+      "decode_ms": 1083.61,
+      "output_tokens": 47,
+      "public_passes": 4
+    },
+    {
+      "model": "qwen3:8b",
+      "residency": "cold",
+      "round": 2,
+      "wall_ms": 128894.65,
+      "load_ms": 71996.99,
+      "decode_ms": 14205.25,
+      "output_tokens": 47,
+      "public_passes": 4
+    },
+    {
+      "model": "qwen3:8b",
+      "residency": "warm",
+      "round": 2,
+      "wall_ms": 1133.64,
+      "load_ms": 8.53,
+      "decode_ms": 1027.17,
+      "output_tokens": 47,
+      "public_passes": 4
+    },
+    {
+      "model": "qwen2:7b",
+      "residency": "cold",
+      "round": 2,
+      "wall_ms": 51840.79,
+      "load_ms": 33420.68,
+      "decode_ms": 3217.66,
+      "output_tokens": 49,
+      "public_passes": 1
+    },
+    {
+      "model": "qwen2:7b",
+      "residency": "warm",
+      "round": 2,
+      "wall_ms": 569.22,
+      "load_ms": 13.91,
+      "decode_ms": 472.22,
+      "output_tokens": 26,
+      "public_passes": 2
+    }
+  ],
+  "examples": [
+    {
+      "id": "guided",
+      "spec": {
+        "task": "support.latest",
+        "first": "qwen3:8b",
+        "policy": "diagnostic",
+        "strict": true,
+        "calls": 2
+      },
+      "state": "public_pass",
+      "trace": [
+        {
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "candidate": "SELECT DISTINCT ticket_id FROM updates GROUP BY ticket_id HAVING MAX(seq) = (SELECT MAX(seq) FROM updates WHERE ticket_id = updates.ticket_id) AND closed = 1 ORDER BY ticket_id;"
+        },
+        {
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                1,
+                3
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                1,
+                3,
+                4
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "candidate": "SELECT ticket_id FROM updates u WHERE closed = 1 AND seq = (SELECT MAX(seq) FROM updates u2 WHERE u2.ticket_id = u.ticket_id) ORDER BY ticket_id"
+        }
+      ],
+      "decision": {
+        "action": "repair",
+        "reason": "Qwen3 with one public counterexample"
+      },
+      "gate": {
+        "passed": true
+      },
+      "reason": null
+    },
+    {
+      "id": "limited",
+      "spec": {
+        "task": "support.latest",
+        "first": "qwen3:8b",
+        "policy": "diagnostic",
+        "strict": true,
+        "calls": 1
+      },
+      "state": "abstain",
+      "trace": [
+        {
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                1,
+                3
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                1,
+                3,
+                4
+              ],
+              "observed": [
+                3
+              ],
+              "verdict": "fail"
+            }
+          ],
+          "candidate": "SELECT DISTINCT ticket_id FROM updates GROUP BY ticket_id HAVING MAX(seq) = (SELECT MAX(seq) FROM updates WHERE ticket_id = updates.ticket_id) AND closed = 1 ORDER BY ticket_id;"
+        }
+      ],
+      "decision": {
+        "action": "abstain",
+        "reason": "No revision allowed"
+      },
+      "gate": null,
+      "reason": null
+    },
+    {
+      "id": "blocked",
+      "spec": {
+        "task": "inventory.second",
+        "first": "qwen3:8b",
+        "policy": "diagnostic",
+        "strict": true,
+        "calls": 2
+      },
+      "state": "abstain",
+      "trace": [
+        {
+          "model": "qwen3:8b",
+          "checks": [
+            {
+              "name": "example",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "empty",
+              "expected": [],
+              "observed": [],
+              "verdict": "pass"
+            },
+            {
+              "name": "edge",
+              "expected": [
+                3,
+                4
+              ],
+              "observed": [
+                3,
+                4
+              ],
+              "verdict": "pass"
+            },
+            {
+              "name": "mixed",
+              "expected": [
+                2
+              ],
+              "observed": [
+                2
+              ],
+              "verdict": "pass"
+            }
+          ],
+          "candidate": "SELECT id FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) AND stock IN (SELECT MIN(stock) FROM (SELECT DISTINCT stock FROM items WHERE category IN (SELECT category FROM items GROUP BY category HAVING COUNT(DISTINCT stock) >= 2) ORDER BY stock DESC LIMIT 1 OFFSET 1))"
+        }
+      ],
+      "decision": {
+        "action": "draft",
+        "reason": "All public checks passed"
+      },
+      "gate": {
+        "passed": false,
+        "key": 2006,
+        "expected": [
+          2,
+          5
+        ],
+        "observed": [
+          2
+        ]
+      },
+      "reason": "Extra verification failed"
+    }
+  ],
+  "seed": 42,
+  "platform": "Windows",
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "models": {
+    "qwen2:7b": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+    "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 160
+  },
+  "csv_sha256": "e66d4185513919de82d351825e2f6cffd01714ff75a6fcdb48ad9a7d2c261aaa",
+  "live_sha256": "acc7878afeb633d72e7fc8adb1de082f810bb75cd60cbb0c528c0e01c46fb734",
+  "collection": {
+    "routing_records.jsonl": 72,
+    "diagnostic_records.jsonl": 21
+  },
+  "inputs": {
+    "routing_records.jsonl": "e883d5c9d25afba9b63af4f5dde8f4cf7aad92b9fb07dfe9869aee568f14c49e",
+    "diagnostic_records.jsonl": "6b6b154b8767f9f3cb229c66d7b6a790575f64a64765ca78dd453eb398027203"
+  },
+  "comparison": {
+    "before_sha256": "98cc8d01fda650a4c936d51161ea9ca70c6b0e97376aa8db5c3f829b621567ac",
+    "matched": 528,
+    "before": {
+      "http": {
+        "n": 528,
+        "p50_ms": 3.0082,
+        "p95_ms": 35.198
+      },
+      "learned": {
+        "n": 96,
+        "p50_ms": 31.8894,
+        "p95_ms": 45.1138
+      }
+    },
+    "after": {
+      "http": {
+        "n": 528,
+        "p50_ms": 2.6066,
+        "p95_ms": 4.2918
+      },
+      "learned": {
+        "n": 96,
+        "p50_ms": 2.6723,
+        "p95_ms": 32.3676
+      }
+    }
+  }
+}

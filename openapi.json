@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "RelayRank local research API",
-    "version": "1.0.0",
-    "description": "RelayRank local research service with registered synthetic tasks. Holdout data is offline only."
+    "version": "2.1.0",
+    "description": "Authenticated loopback API. v1 queues college tasks. v2 replays registered synthetic tasks with the extra verification gate enabled by default. Only answer contains released SQL."
   },
   "servers": [
     {
@@ -544,6 +544,130 @@
           }
         }
       }
+    },
+    "/metrics": {
+      "get": {
+        "operationId": "metrics",
+        "summary": "Inspect Prometheus process metrics",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid bearer token",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/catalog": {
+      "get": {
+        "operationId": "catalog",
+        "summary": "List available SQL tasks, policies and starting models",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalog"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid bearer token",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/replay": {
+      "post": {
+        "operationId": "replay",
+        "summary": "Route a recorded SQL draft and return the verification trace",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReplayResult"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid bearer token",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid task or request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "All four simultaneous replay slots are occupied",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Unavailable dependency",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Replay"
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -1000,6 +1124,187 @@
           "retryable"
         ],
         "additionalProperties": false
+      },
+      "Replay": {
+        "additionalProperties": false,
+        "properties": {
+          "strict": {
+            "default": true,
+            "title": "Strict",
+            "type": "boolean"
+          },
+          "task": {
+            "maxLength": 80,
+            "title": "Task",
+            "type": "string"
+          },
+          "first": {
+            "default": "qwen2:7b",
+            "maxLength": 40,
+            "title": "First",
+            "type": "string"
+          },
+          "policy": {
+            "default": "cautious",
+            "maxLength": 30,
+            "title": "Policy",
+            "type": "string"
+          },
+          "calls": {
+            "default": 2,
+            "maximum": 2,
+            "minimum": 1,
+            "title": "Calls",
+            "type": "integer"
+          },
+          "harm": {
+            "default": 2.0,
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Harm",
+            "type": "number"
+          },
+          "price": {
+            "default": 0.0,
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Price",
+            "type": "number"
+          },
+          "repair_s": {
+            "default": 0.0,
+            "maximum": 600,
+            "minimum": 0,
+            "title": "Repair S",
+            "type": "number"
+          },
+          "switch_s": {
+            "default": 0.0,
+            "maximum": 600,
+            "minimum": 0,
+            "title": "Switch S",
+            "type": "number"
+          }
+        },
+        "required": [
+          "task"
+        ],
+        "title": "Replay",
+        "type": "object"
+      },
+      "Catalog": {
+        "type": "object",
+        "properties": {
+          "tasks": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "policies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "mode": {
+            "const": "replay"
+          }
+        },
+        "required": [
+          "tasks",
+          "policies",
+          "sources",
+          "mode"
+        ]
+      },
+      "ReplayAttempt": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "candidate": {
+            "type": "string",
+            "description": "Diagnostic candidate, which may have been rejected."
+          },
+          "checks": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "model",
+          "candidate",
+          "checks"
+        ]
+      },
+      "ReplayResult": {
+        "type": "object",
+        "properties": {
+          "task": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "policy": {
+            "type": "string"
+          },
+          "mode": {
+            "const": "replay"
+          },
+          "trace": {
+            "type": "array",
+            "maxItems": 2,
+            "items": {
+              "$ref": "#/components/schemas/ReplayAttempt"
+            }
+          },
+          "state": {
+            "enum": [
+              "public_pass",
+              "abstain"
+            ]
+          },
+          "answer": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Only use this field. Null when the system abstains."
+          },
+          "decision": {
+            "type": "object"
+          },
+          "gate": {
+            "type": "object"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "task",
+          "question",
+          "source",
+          "policy",
+          "mode",
+          "trace",
+          "state",
+          "answer"
+        ]
       }
     }
   }

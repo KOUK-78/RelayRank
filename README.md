@@ -1,76 +1,121 @@
-# RelayRank Studio
+# RelayRank
 
-Decide whether to spend another model call on a failed SQL draft. RelayRank runs local checks, ranks available corrections, and withholds candidates that fail the release tests. You can inspect the proposed query, the expected rows and the evidence behind the decision.
+**When a model writes the wrong SQL, is a second call worth it?** RelayRank tests the draft against small SQLite databases, chooses whether to revise it or switch models, and withholds answers that fail the required checks. Each request gets at most two model calls.
 
-**[Start and operate the release](WEEK4.md)** · [Measured before and after](results/release/week4.json) · [API contract](openapi.json)
+[Try the replay](#try-the-replay) · [Watch the walkthrough](web/walkthrough.mp4) · [Compare policies](#what-the-experiment-found) · [API contract](openapi.json) · [Deployment guide](WEEK4.md)
 
-**[Week 1 from scratch](LESSONS.md)** · [Week 2 ranking lab](WEEK2.md) · [Research results and interview demo](PORTFOLIO.md) · [Setup and troubleshooting](WEEK1.md)
+![RelayRank Studio showing a failed SQL draft, a successful guided repair and the release decision](docs/studio-overview.png)
 
-**[Week 3 experiments](WEEK3.md)** · [Engineering review](REVIEW.md) · [Frozen pilot](PROTOCOL.md)
+## Try the replay
 
-## Run in PowerShell
+The command-line demo uses **Python 3.11+ and SQLite 3.37+**. It runs locally with the Python standard library and recorded model outputs. No GPU, API key or model download is required.
 
-Use Python 3.11+ with SQLite 3.37+. In the extracted RelayRank directory, run the following commands. The launcher opens [Studio](http://127.0.0.1:8794/) on Windows. Replay requires no GPU or model downloads.
+```powershell
+git clone https://github.com/KOUK-78/RelayRank.git
+Set-Location RelayRank
+python main.py --calls 1
+python main.py --calls 2
+```
+
+Both runs ask which students never submitted assignment 3. The first draft selects rows for other assignments. That incorrectly includes a student who submitted **both** assignments 3 and 4.
+
+| Call limit | What happens | Final state |
+| --- | --- | --- |
+| 1 | The mixed and duplicate cases expose the mistake. The budget is exhausted. | `ABSTAINED` |
+| 2 | A second model uses `NOT EXISTS` to check each student's full submission history. All four public checks pass. | `ACCEPTED` |
+
+This introductory example uses the college schema. The experiment below uses a separate set of six schema families.
+
+## Explore Studio
+
+Run these commands in Windows PowerShell from the cloned directory.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe deploy.py --smoke
+$py = ".\.venv\Scripts\python.exe"
+& $py -m pip install -r requirements.txt numpy
+& $py deploy.py --smoke
 .\Start_RelayRank.cmd
 ```
 
-Open **Week 2 → Day 10 → Run ranked replay** and inspect the event log. Try **1 call** to see a failed draft withheld. The live option needs both pinned local Ollama models. The main demo uses saved candidates and runs the SQL checks again.
+The smoke test should print `Clean deployment smoke passed`. The launcher opens [Studio](http://127.0.0.1:8794/) and starts the authenticated API on port 8765. Press **Ctrl+C** in the launcher window to stop both.
 
-The combined launcher starts Studio on 8794 and the authenticated API on 8765. Double-click **Start_RelayRank.cmd** on later visits. If you only want to explore the measurements, open **RelayRank_Overview.html** from the release ZIP. Choose **Explore replays** for 1,056 precomputed combinations of task, model, policy, budget and gate. No server is needed for this view.
+1. Choose **One-call limit** and **Run in playground**. The ticket query returns `[3]` where the check expects `[1, 3]`.
+2. Choose **Successful repair**. Inspect how the revision finds the latest update for each ticket.
+3. Choose **Gate failure**. The draft passes all four public checks but misses an inventory item on an extra fixture. Studio withholds the SQL.
 
-### What changed in this release
+For a standalone report, run `& $py export_dashboard.py runtime-dashboard.html` and open the resulting HTML file. It shows precomputed traces. Studio reruns the SQLite checks.
 
-| Check | Observed result |
-|---|---|
-| Same 528 HTTP replay requests before and after the update | p95 fell from 35.20 ms to 4.29 ms. All actions, call counts and audit outcomes matched. The timer excludes model inference. |
-| Guided repair with the extra gate, 24 starts | Four verified, zero wrong, 20 withheld, 45 calls. Coverage was 16.7% and observed risk was 0/4. |
-| Separate frozen library pilot | Guided repair withheld all four starts with six calls. Risk is undefined because it released no SQL. |
-| Failure handling | Repeated or missing public checks cannot release SQL. The v2 API enables the extra gate by default. Busy replay requests return HTTP 429. |
-| Operations | A single owner controls the runtime. Health checks, authenticated API metrics and a local activity view distinguish HTTP errors from refusals. |
-
-**Scope.** This is a single-machine tool for registered synthetic reports. The main research limitation is low coverage on unfamiliar schemas. The [release guide](WEEK4.md) lists the verification commands, genuine live examples, optional TabPFN requirements and remaining deployment work.
-
-## Practice offline
-
-Open **RelayRank_Practice.html** from the extracted package to work through 21 lessons offline. From a source checkout, run the following commands to create the same practice book and your first editable exercise.
-
-```powershell
-python coach.py --html RelayRank_Practice.html
-python coach.py 1
-```
-
-## System design
+## How a decision works
 
 ```mermaid
 flowchart TD
-    A["Registered SQL task"] --> B["Recorded draft or local Ollama"]
-    B --> C{"Four public checks pass?"}
-    C -->|Yes| H{"Extra gate enabled?"}
-    C -->|No| D{"Call and time remaining?"}
-    D -->|No| X["Withhold answer"]
-    D -->|Yes| E["Choose repair, switch, guided feedback or stop"]
-    T["Other families only"] --> E
+    A["Registered task and call budget"] --> B["Recorded or live SQL draft"]
+    B --> C{"All four public checks pass?"}
+    C -->|No| D{"Time and a call left?"}
+    D -->|No| X["Withhold SQL"]
+    D -->|Yes| E["Choose a routing action"]
     E -->|Stop| X
-    E -->|Revise once| F{"Revised SQL passes?"}
-    F -->|No| X
-    F -->|Yes| H
-    H -->|Yes| G{"Extra fixtures pass?"}
+    E -->|Repair or switch| F["Test the second draft"]
+    F -->|Fail| X
+    F -->|Pass| G{"Release checks satisfied?"}
+    C -->|Yes| G
     G -->|No| X
-    G -->|Yes| R["Release checked SQL"]
-    H -->|No| R
-    R --> I["Independent offline audit"]
+    G -->|Yes| H["Return SQL"]
+    H -.-> I["Independent offline audit"]
 ```
 
-## Evidence
+- **Public checks** give the router feedback. A guided repair can show the model a failing example.
+- **The strict release gate** tests extra fixtures before returning a result. The v2 API enables this gate by default. Only `answer` contains released SQL. The trace can include rejected drafts.
+- **The independent audit** grades released SQL against 48 separate fixtures per question. Its results stay out of routing decisions. Learned policies train on other schema families.
 
-The strict guided policy verified 4 of 24 recorded starts with 45 calls. Pairwise logistic ranking verified 3 with 45 calls. Utility regression verified 3 with 39 calls. Each withheld the remaining cases, so limited coverage is the main obstacle. These are exploratory results on synthetic workloads.
+The verifier runs bounded, read-only queries on synthetic, in-memory databases. Each supported task needs a reviewed definition of the correct output.
 
-The [per-start CSV](results/week2_runs.csv) has 528 rows covering 11 policies and two gate settings on the same 24 starts. The [report](results/week2.json) lists all six held-out splits and the paired comparisons. Run `python -m unittest discover -v` and `python mastery.py` in the environment with requirements installed. The Week 1 offline HTML is a historical snapshot. Use Studio for the new policies and lessons.
+## What the experiment found
+
+Twelve questions across six schema families and two starting models produced **24 distinct starts**. Replaying 11 policies with two gate settings produced 528 comparison rows. The rows reuse the same 24 starts.
+
+| Policy | Extra gate | Verified | Wrong | Withheld | Coverage | Wrong / released | Calls |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Draft only | On | 2 | 0 | 22 | 8.3% | 0/2 | 24 |
+| Pairwise logistic ranking | On | 3 | 0 | 21 | 12.5% | 0/3 | 45 |
+| Utility regression | On | 3 | 0 | 21 | 12.5% | 0/3 | 39 |
+| Guided repair | Off | 4 | 3 | 17 | 29.2% | 3/7 | 45 |
+| **Guided repair** | **On** | **4** | **0** | **20** | **16.7%** | **0/4** | **45** |
+
+**The extra gate caught three wrong answers** while preserving all four verified answers for guided repair. Four releases are too few to establish a reliable error rate. On the [frozen library pilot](PROTOCOL.md), guided repair withheld all four starts. Coverage was zero and the error rate among released answers was undefined.
+
+[Per-request data](results/week2_runs.csv) · [Policy comparison](results/week2.json) · [Library results](results/week3.json)
+
+### Replay latency and live inference
+
+In [two matched runs](results/release/week4.json) on one Windows machine, HTTP replay p95 fell from **35.20 ms to 4.29 ms**. The action, outcome and call count matched for all 528 requests. The timer excludes model generation and offline grading. [Live Ollama timings](results/week4_live.jsonl) include the cost of generation.
+
+The [classifier comparison](results/week4_classifier.json) records logistic fits only. The TabPFN checkpoint was unavailable, so there is no measured TabPFN score.
+
+## Reproduce the results
+
+Use the same PowerShell session and virtual environment as the Studio setup.
+
+```powershell
+& $py -m unittest discover -v
+& $py mastery.py
+& $py week2.py --check
+& $py week3.py --check
+& $py week4.py --folder results/release
+```
+
+These commands check the bundled evidence. The [release guide](WEEK4.md) covers fresh measurements, live model requirements, Docker Compose, metrics and the limits of a single-machine deployment.
+
+| Explore | Start here |
+| --- | --- |
+| Bounded routing and SQLite verification | [Router](relay.py) · [Verifier](verify_sql.py) · [Audit fixtures](stress.py) |
+| Ranking and held-out evaluation | [Rankers](rank.py) · [Training](learned.py) · [Study design](RESEARCH.md) |
+| Local API and recovery | [OpenAPI](openapi.json) · [Runbook](RUNBOOK.md) · [Test workflow](.github/workflows/replay.yml) |
+| Guided practice | [First steps](LESSONS.md) · [SQL exercises](WEEK1.md) · [Ranking](WEEK2.md) · [Transfer study](WEEK3.md) |
+| Demonstration and limitations | [Demo script](PORTFOLIO.md) · [Engineering review](REVIEW.md) |
+
+Generate the offline course with `python coach.py --html RelayRank_Practice.html`. Run `python coach.py 1` to start the first of 21 exercises.
 
 ## Original college experiment
 
@@ -83,7 +128,7 @@ Run an SQL routing experiment from a Windows terminal, inspect each decision, th
 
 ## 1. Five-minute lesson
 
-Extract the ZIP folder. Open PowerShell in the folder containing `main.py`. The CLI uses the Python standard library. Tested with Python 3.14.8 and SQLite 3.50.4. Use Python 3.11 or newer with SQLite 3.37 or newer. All commands in this section use recorded outputs and require no network access.
+Open PowerShell in the folder containing `main.py`. The CLI uses the Python standard library. Tested with Python 3.14.8 and SQLite 3.50.4. Use Python 3.11 or newer with SQLite 3.37 or newer. All commands in this section use recorded outputs and require no network access.
 
 ```powershell
 python --version

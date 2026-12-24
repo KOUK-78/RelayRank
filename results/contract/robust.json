@@ -1,0 +1,1639 @@
+{
+  "paired": {
+    "call_delta": -14,
+    "changes": [
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "parcel.delivered"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": 0,
+        "source": "qwen2:7b",
+        "task": "parcel.late"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "parcel.late"
+      },
+      {
+        "after": "verified",
+        "before": "verified",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "festival.halls"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": 0,
+        "source": "qwen3:8b",
+        "task": "meter.peak"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen2:7b",
+        "task": "meter.stable"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "meter.stable"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": 0,
+        "source": "qwen2:7b",
+        "task": "press.only"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "trail.closed"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen2:7b",
+        "task": "league.total"
+      },
+      {
+        "after": "verified",
+        "before": "verified",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "league.total"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "league.losses"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "garden.rotation"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen2:7b",
+        "task": "transit.window"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "transit.window"
+      },
+      {
+        "after": "withheld",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen2:7b",
+        "task": "transit.transfer"
+      },
+      {
+        "after": "verified",
+        "before": "withheld",
+        "call_delta": -1,
+        "source": "qwen3:8b",
+        "task": "transit.transfer"
+      }
+    ],
+    "criterion_met": true,
+    "families": {
+      "audio": {
+        "raw": {
+          "calls": 7,
+          "coverage": 0.25,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2125,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 7,
+          "coverage": 0.25,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2125,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        }
+      },
+      "festival": {
+        "raw": {
+          "calls": 7,
+          "coverage": 0.5,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.4625,
+          "verified": 2,
+          "verified_fraction": 0.5,
+          "withheld": 2,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 6,
+          "coverage": 0.5,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.475,
+          "verified": 2,
+          "verified_fraction": 0.5,
+          "withheld": 2,
+          "wrong": 0
+        }
+      },
+      "garden": {
+        "raw": {
+          "calls": 7,
+          "coverage": 0.25,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2125,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 6,
+          "coverage": 0.25,
+          "gate_withheld": 1,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.225,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        }
+      },
+      "league": {
+        "raw": {
+          "calls": 8,
+          "coverage": 0.25,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 5,
+          "coverage": 0.5,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.4875,
+          "verified": 2,
+          "verified_fraction": 0.5,
+          "withheld": 2,
+          "wrong": 0
+        }
+      },
+      "meter": {
+        "raw": {
+          "calls": 8,
+          "coverage": 0.0,
+          "gate_withheld": 1,
+          "risk": null,
+          "starts": 4,
+          "utility": -0.05,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "withheld": 4,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 6,
+          "coverage": 0.25,
+          "gate_withheld": 2,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.225,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        }
+      },
+      "parcel": {
+        "raw": {
+          "calls": 8,
+          "coverage": 0.25,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 6,
+          "coverage": 0.75,
+          "gate_withheld": 1,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.725,
+          "verified": 3,
+          "verified_fraction": 0.75,
+          "withheld": 1,
+          "wrong": 0
+        }
+      },
+      "press": {
+        "raw": {
+          "calls": 7,
+          "coverage": 0.0,
+          "gate_withheld": 2,
+          "risk": null,
+          "starts": 4,
+          "utility": -0.0375,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "withheld": 4,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 7,
+          "coverage": 0.25,
+          "gate_withheld": 1,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2125,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        }
+      },
+      "trail": {
+        "raw": {
+          "calls": 7,
+          "coverage": 0.25,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.2125,
+          "verified": 1,
+          "verified_fraction": 0.25,
+          "withheld": 3,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 6,
+          "coverage": 0.5,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.475,
+          "verified": 2,
+          "verified_fraction": 0.5,
+          "withheld": 2,
+          "wrong": 0
+        }
+      },
+      "transit": {
+        "raw": {
+          "calls": 8,
+          "coverage": 0.0,
+          "gate_withheld": 0,
+          "risk": null,
+          "starts": 4,
+          "utility": -0.05,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "withheld": 4,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 4,
+          "coverage": 0.5,
+          "gate_withheld": 0,
+          "risk": 0.0,
+          "starts": 4,
+          "utility": 0.5,
+          "verified": 2,
+          "verified_fraction": 0.5,
+          "withheld": 2,
+          "wrong": 0
+        }
+      },
+      "workshop": {
+        "raw": {
+          "calls": 8,
+          "coverage": 0.0,
+          "gate_withheld": 0,
+          "risk": null,
+          "starts": 4,
+          "utility": -0.05,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "withheld": 4,
+          "wrong": 0
+        },
+        "registered": {
+          "calls": 8,
+          "coverage": 0.0,
+          "gate_withheld": 0,
+          "risk": null,
+          "starts": 4,
+          "utility": -0.05,
+          "verified": 0,
+          "verified_fraction": 0.0,
+          "withheld": 4,
+          "wrong": 0
+        }
+      }
+    },
+    "family_sign_flip": 0.03125,
+    "lost_verified": 0,
+    "new_wrong": 0,
+    "transitions": {
+      "verified_to_verified": 7,
+      "withheld_to_verified": 8,
+      "withheld_to_withheld": 25
+    },
+    "verified_delta": 8
+  },
+  "plan_sha256": "a3f774c1503495929a0d0cbd305899d0985f9417780c0fee8fb1c891eac8c817",
+  "starts": [
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "parcel.delivered"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "parcel.delivered"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "parcel.delivered"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "parcel.delivered"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "parcel.delivered"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "parcel.delivered"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "signed_gate_withheld",
+      "task": "parcel.late"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "signed_gate_withheld",
+      "task": "parcel.late"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "parcel.late"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "signed_gate_withheld",
+      "task": "parcel.late"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "signed_gate_withheld",
+      "task": "parcel.late"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "parcel.late"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "festival.halls"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "festival.halls"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "festival.halls"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "festival.halls"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "festival.halls"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "festival.halls"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "festival.double"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "festival.double"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "festival.double"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "festival.double"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "festival.double"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "festival.double"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "meter.peak"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "meter.peak"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "meter.peak"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "meter.peak"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "meter.peak"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "meter.peak"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "meter.stable"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "meter.stable"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "gate_withheld",
+      "task": "meter.stable"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "meter.stable"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "meter.stable"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "meter.stable"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "gate_withheld",
+      "task": "press.only"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "press.only"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "press.only"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "press.only"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "press.only"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "press.only"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "press.untagged"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "press.untagged"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "press.untagged"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "press.untagged"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "press.untagged"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "press.untagged"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "trail.closed"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "trail.closed"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "released",
+      "task": "trail.closed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "trail.closed"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "trail.closed"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "trail.closed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "trail.free"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "trail.free"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "trail.free"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "trail.free"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "trail.free"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "trail.free"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "league.total"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "league.total"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "signed_gate_withheld",
+      "task": "league.total"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "league.total"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "league.total"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "league.total"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "league.losses"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "league.losses"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "league.losses"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "league.losses"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "league.losses"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "league.losses"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "audio.long"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "audio.long"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "audio.long"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "audio.long"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "audio.long"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "audio.long"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "audio.repeat"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "audio.repeat"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "audio.repeat"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "audio.repeat"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "audio.repeat"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "audio.repeat"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "garden.rotation"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "garden.rotation"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "garden.rotation"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "garden.rotation"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "garden.rotation"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "gate_withheld",
+      "task": "garden.rotation"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "garden.first"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "garden.first"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "garden.first"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "garden.first"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "garden.first"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "garden.first"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "workshop.clean"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "workshop.clean"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "workshop.clean"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "workshop.clean"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "workshop.clean"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "workshop.clean"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "workshop.mixed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "workshop.mixed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "workshop.mixed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "workshop.mixed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "workshop.mixed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "workshop.mixed"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "transit.window"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "transit.window"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "signed_gate_withheld",
+      "task": "transit.window"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "transit.window"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "transit.window"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "transit.window"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "transit.transfer"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen2:7b",
+      "state": "public_withheld",
+      "task": "transit.transfer"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "registered",
+      "source": "qwen2:7b",
+      "state": "rename_withheld",
+      "task": "transit.transfer"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "raw",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "transit.transfer"
+    },
+    {
+      "budget": 2,
+      "calls": 2,
+      "mismatches": null,
+      "outcome": "withheld",
+      "rule": "distinct",
+      "source": "qwen3:8b",
+      "state": "public_withheld",
+      "task": "transit.transfer"
+    },
+    {
+      "budget": 2,
+      "calls": 1,
+      "mismatches": 0,
+      "outcome": "verified",
+      "rule": "registered",
+      "source": "qwen3:8b",
+      "state": "released",
+      "task": "transit.transfer"
+    }
+  ],
+  "summary": {
+    "distinct": {
+      "calls": 74,
+      "coverage": 0.25,
+      "gate_withheld": 1,
+      "risk": 0.0,
+      "starts": 40,
+      "utility": 0.2075,
+      "verified": 10,
+      "verified_fraction": 0.25,
+      "withheld": 30,
+      "wrong": 0
+    },
+    "raw": {
+      "calls": 75,
+      "coverage": 0.175,
+      "gate_withheld": 3,
+      "risk": 0.0,
+      "starts": 40,
+      "utility": 0.13125,
+      "verified": 7,
+      "verified_fraction": 0.175,
+      "withheld": 33,
+      "wrong": 0
+    },
+    "registered": {
+      "calls": 61,
+      "coverage": 0.375,
+      "gate_withheld": 5,
+      "risk": 0.0,
+      "starts": 40,
+      "utility": 0.34875,
+      "verified": 15,
+      "verified_fraction": 0.375,
+      "withheld": 25,
+      "wrong": 0
+    }
+  }
+}

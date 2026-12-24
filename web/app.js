@@ -173,7 +173,7 @@ async function historyView(){
  });
 }
 async function navigate(){
- currentPage=['play','history','bench','week','quiz','ranking'].includes(location.hash.slice(1))?location.hash.slice(1):'overview';
+ currentPage=['play','history','bench','week','quiz','ranking','research'].includes(location.hash.slice(1))?location.hash.slice(1):'overview';
  if(currentPage!=='week')document.querySelector('#week video').pause();
  list('main section').forEach(s=>s.hidden=s.id!==currentPage);
  list('nav a').forEach(a=>{if(a.hash==='#'+currentPage){a.setAttribute('aria-current','page');$('crumb').textContent=a.textContent}else a.removeAttribute('aria-current')});
@@ -187,6 +187,10 @@ async function navigate(){
     if(active||waiting){alertUser(Error('Wait for the current run to finish.'));return}
     apply(spec);location.hash='play';await start();
    }});
+  }
+  if(currentPage==='research'){
+   const {mountJournal}=await import('./journal.js');
+   await mountJournal($('research'),api,esc);
   }
   if(currentPage==='history')await historyView();
   if(currentPage==='bench')await benchmark(api,policies);

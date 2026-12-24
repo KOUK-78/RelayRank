@@ -1,0 +1,20 @@
+{
+  "adjudicated": false,
+  "kind": "post-hoc sensitivity only",
+  "original_and_alternative": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "primary": "1770cb70c036775ed363a6bba8316e2645b3e00af4a9b7a475b44cd2a96aa290",
+  "task": "train:5865"
+}

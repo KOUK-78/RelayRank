@@ -1,0 +1,20 @@
+# Two three-table benchmarks for constrained SQL repair
+
+The earlier cohorts, including the 40 signed-ID starts, are development data. These two suites test a fixed design on newly collected outputs. The suite generator and method were designed together. The new cases are synthetic and share 16 question types. Schema names are new, but these are not independent samples from an external benchmark.
+
+## Collection and safeguards
+
+- Freeze this design, the input and collection code, prompts, fixture hashes, legacy study inputs, model identities and generation options before collecting. Finish the search implementation during collection and hash it before evaluating the new candidate outcomes. Preserve the collection unchanged. Do not use audit feedback for selection, prompting, stopping, or task-specific repairs.
+- Two suites cover parallel facts and a two-edge chain. Each contains eight named schemas with four tasks per schema. Each question starts once on each pinned Qwen model, yielding 128 paired starts. Collect a Qwen3 revision only on a raw draft failure among the 24 public cases. Show only the first failure. Count empty generations and transport failures as attempts. Validate model, source, prompt, digest, branch, split, exact order and prefix on resumption.
+- Per schema, public keys 0–23, gate keys 100–131 and audit keys 1000–1095 are disjoint. Validate independent Python and SQL answers before collection. Release only a single query that passes every required check. Check the exact output, including ordering. All gate failures are terminal. The audit is available only after decisions.
+- The previous 40 starts retain their original prompts and two-call cap. Use 20 additional public examples per question drawn from signed keys 4400–4419 alongside the original four. Preserve the old gates and compare with the unmodified guarded replay. Use new stress keys 12000–12095 as a development check. Report the prior 96-seed grading separately. These historical comparisons remain exploratory.
+
+## Methods fixed before collection
+
+Compare raw SQL, the registered-ID rewrite, deterministic example-based search without any model, and a hybrid that attempts the registered draft, searches if no public candidate passes, and uses a revision only if still needed. Apply the same gate and audit. Give the model-only baselines the same public eligibility tests. Single-model-call and two-call budgets are hard upper limits. A model-free result is counted for each paired start for alignment. Its unique denominator is 64 questions. Matched model costs count only calls reached by the policy.
+
+Search may read schema relationships, explicit numeric constants and public input–output pairs. No task name, target generator, reference query, gate or audit can enter search. Use a finite grammar of row conditions, existential and universal tests, basic and grouped aggregates, pairs of Boolean conditions and comparisons of summaries. Rank compatible programs deterministically by simplicity. On the new suites, compare search using the first 4, 8, 12 or 24 public demonstrations while retaining the same 24-case release check. Include a fixed-seed random tie-break among compatible candidates for the full example budget. Search returning no candidate must be distinguishable from a wrong release.
+
+## Endpoints
+
+The strict target is verified / starts > 0.70 with zero observed wrong releases, evaluated separately for the original 40, each fresh suite and their 128-start combination. Publish verified, wrong, withheld, coverage, risk, calls and transitions even if the target fails. Risk is undefined at zero releases. Compare hybrid with model-free search on paired starts and report verification lost or gained. Use the suggested two-percentage-point practical margin descriptively. Cluster by shared task construction as a sensitivity analysis. A small number of shared structures precludes certifying statistical equivalence or a population error guarantee. Do not substitute new model starts, add a search rule, or move a seed after seeing the audit.

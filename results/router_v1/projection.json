@@ -1,0 +1,46 @@
+{
+  "status": "post hoc, same references and original gate",
+  "panel": "a1dd19c72f45d3d4a8fa81edf912349ebbce1f87474f3ab632a866f24b3552a1",
+  "train": {
+    "n": 192,
+    "calls": 384,
+    "released": 56,
+    "matches_before": 48,
+    "matches_after": 51,
+    "edits": [
+      {
+        "task": "spider:49",
+        "db": "pets_1",
+        "before": false,
+        "after": true
+      },
+      {
+        "task": "spider:50",
+        "db": "pets_1",
+        "before": false,
+        "after": true
+      },
+      {
+        "task": "spider:73",
+        "db": "pets_1",
+        "before": false,
+        "after": true
+      }
+    ]
+  },
+  "test": {
+    "n": 96,
+    "calls": 192,
+    "released": 25,
+    "matches_before": 19,
+    "matches_after": 20,
+    "edits": [
+      {
+        "task": "spider:74",
+        "db": "pets_1",
+        "before": false,
+        "after": true
+      }
+    ]
+  }
+}

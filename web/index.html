@@ -5,6 +5,7 @@
 <title>RelayRank · Routing overview</title>
 <link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/studio.css">
 <link rel="stylesheet" href="/assets/dashboard.css">
+<link rel="stylesheet" href="/assets/journal.css">
 <script type="module" src="/assets/app.js"></script>
 </head><body>
 <a href="#content" class="skip">Skip to workspace</a>
@@ -13,6 +14,7 @@
 <nav aria-label="Main"><small>Workspace</small>
 <a href="#overview" data-icon="overview">Overview</a>
 <a href="#play" data-icon="flow">Playground</a><a href="#history" data-icon="clock">Run history</a><a href="#bench" data-icon="chart">Benchmarks</a>
+<a href="#research" data-icon="pulse">Research journal</a>
 <small>Learn</small><a href="#week" data-icon="book">Week 1</a><a href="#ranking" data-icon="layers">Week 2</a><a href="#quiz" data-icon="list">Mastery test</a>
 </nav>
 <div id="gpu"><div class="flex"><span data-icon="chip">GPU monitor</span><span class="dot" id="gpuDot"></span></div>
@@ -30,6 +32,7 @@
 <div class="wrap">
 <div class="alert" id="alert" role="alert" hidden></div>
 <section id="overview" class="rr" aria-label="Routing overview"><p role="status">Loading the benchmark report…</p></section>
+<section id="research" aria-label="Research journal" hidden></section>
 <section id="play" hidden>
 <div class="title"><div><h1>SQL playground</h1><p>Inspect a model’s first answer, routing decision and final checks.</p></div>
 <div class="segment" id="mode"><button data-mode="replay" aria-pressed="true" data-icon="history">Replay</button><button data-mode="live" aria-pressed="false" data-icon="bolt">Live</button></div></div>

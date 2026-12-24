@@ -29,6 +29,7 @@ from catalog import QUESTIONS, SCHEMAS
 from week1 import evidence
 from telemetry import Monitor
 from export_dashboard import dashboard_data
+from journal_view import journal, intake, experiment
 
 WEB=ROOT/"web"
 RUNTIME=ROOT/"runtime"
@@ -236,7 +237,7 @@ def create_app(path=None):
 
     @app.get("/assets/{name}")
     def asset(name:str):
-        if name not in ("app.js","studio.css","workshop.js","ranking.js","mark.svg","walkthrough.mp4","dashboard.js","dashboard.css"):
+        if name not in ("app.js","studio.css","workshop.js","ranking.js","mark.svg","walkthrough.mp4","dashboard.js","dashboard.css","journal.js","journal.css"):
             raise HTTPException(404)
         return FileResponse(WEB/name)
 
@@ -245,6 +246,14 @@ def create_app(path=None):
         with ledger.lock:
             ledger.db.execute("SELECT 1 FROM episodes LIMIT 1").fetchone()
         return {"status":"ok","version":4}
+
+    @app.get("/api/research")
+    def research():
+        return dict(journal(ROOT),intake=intake(ROOT))
+
+    @app.get("/api/experiment")
+    def experiment_status():
+        return dict(experiment(ROOT), gpu=gpu.snapshot()["card"])
 
     @app.get("/api/operations")
     def operations():

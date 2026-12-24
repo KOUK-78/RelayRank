@@ -1,0 +1,1379 @@
+{
+  "intake": {
+    "bird": {
+      "heldout": 669,
+      "limited": 33,
+      "ok": 1529,
+      "total": 1534
+    },
+    "spider": {
+      "heldout": 500,
+      "limited": 10,
+      "ok": 1034,
+      "total": 1034
+    }
+  },
+  "reports": {
+    "contract/robust.json": {
+      "metrics": {
+        "starts/distinct": [
+          10,
+          0,
+          30,
+          74
+        ],
+        "starts/raw": [
+          7,
+          0,
+          33,
+          75
+        ],
+        "starts/registered": [
+          15,
+          0,
+          25,
+          61
+        ]
+      },
+      "status": ""
+    },
+    "contract/signed.json": {
+      "metrics": {
+        "guarded/distinct": [
+          10,
+          0,
+          30,
+          74
+        ],
+        "guarded/raw": [
+          7,
+          0,
+          33,
+          75
+        ],
+        "guarded/registered": [
+          15,
+          1,
+          24,
+          61
+        ],
+        "original/distinct": [
+          10,
+          2,
+          28,
+          74
+        ],
+        "original/raw": [
+          7,
+          2,
+          31,
+          75
+        ],
+        "original/registered": [
+          15,
+          3,
+          22,
+          61
+        ]
+      },
+      "status": ""
+    },
+    "external/report.json": {
+      "metrics": {
+        "all/agreement": [
+          48,
+          8,
+          136,
+          384
+        ],
+        "all/draft": [
+          68,
+          71,
+          53,
+          192
+        ],
+        "all/fallback": [
+          78,
+          102,
+          12,
+          245
+        ],
+        "all/second": [
+          77,
+          92,
+          23,
+          192
+        ],
+        "bird/agreement": [
+          10,
+          2,
+          84,
+          192
+        ],
+        "bird/draft": [
+          15,
+          40,
+          41,
+          96
+        ],
+        "bird/fallback": [
+          23,
+          61,
+          12,
+          137
+        ],
+        "bird/second": [
+          26,
+          48,
+          22,
+          96
+        ],
+        "spider/agreement": [
+          38,
+          6,
+          52,
+          192
+        ],
+        "spider/draft": [
+          53,
+          31,
+          12,
+          96
+        ],
+        "spider/fallback": [
+          55,
+          41,
+          0,
+          108
+        ],
+        "spider/second": [
+          51,
+          44,
+          1,
+          96
+        ]
+      },
+      "status": ""
+    },
+    "relations/comparison.json": {
+      "metrics": {
+        "starts/hybrid": [
+          110,
+          2,
+          16,
+          143
+        ],
+        "starts/random24": [
+          92,
+          2,
+          34,
+          0
+        ],
+        "starts/raw": [
+          27,
+          1,
+          100,
+          236
+        ],
+        "starts/registered": [
+          33,
+          1,
+          94,
+          229
+        ],
+        "starts/search12": [
+          96,
+          0,
+          32,
+          0
+        ],
+        "starts/search24": [
+          100,
+          2,
+          26,
+          0
+        ],
+        "starts/search4": [
+          42,
+          0,
+          86,
+          0
+        ],
+        "starts/search8": [
+          90,
+          0,
+          38,
+          0
+        ]
+      },
+      "status": ""
+    },
+    "relations/paired.json": {
+      "metrics": {
+        "starts/hybrid": [
+          109,
+          1,
+          18,
+          143
+        ],
+        "starts/raw": [
+          26,
+          1,
+          101,
+          236
+        ],
+        "starts/registered": [
+          32,
+          1,
+          95,
+          229
+        ],
+        "starts/search12": [
+          96,
+          0,
+          32,
+          0
+        ],
+        "starts/search24": [
+          100,
+          0,
+          28,
+          0
+        ]
+      },
+      "status": ""
+    },
+    "router_v1/projection.json": {
+      "metrics": {
+        "test/after": [
+          20,
+          5,
+          71,
+          192
+        ],
+        "test/before": [
+          19,
+          6,
+          71,
+          192
+        ],
+        "train/after": [
+          51,
+          5,
+          136,
+          384
+        ],
+        "train/before": [
+          48,
+          8,
+          136,
+          384
+        ]
+      },
+      "status": "Post-hoc column ordering"
+    },
+    "router_v1/report.json": {
+      "metrics": {
+        "all/adaptive": [
+          13,
+          4,
+          79,
+          179
+        ],
+        "all/agreement": [
+          19,
+          6,
+          71,
+          192
+        ],
+        "all/draft": [
+          41,
+          32,
+          23,
+          96
+        ],
+        "all/fallback": [
+          48,
+          41,
+          7,
+          119
+        ],
+        "all/filtered": [
+          15,
+          1,
+          80,
+          192
+        ],
+        "all/logistic": [
+          49,
+          34,
+          13,
+          192
+        ],
+        "all/revise": [
+          42,
+          31,
+          23,
+          192
+        ],
+        "all/switch": [
+          50,
+          34,
+          12,
+          192
+        ],
+        "bird/adaptive": [
+          0,
+          1,
+          47,
+          86
+        ],
+        "bird/agreement": [
+          1,
+          1,
+          46,
+          96
+        ],
+        "bird/draft": [
+          13,
+          15,
+          20,
+          48
+        ],
+        "bird/fallback": [
+          18,
+          23,
+          7,
+          68
+        ],
+        "bird/filtered": [
+          0,
+          0,
+          48,
+          96
+        ],
+        "bird/logistic": [
+          20,
+          15,
+          13,
+          96
+        ],
+        "bird/revise": [
+          13,
+          13,
+          22,
+          96
+        ],
+        "bird/switch": [
+          20,
+          16,
+          12,
+          96
+        ],
+        "spider/adaptive": [
+          13,
+          3,
+          32,
+          93
+        ],
+        "spider/agreement": [
+          18,
+          5,
+          25,
+          96
+        ],
+        "spider/draft": [
+          28,
+          17,
+          3,
+          48
+        ],
+        "spider/fallback": [
+          30,
+          18,
+          0,
+          51
+        ],
+        "spider/filtered": [
+          15,
+          1,
+          32,
+          96
+        ],
+        "spider/logistic": [
+          29,
+          19,
+          0,
+          96
+        ],
+        "spider/revise": [
+          29,
+          18,
+          1,
+          96
+        ],
+        "spider/switch": [
+          30,
+          18,
+          0,
+          96
+        ]
+      },
+      "status": "TabPFN unavailable"
+    },
+    "router_v1/strict.json": {
+      "metrics": {
+        "starts/diagnostic": [
+          4,
+          0,
+          20,
+          45
+        ],
+        "starts/draft": [
+          2,
+          0,
+          22,
+          24
+        ],
+        "starts/lr": [
+          3,
+          0,
+          21,
+          45
+        ],
+        "starts/qwen3": [
+          2,
+          0,
+          22,
+          45
+        ],
+        "starts/repair": [
+          2,
+          0,
+          22,
+          45
+        ],
+        "starts/switch": [
+          2,
+          0,
+          22,
+          45
+        ]
+      },
+      "status": ""
+    },
+    "router_v2/report.json": {
+      "metrics": {
+        "all/agreement": [
+          347,
+          117,
+          705,
+          2338
+        ],
+        "all/count_only": [
+          88,
+          10,
+          1071,
+          2338
+        ],
+        "all/executable": [
+          434,
+          357,
+          378,
+          2338
+        ],
+        "all/gated_logistic": [
+          294,
+          40,
+          835,
+          2338
+        ],
+        "all/gated_tabpfn": [
+          277,
+          48,
+          844,
+          2338
+        ],
+        "all/guided": [
+          327,
+          114,
+          728,
+          2338
+        ],
+        "all/intersection": [
+          266,
+          39,
+          864,
+          2338
+        ],
+        "all/logistic": [
+          0,
+          0,
+          1169,
+          2338
+        ],
+        "all/rank_logistic": [
+          325,
+          139,
+          705,
+          2338
+        ],
+        "all/rank_tabpfn": [
+          347,
+          117,
+          705,
+          2338
+        ],
+        "all/scalar": [
+          161,
+          13,
+          995,
+          2338
+        ],
+        "all/simple_scalar": [
+          137,
+          8,
+          1024,
+          2338
+        ],
+        "all/tabpfn": [
+          0,
+          0,
+          1169,
+          2338
+        ],
+        "all/witness": [
+          343,
+          68,
+          758,
+          2338
+        ],
+        "bird/agreement": [
+          105,
+          63,
+          501,
+          1338
+        ],
+        "bird/count_only": [
+          35,
+          10,
+          624,
+          1338
+        ],
+        "bird/executable": [
+          153,
+          192,
+          324,
+          1338
+        ],
+        "bird/gated_logistic": [
+          96,
+          31,
+          542,
+          1338
+        ],
+        "bird/gated_tabpfn": [
+          91,
+          33,
+          545,
+          1338
+        ],
+        "bird/guided": [
+          96,
+          62,
+          511,
+          1338
+        ],
+        "bird/intersection": [
+          90,
+          30,
+          549,
+          1338
+        ],
+        "bird/logistic": [
+          0,
+          0,
+          669,
+          1338
+        ],
+        "bird/rank_logistic": [
+          102,
+          66,
+          501,
+          1338
+        ],
+        "bird/rank_tabpfn": [
+          105,
+          63,
+          501,
+          1338
+        ],
+        "bird/scalar": [
+          64,
+          11,
+          594,
+          1338
+        ],
+        "bird/simple_scalar": [
+          52,
+          7,
+          610,
+          1338
+        ],
+        "bird/tabpfn": [
+          0,
+          0,
+          669,
+          1338
+        ],
+        "bird/witness": [
+          105,
+          38,
+          526,
+          1338
+        ],
+        "spider/agreement": [
+          242,
+          54,
+          204,
+          1000
+        ],
+        "spider/count_only": [
+          53,
+          0,
+          447,
+          1000
+        ],
+        "spider/executable": [
+          281,
+          165,
+          54,
+          1000
+        ],
+        "spider/gated_logistic": [
+          198,
+          9,
+          293,
+          1000
+        ],
+        "spider/gated_tabpfn": [
+          186,
+          15,
+          299,
+          1000
+        ],
+        "spider/guided": [
+          231,
+          52,
+          217,
+          1000
+        ],
+        "spider/intersection": [
+          176,
+          9,
+          315,
+          1000
+        ],
+        "spider/logistic": [
+          0,
+          0,
+          500,
+          1000
+        ],
+        "spider/rank_logistic": [
+          223,
+          73,
+          204,
+          1000
+        ],
+        "spider/rank_tabpfn": [
+          242,
+          54,
+          204,
+          1000
+        ],
+        "spider/scalar": [
+          97,
+          2,
+          401,
+          1000
+        ],
+        "spider/simple_scalar": [
+          85,
+          1,
+          414,
+          1000
+        ],
+        "spider/tabpfn": [
+          0,
+          0,
+          500,
+          1000
+        ],
+        "spider/witness": [
+          238,
+          30,
+          232,
+          1000
+        ]
+      },
+      "status": "TabPFN reported with checkpoint digest"
+    },
+    "router_v3/report.json": {
+      "metrics": {
+        "all/agreement": [
+          290,
+          96,
+          487,
+          1746
+        ],
+        "all/compact": [
+          171,
+          21,
+          681,
+          1746
+        ],
+        "all/equal_logistic": [
+          272,
+          114,
+          487,
+          1746
+        ],
+        "all/equal_tabpfn": [
+          290,
+          96,
+          487,
+          1746
+        ],
+        "all/executable": [
+          391,
+          278,
+          204,
+          1746
+        ],
+        "all/guided": [
+          271,
+          91,
+          511,
+          1746
+        ],
+        "all/logistic": [
+          119,
+          13,
+          741,
+          1746
+        ],
+        "all/rule": [
+          120,
+          12,
+          741,
+          1746
+        ],
+        "all/tabpfn": [
+          113,
+          19,
+          741,
+          1746
+        ],
+        "all/within_logistic": [
+          118,
+          20,
+          735,
+          1746
+        ],
+        "all/within_rule": [
+          123,
+          15,
+          735,
+          1746
+        ],
+        "all/within_tabpfn": [
+          119,
+          19,
+          735,
+          1746
+        ],
+        "all/witness": [
+          286,
+          67,
+          520,
+          1746
+        ],
+        "bird/agreement": [
+          106,
+          34,
+          321,
+          922
+        ],
+        "bird/compact": [
+          79,
+          9,
+          373,
+          922
+        ],
+        "bird/equal_logistic": [
+          98,
+          42,
+          321,
+          922
+        ],
+        "bird/equal_tabpfn": [
+          106,
+          34,
+          321,
+          922
+        ],
+        "bird/executable": [
+          151,
+          144,
+          166,
+          922
+        ],
+        "bird/guided": [
+          102,
+          29,
+          330,
+          922
+        ],
+        "bird/logistic": [
+          65,
+          5,
+          391,
+          922
+        ],
+        "bird/rule": [
+          63,
+          7,
+          391,
+          922
+        ],
+        "bird/tabpfn": [
+          62,
+          8,
+          391,
+          922
+        ],
+        "bird/within_logistic": [
+          61,
+          10,
+          390,
+          922
+        ],
+        "bird/within_rule": [
+          64,
+          7,
+          390,
+          922
+        ],
+        "bird/within_tabpfn": [
+          63,
+          8,
+          390,
+          922
+        ],
+        "bird/witness": [
+          106,
+          20,
+          335,
+          922
+        ],
+        "spider/agreement": [
+          184,
+          62,
+          166,
+          824
+        ],
+        "spider/compact": [
+          92,
+          12,
+          308,
+          824
+        ],
+        "spider/equal_logistic": [
+          174,
+          72,
+          166,
+          824
+        ],
+        "spider/equal_tabpfn": [
+          184,
+          62,
+          166,
+          824
+        ],
+        "spider/executable": [
+          240,
+          134,
+          38,
+          824
+        ],
+        "spider/guided": [
+          169,
+          62,
+          181,
+          824
+        ],
+        "spider/logistic": [
+          54,
+          8,
+          350,
+          824
+        ],
+        "spider/rule": [
+          57,
+          5,
+          350,
+          824
+        ],
+        "spider/tabpfn": [
+          51,
+          11,
+          350,
+          824
+        ],
+        "spider/within_logistic": [
+          57,
+          10,
+          345,
+          824
+        ],
+        "spider/within_rule": [
+          59,
+          8,
+          345,
+          824
+        ],
+        "spider/within_tabpfn": [
+          56,
+          11,
+          345,
+          824
+        ],
+        "spider/witness": [
+          180,
+          47,
+          185,
+          824
+        ]
+      },
+      "status": "TabPFN reported with checkpoint digest"
+    },
+    "router_v4/report.json": {
+      "metrics": {
+        "all/agreement": [
+          82,
+          21,
+          97,
+          400
+        ],
+        "all/compact": [
+          41,
+          6,
+          153,
+          400
+        ],
+        "all/compact_quota": [
+          25,
+          5,
+          170,
+          400
+        ],
+        "all/equal_logistic": [
+          74,
+          29,
+          97,
+          400
+        ],
+        "all/equal_tabpfn": [
+          82,
+          21,
+          97,
+          400
+        ],
+        "all/executable": [
+          107,
+          54,
+          39,
+          400
+        ],
+        "all/logistic": [
+          25,
+          5,
+          170,
+          400
+        ],
+        "all/rule": [
+          26,
+          4,
+          170,
+          400
+        ],
+        "all/stable": [
+          78,
+          14,
+          108,
+          400
+        ],
+        "all/tabpfn": [
+          29,
+          1,
+          170,
+          400
+        ],
+        "all/v4": [
+          27,
+          3,
+          170,
+          400
+        ],
+        "all/v4_no_probes": [
+          26,
+          4,
+          170,
+          400
+        ],
+        "all/witness": [
+          80,
+          15,
+          105,
+          400
+        ]
+      },
+      "status": "TabPFN reported with checkpoint digest"
+    },
+    "router_v5/report.json": {
+      "metrics": {
+        "all/agreement": [
+          179,
+          41,
+          180,
+          800
+        ],
+        "all/compact": [
+          89,
+          12,
+          299,
+          800
+        ],
+        "all/compact_quota": [
+          52,
+          8,
+          340,
+          800
+        ],
+        "all/equal_logistic": [
+          166,
+          54,
+          180,
+          800
+        ],
+        "all/equal_tabpfn": [
+          179,
+          41,
+          180,
+          800
+        ],
+        "all/executable": [
+          235,
+          103,
+          62,
+          800
+        ],
+        "all/logistic": [
+          50,
+          10,
+          340,
+          800
+        ],
+        "all/rule": [
+          54,
+          6,
+          340,
+          800
+        ],
+        "all/stable": [
+          172,
+          31,
+          197,
+          800
+        ],
+        "all/stable_pfn": [
+          55,
+          5,
+          340,
+          800
+        ],
+        "all/tabpfn": [
+          56,
+          4,
+          340,
+          800
+        ],
+        "all/v4": [
+          51,
+          9,
+          340,
+          800
+        ],
+        "all/v4_no_probes": [
+          54,
+          6,
+          340,
+          800
+        ],
+        "all/v5": [
+          55,
+          5,
+          340,
+          800
+        ],
+        "all/witness": [
+          176,
+          32,
+          192,
+          800
+        ],
+        "development/agreement": [
+          82,
+          21,
+          97,
+          400
+        ],
+        "development/compact": [
+          41,
+          6,
+          153,
+          400
+        ],
+        "development/compact_quota": [
+          25,
+          5,
+          170,
+          400
+        ],
+        "development/equal_logistic": [
+          74,
+          29,
+          97,
+          400
+        ],
+        "development/equal_tabpfn": [
+          82,
+          21,
+          97,
+          400
+        ],
+        "development/executable": [
+          107,
+          54,
+          39,
+          400
+        ],
+        "development/logistic": [
+          25,
+          5,
+          170,
+          400
+        ],
+        "development/rule": [
+          26,
+          4,
+          170,
+          400
+        ],
+        "development/stable": [
+          78,
+          14,
+          108,
+          400
+        ],
+        "development/stable_pfn": [
+          28,
+          2,
+          170,
+          400
+        ],
+        "development/tabpfn": [
+          29,
+          1,
+          170,
+          400
+        ],
+        "development/v4": [
+          27,
+          3,
+          170,
+          400
+        ],
+        "development/v4_no_probes": [
+          26,
+          4,
+          170,
+          400
+        ],
+        "development/v5": [
+          28,
+          2,
+          170,
+          400
+        ],
+        "development/witness": [
+          80,
+          15,
+          105,
+          400
+        ],
+        "extension/agreement": [
+          97,
+          20,
+          83,
+          400
+        ],
+        "extension/compact": [
+          48,
+          6,
+          146,
+          400
+        ],
+        "extension/compact_quota": [
+          27,
+          3,
+          170,
+          400
+        ],
+        "extension/equal_logistic": [
+          92,
+          25,
+          83,
+          400
+        ],
+        "extension/equal_tabpfn": [
+          97,
+          20,
+          83,
+          400
+        ],
+        "extension/executable": [
+          128,
+          49,
+          23,
+          400
+        ],
+        "extension/logistic": [
+          25,
+          5,
+          170,
+          400
+        ],
+        "extension/rule": [
+          28,
+          2,
+          170,
+          400
+        ],
+        "extension/stable": [
+          94,
+          17,
+          89,
+          400
+        ],
+        "extension/stable_pfn": [
+          27,
+          3,
+          170,
+          400
+        ],
+        "extension/tabpfn": [
+          27,
+          3,
+          170,
+          400
+        ],
+        "extension/v4": [
+          24,
+          6,
+          170,
+          400
+        ],
+        "extension/v4_no_probes": [
+          28,
+          2,
+          170,
+          400
+        ],
+        "extension/v5": [
+          27,
+          3,
+          170,
+          400
+        ],
+        "extension/witness": [
+          96,
+          17,
+          87,
+          400
+        ]
+      },
+      "status": "TabPFN reported with checkpoint digest"
+    },
+    "study_release1/report.json": {
+      "metrics": {
+        "all/agreement": [
+          347,
+          117,
+          705,
+          2338
+        ],
+        "all/executable": [
+          434,
+          357,
+          378,
+          2338
+        ],
+        "all/learned": [
+          0,
+          0,
+          1169,
+          2338
+        ],
+        "bird/agreement": [
+          105,
+          63,
+          501,
+          1338
+        ],
+        "bird/executable": [
+          153,
+          192,
+          324,
+          1338
+        ],
+        "bird/learned": [
+          0,
+          0,
+          669,
+          1338
+        ],
+        "spider/agreement": [
+          242,
+          54,
+          204,
+          1000
+        ],
+        "spider/executable": [
+          281,
+          165,
+          54,
+          1000
+        ],
+        "spider/learned": [
+          0,
+          0,
+          500,
+          1000
+        ]
+      },
+      "status": ""
+    }
+  }
+}

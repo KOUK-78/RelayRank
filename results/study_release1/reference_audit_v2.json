@@ -1,0 +1,18 @@
+{
+  "by_source": {
+    "bird": {
+      "longer_than_any_release": 23,
+      "ok": 10
+    },
+    "spider": {
+      "longer_than_any_release": 2,
+      "ok": 8
+    }
+  },
+  "datetime_no_args": "2026-12-23 00:00:00",
+  "instruction_cap": 20000000000,
+  "kind": "Secondary reference-only feasibility check",
+  "largest_rows": 278230,
+  "row_cap": 2000000,
+  "seconds_per_query": 600
+}

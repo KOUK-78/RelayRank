@@ -22,5 +22,6 @@
 results/*
 !results/week2.json
 !results/week3.json
+!results/journal_summary.json
 !results/release/
 !results/release/week4.json

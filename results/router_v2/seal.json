@@ -1,0 +1,175 @@
+{
+  "calibration": {
+    "agreement": {
+      "bird": {
+        "errors": 10,
+        "n": 23
+      },
+      "spider": {
+        "errors": 6,
+        "n": 17
+      }
+    },
+    "count_only": {
+      "bird": {
+        "errors": 0,
+        "n": 8
+      },
+      "spider": {
+        "errors": 0,
+        "n": 6
+      }
+    },
+    "executable": {
+      "bird": {
+        "errors": 48,
+        "n": 66
+      },
+      "spider": {
+        "errors": 19,
+        "n": 33
+      }
+    },
+    "gated_logistic": {
+      "bird": {
+        "errors": 1,
+        "n": 13
+      },
+      "spider": {
+        "errors": 1,
+        "n": 12
+      }
+    },
+    "gated_tabpfn": {
+      "bird": {
+        "errors": 1,
+        "n": 14
+      },
+      "spider": {
+        "errors": 1,
+        "n": 11
+      }
+    },
+    "guided": {
+      "bird": {
+        "errors": 10,
+        "n": 22
+      },
+      "spider": {
+        "errors": 5,
+        "n": 16
+      }
+    },
+    "intersection": {
+      "bird": {
+        "errors": 1,
+        "n": 13
+      },
+      "spider": {
+        "errors": 1,
+        "n": 11
+      }
+    },
+    "logistic": {
+      "bird": {
+        "errors": 0,
+        "n": 0
+      },
+      "spider": {
+        "errors": 0,
+        "n": 0
+      }
+    },
+    "scalar": {
+      "bird": {
+        "errors": 0,
+        "n": 10
+      },
+      "spider": {
+        "errors": 1,
+        "n": 11
+      }
+    },
+    "simple_scalar": {
+      "bird": {
+        "errors": 0,
+        "n": 10
+      },
+      "spider": {
+        "errors": 0,
+        "n": 10
+      }
+    },
+    "tabpfn": {
+      "bird": {
+        "errors": 0,
+        "n": 0
+      },
+      "spider": {
+        "errors": 0,
+        "n": 0
+      }
+    },
+    "witness": {
+      "bird": {
+        "errors": 3,
+        "n": 16
+      },
+      "spider": {
+        "errors": 3,
+        "n": 14
+      }
+    }
+  },
+  "code": {
+    "ROUTER_V2.md": "2a07615666b13c3b8371f4151d3d1d18259ff6f8e18c79feac76dd6e7e573153",
+    "router2.py": "3e70daa8048f1cd3916ec72f8e7d4d7e006a593f32105379f106fdf9452a959c",
+    "router2_data.py": "d58b97ae38c786041d5963dc63337656303ada2dcee356e6c4a14cca11750665",
+    "router2_pfn.py": "c5bba80516ede6390ce93ada913b16f320afd882829b6807a8456a9e5c0a3dd5"
+  },
+  "cuts": {
+    "gated_logistic": 0.45527821151161757,
+    "gated_tabpfn": 0.6442205905914307,
+    "logistic": 2.0,
+    "tabpfn": 2.0
+  },
+  "decision_hash": "7fb681e54f3ef43c6698c253f9e0dd9abc4ee9223685bb5b64fb45f715ac3230",
+  "enabled": true,
+  "input_hash": "c01db950f0c0af22ee013064738d5c6c20d9dba44873da255501d5444846df0d",
+  "pfn_hash": "7220d13f0b7b0076496b39a3cfbf7e691eef5938cd912b4ef751e24238b75e9a",
+  "released": {
+    "agreement": 464,
+    "count_only": 98,
+    "executable": 791,
+    "gated_logistic": 334,
+    "gated_tabpfn": 325,
+    "guided": 441,
+    "intersection": 305,
+    "scalar": 174,
+    "simple_scalar": 145,
+    "witness": 411
+  },
+  "tabpfn": {
+    "batch": 128,
+    "checkpoint": "tabpfn-v2-classifier.ckpt",
+    "device": "cpu",
+    "estimators": 4,
+    "features": "c01db950f0c0af22ee013064738d5c6c20d9dba44873da255501d5444846df0d",
+    "fit": 136,
+    "packages": {
+      "einops": "0.8.1",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.17.1",
+      "tabpfn": "2.0.9",
+      "torch": "2.12.0"
+    },
+    "python": "3.12.13",
+    "scored": 891,
+    "seed": 42,
+    "sha256": "f65a35685aeef42e31b796d9bfa34e68d6fc780bc98e7bff7763802964cf435f",
+    "status": "measured"
+  },
+  "witness_hash": "3566e8574bc1647efd571cc3386d0cbd0e0cb75481061417d3ebf85a002d5203"
+}

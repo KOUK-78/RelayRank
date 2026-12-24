@@ -1,0 +1,7286 @@
+{
+  "method": "7059ce100ddcd3c7d2cefce4886bb3139c2b7e4035e2b9f332c4b64184bb2e03",
+  "panel": "a1dd19c72f45d3d4a8fa81edf912349ebbce1f87474f3ab632a866f24b3552a1",
+  "limits": {
+    "concert_singer": {
+      "training": [
+        "california_schools",
+        "car_1",
+        "debit_card_specializing",
+        "financial",
+        "flight_2",
+        "pets_1",
+        "toxicology"
+      ],
+      "adaptive": 0.7179644934837219,
+      "filtered": 0.7179644934837219
+    },
+    "pets_1": {
+      "training": [
+        "california_schools",
+        "car_1",
+        "concert_singer",
+        "debit_card_specializing",
+        "financial",
+        "flight_2",
+        "toxicology"
+      ],
+      "adaptive": 0.7172723071711729,
+      "filtered": 0.7172723071711729
+    },
+    "car_1": {
+      "training": [
+        "california_schools",
+        "concert_singer",
+        "debit_card_specializing",
+        "financial",
+        "flight_2",
+        "pets_1",
+        "toxicology"
+      ],
+      "adaptive": 0.6737183264470684,
+      "filtered": 0.7382534313849202
+    },
+    "flight_2": {
+      "training": [
+        "california_schools",
+        "car_1",
+        "concert_singer",
+        "debit_card_specializing",
+        "financial",
+        "pets_1",
+        "toxicology"
+      ],
+      "adaptive": 0.8371663723281032,
+      "filtered": 0.7382627860636516
+    },
+    "california_schools": {
+      "training": [
+        "car_1",
+        "concert_singer",
+        "debit_card_specializing",
+        "financial",
+        "flight_2",
+        "pets_1",
+        "toxicology"
+      ],
+      "adaptive": 0.738364767150946,
+      "filtered": 0.7389662023492624
+    },
+    "financial": {
+      "training": [
+        "california_schools",
+        "car_1",
+        "concert_singer",
+        "debit_card_specializing",
+        "flight_2",
+        "pets_1",
+        "toxicology"
+      ],
+      "adaptive": 0.7269703083676524,
+      "filtered": 0.7269703083676524
+    },
+    "toxicology": {
+      "training": [
+        "california_schools",
+        "car_1",
+        "concert_singer",
+        "debit_card_specializing",
+        "financial",
+        "flight_2",
+        "pets_1"
+      ],
+      "adaptive": 0.7124299617355315,
+      "filtered": 0.7272199064623539
+    },
+    "debit_card_specializing": {
+      "training": [
+        "california_schools",
+        "car_1",
+        "concert_singer",
+        "financial",
+        "flight_2",
+        "pets_1",
+        "toxicology"
+      ],
+      "adaptive": 0.726058084082601,
+      "filtered": 0.726058084082601
+    }
+  },
+  "tabpfn": {
+    "status": "unavailable",
+    "reason": "No checkpoint supplied"
+  },
+  "choices": "119a6486e0403dd8c4cc673f5b2c5eb7b82bc4bcd0a1eb8531f6bc47e1c9db51",
+  "rows": [
+    {
+      "task": "spider:38",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": 0.7760323455208169,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": 0.7066093067694035,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:36",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6372453033808756,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6372453033808756,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:23",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.30446815049108755,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.30446815049108755,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:37",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.7080277857349716,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.7080277857349716,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:21",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9115998036418652,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9115998036418652,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:42",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.3512115910744065,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.3512115910744065,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:39",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4837618849918205,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4837618849918205,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:10",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5505837167803569,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5505837167803569,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:16",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.8074566515227745,
+          "outcome": "mismatch"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.8074566515227745,
+          "outcome": "mismatch"
+        }
+      }
+    },
+    {
+      "task": "spider:3",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4331498098337639,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4331498098337639,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:15",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.8305583585132903,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.8305583585132903,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:22",
+      "db": "concert_singer",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6374298429884018,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6374298429884018,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:62",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1881293964438851,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1881293964438851,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:74",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5199896301880291,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5199896301880291,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:64",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4437380434032228,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4437380434032228,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:56",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9419693752419657,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": 0.8358084389777203,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:58",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6835277727899449,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6835277727899449,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:84",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.510693559448439,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.510693559448439,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:53",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.8234062954466451,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.8234062954466451,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:72",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.2154683662856805,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.2154683662856805,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:57",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5560192886608437,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5560192886608437,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:79",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.24555127553559744,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.24555127553559744,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:86",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.801499192625056,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.801499192625056,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:80",
+      "db": "pets_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5864893920083243,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5864893920083243,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:154",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.7075838989160258,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": 0.7075838989160258,
+          "outcome": "mismatch"
+        }
+      }
+    },
+    {
+      "task": "spider:139",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.6909943419815785,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": 0.6909943419815785,
+          "outcome": "mismatch"
+        }
+      }
+    },
+    {
+      "task": "spider:111",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.023032954690728885,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.023032954690728885,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:126",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.920904031583615,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.920904031583615,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:149",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": 0.7392601246419439,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": 0.7392601246419439,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:91",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9509862378288408,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9509862378288408,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:114",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5326889729059131,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5326889729059131,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:144",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9149168255036736,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9149168255036736,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:145",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9261148623082331,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9261148623082331,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:173",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9023656425138302,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9023656425138302,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:87",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.7845378653413411,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.7845378653413411,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "spider:159",
+      "db": "car_1",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4210560778760755,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4210560778760755,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:225",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.13355287855287573,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.13355287855287573,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:232",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5469088103827956,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.5469088103827956,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:224",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.6595994213904299,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": 0.6595994213904299,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:183",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6273514579763756,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6273514579763756,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:241",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4048202511678627,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4048202511678627,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:250",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4127870216410386,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4127870216410386,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:186",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.355925992092829,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.355925992092829,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:233",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.02958210286276015,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.02958210286276015,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:190",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.7590213347364697,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.7590213347364697,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:236",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.04287397797304605,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.04287397797304605,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:198",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1176721145040406,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1176721145040406,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "spider:187",
+      "db": "flight_2",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": 0.9444351590970653,
+          "outcome": "match"
+        },
+        "adaptive": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": 0.88546417047784,
+          "outcome": "match"
+        }
+      }
+    },
+    {
+      "task": "bird:16",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5327394775362414,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5327394775362414,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:18",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.21070847002575752,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.21070847002575752,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:44",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:77",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.01861880677034882,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.01861880677034882,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:8",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:37",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.12479125522631913,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:9",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.30374980815793945,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.30374980815793945,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:20",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:46",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:36",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5019259320577488,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5019259320577488,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:66",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6254255259370255,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6254255259370255,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:80",
+      "db": "california_schools",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.07940565258304041,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.07940565258304041,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:119",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.03730883123410799,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.03730883123410799,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:115",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.14464270055441417,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.14464270055441417,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:147",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6403126575168815,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6403126575168815,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:158",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:184",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:110",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.0334167871859626,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.0334167871859626,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:156",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.39520939358409946,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.39520939358409946,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:101",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": "draft",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6766264681295432,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.6766264681295432,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:118",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5909976095239933,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5909976095239933,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:163",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.20682109582049485,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:123",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.020744884450364882,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.020744884450364882,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:143",
+      "db": "financial",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:330",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:207",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.31299077756638766,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.31299077756638766,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:338",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.012290606736245747,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:299",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.3123569102025666,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.3123569102025666,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:211",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:223",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:210",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5834670123767964,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.5834670123767964,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:260",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.320332238939475,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.320332238939475,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:255",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:243",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.168739960276703,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.168739960276703,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:259",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.292180181248169,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.292180181248169,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:309",
+      "db": "toxicology",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.058573584233726994,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.058573584233726994,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1507",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.05173269918464858,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.05173269918464858,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1517",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.30829049643251605,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.30829049643251605,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1479",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.09865914061261634,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1498",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4326342468202124,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": 0.8487181670367587,
+          "outcome": "mismatch"
+        }
+      }
+    },
+    {
+      "task": "bird:1524",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.29271598407086086,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.29271598407086086,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1480",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1055076618955446,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1055076618955446,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1531",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.04485525987313393,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "stop",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1494",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1555219200670767,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.1555219200670767,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1489",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4968723284731871,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4968723284731871,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1473",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": null,
+          "calls": 1,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.26583262498506305,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.26583262498506305,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1515",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "mismatch"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        }
+      }
+    },
+    {
+      "task": "bird:1521",
+      "db": "debit_card_specializing",
+      "policy": {
+        "draft": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "revise": {
+          "decision": "revise",
+          "release": "revise",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "switch": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "fallback": {
+          "decision": "draft",
+          "release": "draft",
+          "calls": 1,
+          "score": null,
+          "outcome": "match"
+        },
+        "agreement": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": null,
+          "outcome": "withheld"
+        },
+        "logistic": {
+          "decision": "switch",
+          "release": "switch",
+          "calls": 2,
+          "score": null,
+          "outcome": "match"
+        },
+        "filtered": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4904789560937936,
+          "outcome": "withheld"
+        },
+        "adaptive": {
+          "decision": "switch",
+          "release": null,
+          "calls": 2,
+          "score": 0.4904789560937936,
+          "outcome": "withheld"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "draft": {
+        "n": 96,
+        "matched": 41,
+        "mismatched": 32,
+        "withheld": 23,
+        "calls": 96,
+        "coverage": 0.7604166666666666,
+        "risk": 0.4383561643835616,
+        "match_yield": 0.4270833333333333,
+        "actions": {
+          "draft": 96
+        }
+      },
+      "revise": {
+        "n": 96,
+        "matched": 42,
+        "mismatched": 31,
+        "withheld": 23,
+        "calls": 192,
+        "coverage": 0.7604166666666666,
+        "risk": 0.4246575342465753,
+        "match_yield": 0.4375,
+        "actions": {
+          "revise": 96
+        }
+      },
+      "switch": {
+        "n": 96,
+        "matched": 50,
+        "mismatched": 34,
+        "withheld": 12,
+        "calls": 192,
+        "coverage": 0.875,
+        "risk": 0.40476190476190477,
+        "match_yield": 0.5208333333333334,
+        "actions": {
+          "switch": 96
+        }
+      },
+      "fallback": {
+        "n": 96,
+        "matched": 48,
+        "mismatched": 41,
+        "withheld": 7,
+        "calls": 119,
+        "coverage": 0.9270833333333334,
+        "risk": 0.4606741573033708,
+        "match_yield": 0.5,
+        "actions": {
+          "draft": 73,
+          "switch": 23
+        }
+      },
+      "agreement": {
+        "n": 96,
+        "matched": 19,
+        "mismatched": 6,
+        "withheld": 71,
+        "calls": 192,
+        "coverage": 0.2604166666666667,
+        "risk": 0.24,
+        "match_yield": 0.19791666666666666,
+        "actions": {
+          "switch": 96
+        }
+      },
+      "logistic": {
+        "n": 96,
+        "matched": 49,
+        "mismatched": 34,
+        "withheld": 13,
+        "calls": 192,
+        "coverage": 0.8645833333333334,
+        "risk": 0.40963855421686746,
+        "match_yield": 0.5104166666666666,
+        "actions": {
+          "revise": 23,
+          "switch": 73
+        }
+      },
+      "filtered": {
+        "n": 96,
+        "matched": 15,
+        "mismatched": 1,
+        "withheld": 80,
+        "calls": 192,
+        "coverage": 0.16666666666666666,
+        "risk": 0.0625,
+        "match_yield": 0.15625,
+        "actions": {
+          "revise": 10,
+          "switch": 86
+        }
+      },
+      "adaptive": {
+        "n": 96,
+        "matched": 13,
+        "mismatched": 4,
+        "withheld": 79,
+        "calls": 179,
+        "coverage": 0.17708333333333334,
+        "risk": 0.23529411764705882,
+        "match_yield": 0.13541666666666666,
+        "actions": {
+          "draft": 4,
+          "switch": 74,
+          "revise": 9,
+          "stop": 9
+        }
+      }
+    },
+    "spider": {
+      "draft": {
+        "n": 48,
+        "matched": 28,
+        "mismatched": 17,
+        "withheld": 3,
+        "calls": 48,
+        "coverage": 0.9375,
+        "risk": 0.37777777777777777,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "draft": 48
+        }
+      },
+      "revise": {
+        "n": 48,
+        "matched": 29,
+        "mismatched": 18,
+        "withheld": 1,
+        "calls": 96,
+        "coverage": 0.9791666666666666,
+        "risk": 0.3829787234042553,
+        "match_yield": 0.6041666666666666,
+        "actions": {
+          "revise": 48
+        }
+      },
+      "switch": {
+        "n": 48,
+        "matched": 30,
+        "mismatched": 18,
+        "withheld": 0,
+        "calls": 96,
+        "coverage": 1.0,
+        "risk": 0.375,
+        "match_yield": 0.625,
+        "actions": {
+          "switch": 48
+        }
+      },
+      "fallback": {
+        "n": 48,
+        "matched": 30,
+        "mismatched": 18,
+        "withheld": 0,
+        "calls": 51,
+        "coverage": 1.0,
+        "risk": 0.375,
+        "match_yield": 0.625,
+        "actions": {
+          "draft": 45,
+          "switch": 3
+        }
+      },
+      "agreement": {
+        "n": 48,
+        "matched": 18,
+        "mismatched": 5,
+        "withheld": 25,
+        "calls": 96,
+        "coverage": 0.4791666666666667,
+        "risk": 0.21739130434782608,
+        "match_yield": 0.375,
+        "actions": {
+          "switch": 48
+        }
+      },
+      "logistic": {
+        "n": 48,
+        "matched": 29,
+        "mismatched": 19,
+        "withheld": 0,
+        "calls": 96,
+        "coverage": 1.0,
+        "risk": 0.3958333333333333,
+        "match_yield": 0.6041666666666666,
+        "actions": {
+          "revise": 19,
+          "switch": 29
+        }
+      },
+      "filtered": {
+        "n": 48,
+        "matched": 15,
+        "mismatched": 1,
+        "withheld": 32,
+        "calls": 96,
+        "coverage": 0.3333333333333333,
+        "risk": 0.0625,
+        "match_yield": 0.3125,
+        "actions": {
+          "revise": 10,
+          "switch": 38
+        }
+      },
+      "adaptive": {
+        "n": 48,
+        "matched": 13,
+        "mismatched": 3,
+        "withheld": 32,
+        "calls": 93,
+        "coverage": 0.3333333333333333,
+        "risk": 0.1875,
+        "match_yield": 0.2708333333333333,
+        "actions": {
+          "draft": 3,
+          "switch": 36,
+          "revise": 9
+        }
+      }
+    },
+    "bird": {
+      "draft": {
+        "n": 48,
+        "matched": 13,
+        "mismatched": 15,
+        "withheld": 20,
+        "calls": 48,
+        "coverage": 0.5833333333333334,
+        "risk": 0.5357142857142857,
+        "match_yield": 0.2708333333333333,
+        "actions": {
+          "draft": 48
+        }
+      },
+      "revise": {
+        "n": 48,
+        "matched": 13,
+        "mismatched": 13,
+        "withheld": 22,
+        "calls": 96,
+        "coverage": 0.5416666666666666,
+        "risk": 0.5,
+        "match_yield": 0.2708333333333333,
+        "actions": {
+          "revise": 48
+        }
+      },
+      "switch": {
+        "n": 48,
+        "matched": 20,
+        "mismatched": 16,
+        "withheld": 12,
+        "calls": 96,
+        "coverage": 0.75,
+        "risk": 0.4444444444444444,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 48
+        }
+      },
+      "fallback": {
+        "n": 48,
+        "matched": 18,
+        "mismatched": 23,
+        "withheld": 7,
+        "calls": 68,
+        "coverage": 0.8541666666666666,
+        "risk": 0.5609756097560976,
+        "match_yield": 0.375,
+        "actions": {
+          "draft": 28,
+          "switch": 20
+        }
+      },
+      "agreement": {
+        "n": 48,
+        "matched": 1,
+        "mismatched": 1,
+        "withheld": 46,
+        "calls": 96,
+        "coverage": 0.041666666666666664,
+        "risk": 0.5,
+        "match_yield": 0.020833333333333332,
+        "actions": {
+          "switch": 48
+        }
+      },
+      "logistic": {
+        "n": 48,
+        "matched": 20,
+        "mismatched": 15,
+        "withheld": 13,
+        "calls": 96,
+        "coverage": 0.7291666666666666,
+        "risk": 0.42857142857142855,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 44,
+          "revise": 4
+        }
+      },
+      "filtered": {
+        "n": 48,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 48,
+        "calls": 96,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 48
+        }
+      },
+      "adaptive": {
+        "n": 48,
+        "matched": 0,
+        "mismatched": 1,
+        "withheld": 47,
+        "calls": 86,
+        "coverage": 0.020833333333333332,
+        "risk": 1.0,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 38,
+          "stop": 9,
+          "draft": 1
+        }
+      }
+    },
+    "concert_singer": {
+      "draft": {
+        "n": 12,
+        "matched": 8,
+        "mismatched": 4,
+        "withheld": 0,
+        "calls": 12,
+        "coverage": 1.0,
+        "risk": 0.3333333333333333,
+        "match_yield": 0.6666666666666666,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 8,
+        "mismatched": 4,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.3333333333333333,
+        "match_yield": 0.6666666666666666,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 5,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.4166666666666667,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 8,
+        "mismatched": 4,
+        "withheld": 0,
+        "calls": 12,
+        "coverage": 1.0,
+        "risk": 0.3333333333333333,
+        "match_yield": 0.6666666666666666,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 1,
+        "withheld": 5,
+        "calls": 24,
+        "coverage": 0.5833333333333334,
+        "risk": 0.14285714285714285,
+        "match_yield": 0.5,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 5,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.4166666666666667,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "revise": 6,
+          "switch": 6
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 3,
+        "mismatched": 1,
+        "withheld": 8,
+        "calls": 24,
+        "coverage": 0.3333333333333333,
+        "risk": 0.25,
+        "match_yield": 0.25,
+        "actions": {
+          "revise": 1,
+          "switch": 11
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 2,
+        "mismatched": 1,
+        "withheld": 9,
+        "calls": 23,
+        "coverage": 0.25,
+        "risk": 0.3333333333333333,
+        "match_yield": 0.16666666666666666,
+        "actions": {
+          "draft": 1,
+          "switch": 11
+        }
+      }
+    },
+    "pets_1": {
+      "draft": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 5,
+        "withheld": 1,
+        "calls": 12,
+        "coverage": 0.9166666666666666,
+        "risk": 0.45454545454545453,
+        "match_yield": 0.5,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 6,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.5,
+        "match_yield": 0.5,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 6,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.5,
+        "match_yield": 0.5,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 6,
+        "withheld": 0,
+        "calls": 13,
+        "coverage": 1.0,
+        "risk": 0.5,
+        "match_yield": 0.5,
+        "actions": {
+          "draft": 11,
+          "switch": 1
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 2,
+        "withheld": 5,
+        "calls": 24,
+        "coverage": 0.5833333333333334,
+        "risk": 0.2857142857142857,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 7,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.5833333333333334,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "revise": 5,
+          "switch": 7
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 3,
+        "mismatched": 0,
+        "withheld": 9,
+        "calls": 24,
+        "coverage": 0.25,
+        "risk": 0.0,
+        "match_yield": 0.25,
+        "actions": {
+          "switch": 9,
+          "revise": 3
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 3,
+        "mismatched": 0,
+        "withheld": 9,
+        "calls": 23,
+        "coverage": 0.25,
+        "risk": 0.0,
+        "match_yield": 0.25,
+        "actions": {
+          "switch": 8,
+          "revise": 3,
+          "draft": 1
+        }
+      }
+    },
+    "car_1": {
+      "draft": {
+        "n": 12,
+        "matched": 8,
+        "mismatched": 3,
+        "withheld": 1,
+        "calls": 12,
+        "coverage": 0.9166666666666666,
+        "risk": 0.2727272727272727,
+        "match_yield": 0.6666666666666666,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 9,
+        "mismatched": 3,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.25,
+        "match_yield": 0.75,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 10,
+        "mismatched": 2,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.16666666666666666,
+        "match_yield": 0.8333333333333334,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 9,
+        "mismatched": 3,
+        "withheld": 0,
+        "calls": 13,
+        "coverage": 1.0,
+        "risk": 0.25,
+        "match_yield": 0.75,
+        "actions": {
+          "draft": 11,
+          "switch": 1
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 1,
+        "withheld": 6,
+        "calls": 24,
+        "coverage": 0.5,
+        "risk": 0.16666666666666666,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 10,
+        "mismatched": 2,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.16666666666666666,
+        "match_yield": 0.8333333333333334,
+        "actions": {
+          "revise": 4,
+          "switch": 8
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 0,
+        "withheld": 5,
+        "calls": 24,
+        "coverage": 0.5833333333333334,
+        "risk": 0.0,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "revise": 3,
+          "switch": 9
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 2,
+        "withheld": 3,
+        "calls": 24,
+        "coverage": 0.75,
+        "risk": 0.2222222222222222,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "revise": 3,
+          "switch": 9
+        }
+      }
+    },
+    "flight_2": {
+      "draft": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 5,
+        "withheld": 1,
+        "calls": 12,
+        "coverage": 0.9166666666666666,
+        "risk": 0.45454545454545453,
+        "match_yield": 0.5,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 5,
+        "withheld": 1,
+        "calls": 24,
+        "coverage": 0.9166666666666666,
+        "risk": 0.45454545454545453,
+        "match_yield": 0.5,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 5,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.4166666666666667,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 5,
+        "withheld": 0,
+        "calls": 13,
+        "coverage": 1.0,
+        "risk": 0.4166666666666667,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "draft": 11,
+          "switch": 1
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 2,
+        "mismatched": 1,
+        "withheld": 9,
+        "calls": 24,
+        "coverage": 0.25,
+        "risk": 0.3333333333333333,
+        "match_yield": 0.16666666666666666,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 7,
+        "mismatched": 5,
+        "withheld": 0,
+        "calls": 24,
+        "coverage": 1.0,
+        "risk": 0.4166666666666667,
+        "match_yield": 0.5833333333333334,
+        "actions": {
+          "revise": 4,
+          "switch": 8
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 2,
+        "mismatched": 0,
+        "withheld": 10,
+        "calls": 24,
+        "coverage": 0.16666666666666666,
+        "risk": 0.0,
+        "match_yield": 0.16666666666666666,
+        "actions": {
+          "revise": 3,
+          "switch": 9
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 1,
+        "mismatched": 0,
+        "withheld": 11,
+        "calls": 23,
+        "coverage": 0.08333333333333333,
+        "risk": 0.0,
+        "match_yield": 0.08333333333333333,
+        "actions": {
+          "revise": 3,
+          "switch": 8,
+          "draft": 1
+        }
+      }
+    },
+    "california_schools": {
+      "draft": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 1,
+        "withheld": 7,
+        "calls": 12,
+        "coverage": 0.4166666666666667,
+        "risk": 0.2,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 1,
+        "withheld": 7,
+        "calls": 24,
+        "coverage": 0.4166666666666667,
+        "risk": 0.2,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 3,
+        "withheld": 4,
+        "calls": 24,
+        "coverage": 0.6666666666666666,
+        "risk": 0.375,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 3,
+        "withheld": 4,
+        "calls": 19,
+        "coverage": 0.6666666666666666,
+        "risk": 0.375,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "draft": 5,
+          "switch": 7
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 1,
+        "mismatched": 0,
+        "withheld": 11,
+        "calls": 24,
+        "coverage": 0.08333333333333333,
+        "risk": 0.0,
+        "match_yield": 0.08333333333333333,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 3,
+        "withheld": 4,
+        "calls": 24,
+        "coverage": 0.6666666666666666,
+        "risk": 0.375,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 11,
+          "revise": 1
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 24,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 20,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 8,
+          "stop": 4
+        }
+      }
+    },
+    "financial": {
+      "draft": {
+        "n": 12,
+        "matched": 3,
+        "mismatched": 6,
+        "withheld": 3,
+        "calls": 12,
+        "coverage": 0.75,
+        "risk": 0.6666666666666666,
+        "match_yield": 0.25,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 3,
+        "mismatched": 4,
+        "withheld": 5,
+        "calls": 24,
+        "coverage": 0.5833333333333334,
+        "risk": 0.5714285714285714,
+        "match_yield": 0.25,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 5,
+        "withheld": 3,
+        "calls": 24,
+        "coverage": 0.75,
+        "risk": 0.5555555555555556,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 7,
+        "withheld": 1,
+        "calls": 15,
+        "coverage": 0.9166666666666666,
+        "risk": 0.6363636363636364,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "draft": 9,
+          "switch": 3
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 1,
+        "withheld": 11,
+        "calls": 24,
+        "coverage": 0.08333333333333333,
+        "risk": 1.0,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 5,
+        "withheld": 3,
+        "calls": 24,
+        "coverage": 0.75,
+        "risk": 0.5555555555555556,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 24,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 23,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 11,
+          "stop": 1
+        }
+      }
+    },
+    "toxicology": {
+      "draft": {
+        "n": 12,
+        "matched": 2,
+        "mismatched": 4,
+        "withheld": 6,
+        "calls": 12,
+        "coverage": 0.5,
+        "risk": 0.6666666666666666,
+        "match_yield": 0.16666666666666666,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 2,
+        "mismatched": 5,
+        "withheld": 5,
+        "calls": 24,
+        "coverage": 0.5833333333333334,
+        "risk": 0.7142857142857143,
+        "match_yield": 0.16666666666666666,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 2,
+        "withheld": 4,
+        "calls": 24,
+        "coverage": 0.6666666666666666,
+        "risk": 0.25,
+        "match_yield": 0.5,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 6,
+        "withheld": 2,
+        "calls": 18,
+        "coverage": 0.8333333333333334,
+        "risk": 0.6,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "switch": 6,
+          "draft": 6
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 24,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 3,
+        "withheld": 4,
+        "calls": 24,
+        "coverage": 0.6666666666666666,
+        "risk": 0.375,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 11,
+          "revise": 1
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 24,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 22,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "stop": 2,
+          "switch": 10
+        }
+      }
+    },
+    "debit_card_specializing": {
+      "draft": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 4,
+        "withheld": 4,
+        "calls": 12,
+        "coverage": 0.6666666666666666,
+        "risk": 0.5,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "draft": 12
+        }
+      },
+      "revise": {
+        "n": 12,
+        "matched": 4,
+        "mismatched": 3,
+        "withheld": 5,
+        "calls": 24,
+        "coverage": 0.5833333333333334,
+        "risk": 0.42857142857142855,
+        "match_yield": 0.3333333333333333,
+        "actions": {
+          "revise": 12
+        }
+      },
+      "switch": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 6,
+        "withheld": 1,
+        "calls": 24,
+        "coverage": 0.9166666666666666,
+        "risk": 0.5454545454545454,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "fallback": {
+        "n": 12,
+        "matched": 5,
+        "mismatched": 7,
+        "withheld": 0,
+        "calls": 16,
+        "coverage": 1.0,
+        "risk": 0.5833333333333334,
+        "match_yield": 0.4166666666666667,
+        "actions": {
+          "draft": 8,
+          "switch": 4
+        }
+      },
+      "agreement": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 24,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "logistic": {
+        "n": 12,
+        "matched": 6,
+        "mismatched": 4,
+        "withheld": 2,
+        "calls": 24,
+        "coverage": 0.8333333333333334,
+        "risk": 0.4,
+        "match_yield": 0.5,
+        "actions": {
+          "switch": 10,
+          "revise": 2
+        }
+      },
+      "filtered": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 0,
+        "withheld": 12,
+        "calls": 24,
+        "coverage": 0.0,
+        "risk": null,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 12
+        }
+      },
+      "adaptive": {
+        "n": 12,
+        "matched": 0,
+        "mismatched": 1,
+        "withheld": 11,
+        "calls": 21,
+        "coverage": 0.08333333333333333,
+        "risk": 1.0,
+        "match_yield": 0.0,
+        "actions": {
+          "switch": 9,
+          "stop": 2,
+          "draft": 1
+        }
+      }
+    }
+  },
+  "environment": [
+    "3.14.8",
+    "3.50.4",
+    "2.5.4"
+  ]
+}

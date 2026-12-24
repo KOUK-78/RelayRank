@@ -1,0 +1,87 @@
+{
+  "sources": {
+    "bird": {
+      "by_role": {
+        "calibrate": 3,
+        "evaluate": 33,
+        "fit": 20
+      },
+      "limited": [
+        "bird:11",
+        "bird:27",
+        "bird:340",
+        "bird:346",
+        "bird:351",
+        "bird:375",
+        "bird:378",
+        "bird:380",
+        "bird:381",
+        "bird:382",
+        "bird:384",
+        "bird:397",
+        "bird:403",
+        "bird:406",
+        "bird:435",
+        "bird:452",
+        "bird:517",
+        "bird:518",
+        "bird:520",
+        "bird:528",
+        "bird:532",
+        "bird:590",
+        "bird:596",
+        "bird:646",
+        "bird:676",
+        "bird:686",
+        "bird:701",
+        "bird:708",
+        "bird:715",
+        "bird:1478",
+        "bird:1479",
+        "bird:1480",
+        "bird:1482",
+        "bird:1031",
+        "bird:1058",
+        "bird:1059",
+        "bird:1076",
+        "bird:1118",
+        "bird:101",
+        "bird:102",
+        "bird:106",
+        "bird:108",
+        "bird:116",
+        "bird:129",
+        "bird:141",
+        "bird:144",
+        "bird:145",
+        "bird:159",
+        "bird:170",
+        "bird:179",
+        "bird:182",
+        "bird:193",
+        "bird:1212",
+        "bird:198",
+        "bird:205",
+        "bird:211"
+      ]
+    },
+    "spider": {
+      "by_role": {
+        "evaluate": 10
+      },
+      "limited": [
+        "spider:455",
+        "spider:456",
+        "spider:459",
+        "spider:460",
+        "spider:469",
+        "spider:470",
+        "spider:471",
+        "spider:472",
+        "spider:479",
+        "spider:480"
+      ]
+    }
+  },
+  "sqlite": "3.50.4"
+}

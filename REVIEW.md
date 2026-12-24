@@ -1,6 +1,6 @@
 # RelayRank engineering review
 
-**Ready for a local portfolio demo.** The key remaining product risk is low coverage on unfamiliar schemas. The [Week 4 release](WEEK4.md) includes a combined launcher, measured ranker optimization, authenticated API metrics, restart tests and an interactive comparison. Shared production deployment remains unverified.
+**Ready for a local portfolio demo.** The key remaining product risk is low coverage on unfamiliar schemas. The [Week 4 release](docs/guides/WEEK4.md) includes a combined launcher, measured ranker optimization, authenticated API metrics, restart tests and an interactive comparison. Shared production deployment remains unverified.
 
 RelayRank helps a developer decide whether to use a second model call after a SQL draft fails. The system can repair the query, switch models, supply one failed public example, or withhold the answer. It operates on registered synthetic tasks with known answers. An arbitrary production question rarely comes with those answers. That gap defines the product boundary.
 

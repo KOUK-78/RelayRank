@@ -1,0 +1,3 @@
+# Windows replay and aggregate research checks on CPython 3.14
+-r requirements.txt
+numpy==2.5.4

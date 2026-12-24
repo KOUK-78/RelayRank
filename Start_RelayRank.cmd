@@ -19,6 +19,6 @@ echo RelayRank Studio will open at http://127.0.0.1:8794/
 echo Keep this window open. Press Ctrl+C here to stop the server.
 "%PYTHON_EXE%" deploy.py --open
 if errorlevel 1 (
-    echo See WEEK4.md for installation and port checks.
+    echo See docs\guides\WEEK4.md for installation and port checks.
     pause
 )

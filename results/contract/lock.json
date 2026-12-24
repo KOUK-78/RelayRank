@@ -1,0 +1,138 @@
+{
+  "inputs": {
+    "files": {
+      "CONTRACT_PROTOCOL.md": "0c8b0b94c7f2fdf13f767b3b5d39ccb4be9564c8ea1db1836a65bd1182614e30",
+      "contract_study.py": "383e70669ef4305be740a04dd1ef3e71f171a4c41d1d3b520532d5298b5582e8",
+      "contract_tasks.py": "af996c8de95be5fceb1958811f428d744a2d0fbdf11c5568af2c0cbd4b339830",
+      "id_contract.py": "d552782cebf2b28824d61b8dae2a52060b4e9688fe1196385e4861a52a670a9b",
+      "models.py": "0bf1d844a8bfbd5406b5631e67154abdb6fb2e9d2aa89e609fb839568501b811",
+      "relay_smoke.py": "27077c54f201707a30d0e070aff2c0554f392e7adbbd38630e77fe0a23901ec7",
+      "smoke_results.jsonl": "447e0e6718d73b8e1a2867a3b1261430d6d4573354007059d0f4ccb45dbaa509",
+      "verify_sql.py": "f5e0f4563eef7780af0d316a5da13a738a275cd17ca15748f10794c08b3cb49c"
+    },
+    "fixtures": {
+      "audio": "93ed8355728a744c0c0750849b4812e9e31273f089d4dac72c0686944561a474",
+      "festival": "fdc7e496ff2f78445c839ed2a7bbd7942f1dcaa021d2e600ccaa1f74f63db9e9",
+      "garden": "d65c7737a838573a2d6707132e3fd70cd6869c6e5a6774d5155f43b14281a1a2",
+      "league": "2fb58801e310046862dc628310e4a596f886d0914eda29424e3ecb81285c6229",
+      "meter": "7a9f9b0952ce9245534ee0863d9053ed39add8e2c2f051db1a8415c97e08b5c8",
+      "parcel": "25b46ba24b0b360313119571644d8572d7008b57578e9bb7a3eae152f12181cc",
+      "press": "91f19c09b08e937b2fd958c22e8248e5a7cff055a994e84ed6207ee5d032ccc4",
+      "trail": "9c88ed3c6b54d5618d409de23a244b885e25cf9639ac3be7abfd9c281e77c40b",
+      "transit": "69783a58f04514dbdebafc5030cad452acb9dd9fa78ebbb4081c369158d37745",
+      "workshop": "c68d58c4ffe02f16ba70396618a4eabafb159a38e2a891dbd665e01e4dba8640"
+    },
+    "models": {
+      "qwen2:7b": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+      "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+    },
+    "options": {
+      "num_ctx": 2048,
+      "num_predict": 160,
+      "seed": 42,
+      "temperature": 0
+    },
+    "roles": [
+      "qwen2:7b",
+      "qwen3:8b"
+    ],
+    "rules": [
+      "raw",
+      "distinct",
+      "registered"
+    ],
+    "split": {
+      "audit": [
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667
+      ],
+      "gate": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "public": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "tasks": [
+      "parcel.delivered",
+      "parcel.late",
+      "festival.halls",
+      "festival.double",
+      "meter.peak",
+      "meter.stable",
+      "press.only",
+      "press.untagged",
+      "trail.closed",
+      "trail.free",
+      "league.total",
+      "league.losses",
+      "audio.long",
+      "audio.repeat",
+      "garden.rotation",
+      "garden.first",
+      "workshop.clean",
+      "workshop.mixed",
+      "transit.window",
+      "transit.transfer"
+    ]
+  },
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "utc": "2026-12-22T07:04:25.212252+00:00"
+}

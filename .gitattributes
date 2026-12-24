@@ -1,0 +1,8 @@
+# Keep archived text inputs and protocol fingerprints stable on Windows and Linux.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.pdf binary
+*.zip binary

@@ -1,0 +1,11 @@
+{
+  "disposition": "Charge one unusable opinion. No retry. Telemetry unknown. Numeric zeros are accounting placeholders.",
+  "model": "qwen3:8b",
+  "panel": "601a3708387baac44ba156d8de63c7c31fd123b816c51f703d976cbc1e45a7d5",
+  "reconciled": 1798126042.8577983,
+  "remaining": 101,
+  "saved": 298,
+  "seq": 298,
+  "snapshot_hash": "cd0d9021f3e18875d64cda59cdeb35a56aa93346909e5595a9f3c933a42af5e8",
+  "task": "train:1676"
+}

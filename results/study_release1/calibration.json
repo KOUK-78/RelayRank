@@ -1,0 +1,15 @@
+{
+  "frozen_cutoff": 2.0,
+  "kind": "Post-run diagnosis of original calibration rule",
+  "minimum_risk": {
+    "errors": 1,
+    "n": 6,
+    "risk": 0.16666666666666666
+  },
+  "satisfying_risk": 0,
+  "thresholds_with_minimum_count": 91,
+  "usable": {
+    "bird": 66,
+    "spider": 33
+  }
+}

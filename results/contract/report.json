@@ -1,0 +1,8038 @@
+{
+  "collected": 75,
+  "development": {
+    "primary": {
+      "call_delta": -2,
+      "changes": [
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": 0,
+          "source": "qwen2:7b",
+          "task": "support.latest"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": 0,
+          "source": "qwen2:7b",
+          "task": "support.reopened"
+        },
+        {
+          "after": "withheld",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen2:7b",
+          "task": "graph.oneway"
+        },
+        {
+          "after": "verified",
+          "before": "verified",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "inventory.high"
+        }
+      ],
+      "criterion_met": true,
+      "families": {
+        "course": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "graph": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 0,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 7,
+            "coverage": 0.0,
+            "gate_withheld": 1,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.0375,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          }
+        },
+        "inventory": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 2,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 6,
+            "coverage": 0.25,
+            "gate_withheld": 2,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.225,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "rental": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 0,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 0,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          }
+        },
+        "shop": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "support": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.25,
+            "gate_withheld": 1,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 8,
+            "coverage": 0.75,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.7,
+            "verified": 3,
+            "verified_fraction": 0.75,
+            "withheld": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "family_sign_flip": 1.0,
+      "lost_verified": 0,
+      "new_wrong": 0,
+      "transitions": {
+        "verified_to_verified": 4,
+        "withheld_to_verified": 2,
+        "withheld_to_withheld": 18
+      },
+      "verified_delta": 2
+    },
+    "starts": [
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "f7b7533cb740d39e3d9802b565fcf908466c99f80a13a4f3c495b27c383b7dd3",
+        "state": "released",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "3e0a4ef2f65ec3fe4ade52550e4ba1689d644730ae5f0bb8f3673ba2eeb347d3",
+        "state": "released",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "33b6ee1e8ae52dc096c58bcdfe9d500e348441ed021408e9ac14cdedad61a346",
+        "state": "released",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "d60380aeeb06e73ca1404e1f6351fe9989c673d6e1b1e2d3dba377bca13e1ccd",
+        "state": "released",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "e5904cbc6ddbec2bb33c58ab14e7bc5d1179bf23c06f3c005a5654dc6720b386",
+        "state": "released",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "8b3886ba436d485d50b6b0a0abde2ccc4d619938943ad1a3a636bb3ac822ec53",
+        "state": "released",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "79a83bf8d20432837939e9500c94bd56be708ec57ceeedc4d7947412d2a6d32f",
+        "state": "released",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "0dec4d1395f99b48dbd1553d39cccde27dc35119ba522bc066eb3363d9e724ce",
+        "state": "released",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "f7b7533cb740d39e3d9802b565fcf908466c99f80a13a4f3c495b27c383b7dd3",
+        "state": "released",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "603bb4ab3704378866a5a1305ead071e7d2c7b2a623aa32cec216a231b498b1b",
+        "state": "released",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "3e0a4ef2f65ec3fe4ade52550e4ba1689d644730ae5f0bb8f3673ba2eeb347d3",
+        "state": "released",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "69e8b3f44f0db06d7001972ef46f999a6225239ed812b53e5902a95f8e40c236",
+        "state": "released",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "33b6ee1e8ae52dc096c58bcdfe9d500e348441ed021408e9ac14cdedad61a346",
+        "state": "released",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "ebdca4148a0fb1e1ae3e782f8f4abe9f577d533b0677b2d7ac58fc12c6057fe9",
+        "state": "released",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "932bd26037e8365c16e867dda5f88214c85e360f4d29733a29dd3865067fde6e",
+        "state": "released",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "d60380aeeb06e73ca1404e1f6351fe9989c673d6e1b1e2d3dba377bca13e1ccd",
+        "state": "released",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "e5904cbc6ddbec2bb33c58ab14e7bc5d1179bf23c06f3c005a5654dc6720b386",
+        "state": "released",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.available",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "rental.overlap",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "8b3886ba436d485d50b6b0a0abde2ccc4d619938943ad1a3a636bb3ac822ec53",
+        "state": "released",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.net",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "shop.balanced",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "6cf7720eba405a07f6922f9c248e260d0df2662aade40ff9160c0833f80bd92e",
+        "state": "released",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "b69dd852050b66176769910efc112420d8433e350d6543be502b2fb077c28d12",
+        "state": "released",
+        "task": "support.latest",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "f785955d19c75eadb46a27db13e708f394f4cace7f2fbf2f4ec8246f781c6b4d",
+        "state": "released",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "support.reopened",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.two",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "graph.oneway",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "79a83bf8d20432837939e9500c94bd56be708ec57ceeedc4d7947412d2a6d32f",
+        "state": "released",
+        "task": "course.all",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "course.one",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.second",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "0dec4d1395f99b48dbd1553d39cccde27dc35119ba522bc066eb3363d9e724ce",
+        "state": "released",
+        "task": "inventory.high",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "distinct_1": {
+        "calls": 24,
+        "coverage": 0.125,
+        "gate_withheld": 2,
+        "risk": 0.0,
+        "starts": 24,
+        "utility": 0.125,
+        "verified": 3,
+        "verified_fraction": 0.125,
+        "withheld": 21,
+        "wrong": 0
+      },
+      "distinct_2": {
+        "calls": 43,
+        "coverage": 0.20833333333333334,
+        "gate_withheld": 3,
+        "risk": 0.0,
+        "starts": 24,
+        "utility": 0.16875,
+        "verified": 5,
+        "verified_fraction": 0.20833333333333334,
+        "withheld": 19,
+        "wrong": 0
+      },
+      "raw_1": {
+        "calls": 24,
+        "coverage": 0.08333333333333333,
+        "gate_withheld": 1,
+        "risk": 0.0,
+        "starts": 24,
+        "utility": 0.08333333333333333,
+        "verified": 2,
+        "verified_fraction": 0.08333333333333333,
+        "withheld": 22,
+        "wrong": 0
+      },
+      "raw_2": {
+        "calls": 45,
+        "coverage": 0.16666666666666666,
+        "gate_withheld": 3,
+        "risk": 0.0,
+        "starts": 24,
+        "utility": 0.12291666666666666,
+        "verified": 4,
+        "verified_fraction": 0.16666666666666666,
+        "withheld": 20,
+        "wrong": 0
+      },
+      "registered_1": {
+        "calls": 24,
+        "coverage": 0.125,
+        "gate_withheld": 2,
+        "risk": 0.0,
+        "starts": 24,
+        "utility": 0.125,
+        "verified": 3,
+        "verified_fraction": 0.125,
+        "withheld": 21,
+        "wrong": 0
+      },
+      "registered_2": {
+        "calls": 43,
+        "coverage": 0.25,
+        "gate_withheld": 3,
+        "risk": 0.0,
+        "starts": 24,
+        "utility": 0.21041666666666667,
+        "verified": 6,
+        "verified_fraction": 0.25,
+        "withheld": 18,
+        "wrong": 0
+      }
+    }
+  },
+  "empty": 0,
+  "prospective": {
+    "primary": {
+      "call_delta": -14,
+      "changes": [
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "parcel.delivered"
+        },
+        {
+          "after": "verified",
+          "before": "wrong",
+          "call_delta": 0,
+          "source": "qwen2:7b",
+          "task": "parcel.late"
+        },
+        {
+          "after": "withheld",
+          "before": "wrong",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "parcel.late"
+        },
+        {
+          "after": "verified",
+          "before": "verified",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "festival.halls"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": 0,
+          "source": "qwen3:8b",
+          "task": "meter.peak"
+        },
+        {
+          "after": "withheld",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen2:7b",
+          "task": "meter.stable"
+        },
+        {
+          "after": "withheld",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "meter.stable"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": 0,
+          "source": "qwen2:7b",
+          "task": "press.only"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "trail.closed"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen2:7b",
+          "task": "league.total"
+        },
+        {
+          "after": "verified",
+          "before": "verified",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "league.total"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "league.losses"
+        },
+        {
+          "after": "withheld",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "garden.rotation"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen2:7b",
+          "task": "transit.window"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "transit.window"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen2:7b",
+          "task": "transit.transfer"
+        },
+        {
+          "after": "verified",
+          "before": "withheld",
+          "call_delta": -1,
+          "source": "qwen3:8b",
+          "task": "transit.transfer"
+        }
+      ],
+      "criterion_met": true,
+      "families": {
+        "audio": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "festival": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.5,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.4625,
+            "verified": 2,
+            "verified_fraction": 0.5,
+            "withheld": 2,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 6,
+            "coverage": 0.5,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.475,
+            "verified": 2,
+            "verified_fraction": 0.5,
+            "withheld": 2,
+            "wrong": 0
+          }
+        },
+        "garden": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 6,
+            "coverage": 0.25,
+            "gate_withheld": 1,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.225,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "league": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 5,
+            "coverage": 0.75,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.7375,
+            "verified": 3,
+            "verified_fraction": 0.75,
+            "withheld": 1,
+            "wrong": 0
+          }
+        },
+        "meter": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 1,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 6,
+            "coverage": 0.25,
+            "gate_withheld": 2,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.225,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "parcel": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.75,
+            "gate_withheld": 0,
+            "risk": 0.6666666666666666,
+            "starts": 4,
+            "utility": -0.8,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 1,
+            "wrong": 2
+          },
+          "registered": {
+            "calls": 6,
+            "coverage": 0.75,
+            "gate_withheld": 1,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.725,
+            "verified": 3,
+            "verified_fraction": 0.75,
+            "withheld": 1,
+            "wrong": 0
+          }
+        },
+        "press": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.0,
+            "gate_withheld": 2,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.0375,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 1,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          }
+        },
+        "trail": {
+          "raw": {
+            "calls": 7,
+            "coverage": 0.25,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.2125,
+            "verified": 1,
+            "verified_fraction": 0.25,
+            "withheld": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 6,
+            "coverage": 0.5,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 0.475,
+            "verified": 2,
+            "verified_fraction": 0.5,
+            "withheld": 2,
+            "wrong": 0
+          }
+        },
+        "transit": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 0,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 4,
+            "coverage": 1.0,
+            "gate_withheld": 0,
+            "risk": 0.0,
+            "starts": 4,
+            "utility": 1.0,
+            "verified": 4,
+            "verified_fraction": 1.0,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "workshop": {
+          "raw": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 0,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "calls": 8,
+            "coverage": 0.0,
+            "gate_withheld": 0,
+            "risk": null,
+            "starts": 4,
+            "utility": -0.05,
+            "verified": 0,
+            "verified_fraction": 0.0,
+            "withheld": 4,
+            "wrong": 0
+          }
+        }
+      },
+      "family_sign_flip": 0.03125,
+      "lost_verified": 0,
+      "new_wrong": 0,
+      "transitions": {
+        "verified_to_verified": 7,
+        "withheld_to_verified": 10,
+        "withheld_to_withheld": 21,
+        "wrong_to_verified": 1,
+        "wrong_to_withheld": 1
+      },
+      "verified_delta": 11
+    },
+    "starts": [
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "f764fd5e0c435d6b756845048109976118a0a4029ece2e2832d5ee3a41eb006f",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "9b358d69686407a8fba0df444d3c6672d8a72e53d104ce1e5765d7cac2a9da1a",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "cc6d6fa2d504826b48c7ed1d42bdee9c93b01b577fddc34289358d932fba32d6",
+        "state": "released",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "279019d73348fe8fde0fb555ad99b6fb21aa589712dc7edf6a44212846eef157",
+        "state": "released",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "7200901aa8c89a01a5277d6201fc86a460f4bd2b33b87957cdd733ebc4c7eb2d",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "ebe8439029700083a6bcd4f807af11e1568288d3a4a7a5fd33ea6382822e4537",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "28ec82dbcf8b6874a69c621410ab65dad0b2e9001390f48cc9b936e42a91bf36",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "b89a87ca786106f364f42a0e6eb74a50327f29bcc4b5158750578a4dac79706b",
+        "state": "released",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "dde61a234e3fef9208b939ca034350b892eba4efe1f39c09d43d343b5c739fed",
+        "state": "released",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "58feecdd1bbef4a2fdc2501da511554a932b9e7e1271d385776114047edcb77f",
+        "state": "released",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "0d0f493f460c6d4bd5bf215a2a038e9073aef6f1257cf68e3035a3d479149e9f",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "e57e43b189de554f87d3e97775ba75e3821bae85dd8cab0622ceecfa9158c9a6",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "41b73987083889030d8d7654dbf0f14228753cc861604cc334563e43cc5c78c1",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "154dfdf3c3616137ba96fb6e8566790057b9dd74a4821fbfd49e0c47d170e373",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "2aad59c738938b6a02045218ff26fe7f819e6fb716269cadaceb2f46e65fd583",
+        "state": "released",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "bdfc92a0b1967acef3fef75a070c040d95eada5a7e220deba01cfd48d4f183db",
+        "state": "released",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "4a4a9aa7cd446118c6ff1beb57a79bc90e84de8dbb9b3854ef784103a514f050",
+        "state": "released",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "0aef5cd25a7f4476464360da5c32e9d8aac4c34c5a6decf904982ac92b688ce0",
+        "state": "released",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "403d051d14de71e20c1143b5ac7fb9b3c8efa014825758b553b6a88f41aa860f",
+        "state": "released",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "54bd29290c6868cc80ba20a8cc40adeb23d0f794b41da8c28168f688d5bb2949",
+        "state": "released",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "a718dd459524b74d0818b99b32b0f3a72b6a6941d46d7053960a1aaffab53f1d",
+        "state": "released",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "b0653cf531e333f0370a02617a92b3f8cfc0047f32f4d082a9cf6b9c3b112abf",
+        "state": "released",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 1,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "5009bf7929902e8bd9ffa950655d29d03c6419614a48fa31ee43cff33b2ef15e",
+        "state": "released",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "246afd0d26d06dd59b7c77131c4e5b13d2bdbf6209ea8e02d889c14a4713233a",
+        "state": "released",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "wrong",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "39c50124f29e303559610cdd35fad2d9a440c308302abfb54600b6ef524d9b00",
+        "state": "released",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "wrong",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "7d5a09aa06715a5409905fa4cc2efcc9c612dd08643647b76ac9277fb9683d1b",
+        "state": "released",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "f764fd5e0c435d6b756845048109976118a0a4029ece2e2832d5ee3a41eb006f",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "339c3c9c288ee46b56c4e790fd426830d27cc076f0cc6700ffa2fc7856003b2c",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": "9b358d69686407a8fba0df444d3c6672d8a72e53d104ce1e5765d7cac2a9da1a",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "a8c4c1c9cd876d5d241fb5e890602e48d3c2a45dde501a3b6e30959aec386ec6",
+        "state": "released",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "cc6d6fa2d504826b48c7ed1d42bdee9c93b01b577fddc34289358d932fba32d6",
+        "state": "released",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": "279019d73348fe8fde0fb555ad99b6fb21aa589712dc7edf6a44212846eef157",
+        "state": "released",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "raw",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "5c35d9012ef9e163abda3c0234d1952f3dfc958a632b21dca14c9792944bf9bc",
+        "state": "released",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "wrong",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "41af7ff311fd823063d95a742053ef3193d9a3322e9537a962f4760d474fbc35",
+        "state": "released",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "wrong",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "7ddaa6af0a62353cef3795c57b178f0905efa384fd7ee2cad3cbbf536cd31c32",
+        "state": "released",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "7200901aa8c89a01a5277d6201fc86a460f4bd2b33b87957cdd733ebc4c7eb2d",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "b31fd9edd94e9f95652c78bb52e3832d62e380b77fdf09a980438f50af8981ec",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "f98bea7b3c1135a17a0cb4a726e2a9129a9b82f4989f2ef85de3308f195ddba0",
+        "state": "released",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "077c9d298238b330164ced2047ed9d427d464f536d2dfe2006201bc34e6375d1",
+        "state": "released",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": "ebe8439029700083a6bcd4f807af11e1568288d3a4a7a5fd33ea6382822e4537",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "28ec82dbcf8b6874a69c621410ab65dad0b2e9001390f48cc9b936e42a91bf36",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "908bdd0eb998340ad1e1c0cd76a9d43e47d5446f2d84e53060047a348d2f39aa",
+        "state": "released",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "b89a87ca786106f364f42a0e6eb74a50327f29bcc4b5158750578a4dac79706b",
+        "state": "released",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": "dde61a234e3fef9208b939ca034350b892eba4efe1f39c09d43d343b5c739fed",
+        "state": "released",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "distinct",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "8c4618446ffa9e4f46519ff1afe0f81dffe66fe49e8ebed252c1c7509875d949",
+        "state": "released",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "58feecdd1bbef4a2fdc2501da511554a932b9e7e1271d385776114047edcb77f",
+        "state": "released",
+        "task": "parcel.delivered",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "c32bb2b21d167bad448a56af0b98c86a6b9fe9ccb7d72abd9d3d6ab1d8da6c6f",
+        "state": "released",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "parcel.late",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "0d0f493f460c6d4bd5bf215a2a038e9073aef6f1257cf68e3035a3d479149e9f",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "e57e43b189de554f87d3e97775ba75e3821bae85dd8cab0622ceecfa9158c9a6",
+        "state": "released",
+        "task": "festival.halls",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "festival.double",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "13949b2ec509fa1f9f0e207f2a9054c25ec879243530c146a6e5fa41057a586f",
+        "state": "released",
+        "task": "meter.peak",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "meter.stable",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "48ce09ad13fa6f3cca2ba9cb4f19467fa1698ed18d1445b8879c872bf97a5ac0",
+        "state": "released",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "press.only",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "press.untagged",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "41b73987083889030d8d7654dbf0f14228753cc861604cc334563e43cc5c78c1",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "154dfdf3c3616137ba96fb6e8566790057b9dd74a4821fbfd49e0c47d170e373",
+        "state": "released",
+        "task": "trail.closed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "trail.free",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "2aad59c738938b6a02045218ff26fe7f819e6fb716269cadaceb2f46e65fd583",
+        "state": "released",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "bdfc92a0b1967acef3fef75a070c040d95eada5a7e220deba01cfd48d4f183db",
+        "state": "released",
+        "task": "league.total",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "4a4a9aa7cd446118c6ff1beb57a79bc90e84de8dbb9b3854ef784103a514f050",
+        "state": "released",
+        "task": "league.losses",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "0aef5cd25a7f4476464360da5c32e9d8aac4c34c5a6decf904982ac92b688ce0",
+        "state": "released",
+        "task": "audio.long",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "audio.repeat",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "gate_withheld",
+        "task": "garden.rotation",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "403d051d14de71e20c1143b5ac7fb9b3c8efa014825758b553b6a88f41aa860f",
+        "state": "released",
+        "task": "garden.first",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.clean",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 2,
+        "outcome": "withheld",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": null,
+        "state": "public_withheld",
+        "task": "workshop.mixed",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": false,
+            "transformed": false
+          },
+          {
+            "call": 2,
+            "public_pass": false,
+            "transformed": false
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "54bd29290c6868cc80ba20a8cc40adeb23d0f794b41da8c28168f688d5bb2949",
+        "state": "released",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "a718dd459524b74d0818b99b32b0f3a72b6a6941d46d7053960a1aaffab53f1d",
+        "state": "released",
+        "task": "transit.window",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen2:7b",
+        "sql_hash": "b0653cf531e333f0370a02617a92b3f8cfc0047f32f4d082a9cf6b9c3b112abf",
+        "state": "released",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "calls": 1,
+        "outcome": "verified",
+        "rule": "registered",
+        "source": "qwen3:8b",
+        "sql_hash": "5009bf7929902e8bd9ffa950655d29d03c6419614a48fa31ee43cff33b2ef15e",
+        "state": "released",
+        "task": "transit.transfer",
+        "trace": [
+          {
+            "call": 1,
+            "public_pass": true,
+            "transformed": true
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "distinct_1": {
+        "calls": 40,
+        "coverage": 0.125,
+        "gate_withheld": 1,
+        "risk": 0.0,
+        "starts": 40,
+        "utility": 0.125,
+        "verified": 5,
+        "verified_fraction": 0.125,
+        "withheld": 35,
+        "wrong": 0
+      },
+      "distinct_2": {
+        "calls": 74,
+        "coverage": 0.3,
+        "gate_withheld": 1,
+        "risk": 0.16666666666666666,
+        "starts": 40,
+        "utility": 0.1075,
+        "verified": 10,
+        "verified_fraction": 0.25,
+        "withheld": 28,
+        "wrong": 2
+      },
+      "raw_1": {
+        "calls": 40,
+        "coverage": 0.1,
+        "gate_withheld": 1,
+        "risk": 0.0,
+        "starts": 40,
+        "utility": 0.1,
+        "verified": 4,
+        "verified_fraction": 0.1,
+        "withheld": 36,
+        "wrong": 0
+      },
+      "raw_2": {
+        "calls": 75,
+        "coverage": 0.225,
+        "gate_withheld": 3,
+        "risk": 0.2222222222222222,
+        "starts": 40,
+        "utility": 0.03125,
+        "verified": 7,
+        "verified_fraction": 0.175,
+        "withheld": 31,
+        "wrong": 2
+      },
+      "registered_1": {
+        "calls": 40,
+        "coverage": 0.35,
+        "gate_withheld": 5,
+        "risk": 0.0,
+        "starts": 40,
+        "utility": 0.35,
+        "verified": 14,
+        "verified_fraction": 0.35,
+        "withheld": 26,
+        "wrong": 0
+      },
+      "registered_2": {
+        "calls": 61,
+        "coverage": 0.45,
+        "gate_withheld": 5,
+        "risk": 0.0,
+        "starts": 40,
+        "utility": 0.42375,
+        "verified": 18,
+        "verified_fraction": 0.45,
+        "withheld": 22,
+        "wrong": 0
+      }
+    }
+  },
+  "seal": {
+    "calls": 75,
+    "lock_sha256": "9930a0afc650f754d6523c0ec9803a3462a01a76a57e3564e402e8b0b6c8bac0",
+    "log_sha256": "3e91223b31982cee39ec143902dfb79adb742dea5104d671df642a0903da844f"
+  },
+  "transport_errors": 0
+}

@@ -1,0 +1,6299 @@
+{
+  "environment": {
+    "python": "3.14.8",
+    "sqlite": "3.50.4"
+  },
+  "study": "01b747b126233ee38c1f2cdc94407be1b2e4bed218d1ed64089234f71255136b",
+  "decisions": "510664152ac3484fc3e5552ab75fa3c5f5c68a8aa405cddb9bd773c782a307cc",
+  "rows": [
+    {
+      "task": "spider:25",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "0c34f8b2555a6056429bcaa8426b685259d6f94857bbec9dfa0b95d2e72a5422",
+        "ba3cbd50afc73accb51bc41065c017b9140152c92c8b5b218a4960e49439a171"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:29",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "dadfe94a7bbb78def814de8439abcd1cb2c42e0ad478067d55a1017b83eafd77",
+        "c03bbd73a5fdb75728d15dd8ff13e7a263c2833a8065a31d4c50526a28b77efb"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:14",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e619166da9c5af5c04de1ac3051d860bbd37942ee723bb2bf0c80fff3c7a3a18",
+        "72f9e24dc9c193ee2df4582124202758843e9e2f7f2a7b8b3cc2fed6a36216c9"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:24",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "83a06316deed8562240c6a0b432d55a5d916c83dc1c817f673899684b8ded986",
+        "60059a8d514f2c536338c4a99399d623be240582b74243de57a071392ee16bce"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:8",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "f0af0b5deaa7ac883c110a7b8669ec9fd9091c1fcdedacb5f489d7b03ab45906",
+        "13d7575a66863f2bc4985d22d622d5ceca04a530a62f229217992b08fce97a22"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:19",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "1b1d8f379e0a81636ac9ac5ae23164258a11e018840b14d25004c12c211eecd3",
+        "69a9ccd845be4bb9505735d75e71c75463013b41a73ee2f6733bd584130dda8b"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:30",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4fc995f85f69c99dadc9e3b96055cf85540447bcdf1899a2b95c546f88227d47",
+        "56caf59286836de2b326e9c9584263bfc4fb75e78c26594113c29efbbd65fe4f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:27",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "5ff4f5f033bbafa2a854a05c6911998468aafc49b7f7074b4839d198a88a327d",
+        "e886018c4f8302a03273e8d947f16e0e5aa436006fb759986e4a1a6026394784"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:34",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "2ef0679aec721bf09980271ad70a36d1de1d4e73fb3ba4f12d900a5b4e34f67a",
+        "01ac04625c24f1fe8ce1ff12dea384b9d65c7606410a51f3523a0b114cded72c"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:33",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "44297e32a87a60aeea0b123821f80c066396d9c0b303e409e8969168da3fa65d",
+        "f388b9772c7f26ff06e595d79e3b850125f5ad8256ef254386872eb5e4e515bc"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:40",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e5336f76f1dc10c648d4df743fdbd489dd07001f960029e1e532446279b04e36",
+        "62befb8d68e7d874601759bf0285be8fc54687aa8f2095ee867bcbded01a11ba"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:17",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "bc21f1e6040cfb889d296a85eb8913102e3509f90c81245e967b3454ff5af6db",
+        "bc21f1e6040cfb889d296a85eb8913102e3509f90c81245e967b3454ff5af6db"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:13",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a5c7d7a91d6cfa656ba570946846d2f5a1978d2d61f0b9e818b8c39aca3a8d66",
+        "5432fe78db208fa23db1f3845643b54833ea6832d12f003aa2afd71d91d679b3"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:6",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "140b63635323f5459900e300cf8a6786f521ae49106f2ff506b70b762e33fd8e",
+        "aa839ef6db5ff0a92c953e8a7ceee61906961797436be9d4610521a7581af6a6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:9",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "f0af0b5deaa7ac883c110a7b8669ec9fd9091c1fcdedacb5f489d7b03ab45906",
+        "620db79ede3a8acd92933f303ca9e55a072569fd9ff6aa28c509d35ee73ebe74"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:31",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "3c56dc6d8a556fe463b0fff3c137da9d2e07201c765904a8e0bf4b7381b3d9a6",
+        "0682c41f238f7e9788ea012bd1dee03eb860a1dfb76159cba5243a390476e337"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:1",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "8ea5dcf261054a9aba0bf8042847dfbd14c23bb15091d1a8933a3eba96000c5c",
+        "7c48fcd0d1b119a29e7610dfc75c0301dea7271fd4d70fb3b319906d3f6df38c"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:5",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c46412f55c7603afed3c561ceac0e330b21246ef5f9f0565aaa4c808164ad277",
+        "c667f094023500b2f6ade6235ce877993e60b5cfa60595560ae85a5878d9ffcd"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:26",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "a0e4ff2fa6618c9681dcfca48ca0643d1ff9b0f14e3232167fc632d95385d1ba",
+        "ca20ad3835399f7f44c47ad9075241d093969d3c33ffc309668c7a3d2b42317a"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:20",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "2dd277fa1749846950b9157de9909d086ec33fc61d4cd9f7debe57c1f0d6d098",
+        "2dd277fa1749846950b9157de9909d086ec33fc61d4cd9f7debe57c1f0d6d098"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:18",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "1b1d8f379e0a81636ac9ac5ae23164258a11e018840b14d25004c12c211eecd3",
+        "5ee0e7dec1f00e83bbba089de3c62b035f74b1ea7032b29692b1ad1c8f6f367c"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:32",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "17c5b26c440c3ab5e2eb66116ef9dbc4d46b3eafe3b001d638f73b3f1b32831b",
+        "0682c41f238f7e9788ea012bd1dee03eb860a1dfb76159cba5243a390476e337"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:0",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4299e27abc38031edfcea8c51c0ad26fa445bab15dcda32860c3569ce8e830c4",
+        "4299e27abc38031edfcea8c51c0ad26fa445bab15dcda32860c3569ce8e830c4"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:41",
+      "db": "concert_singer",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "38c88af43fc9530dd10708adedcbb28f665c04a5fd68114001e4c69632f29318",
+        "f93847d46530700b3ed149d6131f30fba78502cc94ea7aebe8a4a1113d6e3f17"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:49",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "3dc05fb2690fdd76f80b6b61c7942352ad45590cb341ddc1ff3799c9d2384a47",
+        "89011da8e5a94334596c9cfe5eb28bfad4656cfc1184db6679ee00b88bf9c139"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:81",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "1927d3f42eab07ec71f7aec804231db18a80dda08162be70f252fe920431f00c",
+        "b98b7b883f303b39d4407ce085a9b61c67e56c1f7c78770003f814abf01aefb6"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:67",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "973b50921f9a8b2615f5246800ba051dded9b25d3cc69caeceaf2096593205cf",
+        "b7dfaf4e1a6f1ae5c03a53a5b5e4e089bdfffba6c8d3b24372a73455cce645e6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:47",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "da21ed750eae66934b1cec1f8454d1da29ce2a28a2fe3ead80ab5e67aa7decb3",
+        "9df60b3e719f4442e82e8eb5d3ea7f62b48ee3f2bdab2a989a5b11c481596523"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:59",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e4c60783bc447f8536ed10afd23136eb4e91f362b739d235ddaf6a4011ea8567",
+        "3819aee038561995823e644faa80b33f2a2e6dac184d641992e96689fc56d4a1"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:85",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "ff6ec3586a827ec8712c38c582953cd2bf17c6048319fe03251aeefcef84eed1",
+        "281d59b31667dc01a2eaa6462c2a3f6165629284fc1506857184858e1b456e53"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:76",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "92f525eda9a351315a868d39237b6d0676d634afe4a4b5e0221cec8d9d8a2321",
+        "1f8887a47e578f7941f7d2dc1e21813af87fb0e96e6e3ee617b98c7ab8165da4"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:78",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4b0693231547425f8c2fa9e8b86188efe1149f804af9dfa6485555c60ad4df3f",
+        "ad82c59bb015c47e7d0ea5dbb40c6043dd26de1b13466e263c083ccf197d04e0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:55",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c4dc3c9adecba382f3894bf028fe14488e365359c81286bc22141d036eec0171",
+        "0384f497688f17c8636ea15ec35a2cbd22364625b2b2cdf0a160d8f0d6e22cf3"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:83",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "b4cf6d7b88224f8ea3f0645bc04c2f8eaabe9bb06b8e403ba61974f7e862f3fc",
+        "6b22b88c8add51ddb3e1be198de9bbf32464be46417e461426296d175a328f2f"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:61",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "bdb9cf14dc2140477340a57a4ef5b6fde52009d6dcb947a0d1b9a81fc80c7b71",
+        "bdd9b7c177f9a2f3bf4804daf7e20426913099fc269c7243a2d878d4f1ad2604"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:50",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "3dc05fb2690fdd76f80b6b61c7942352ad45590cb341ddc1ff3799c9d2384a47",
+        "3dc05fb2690fdd76f80b6b61c7942352ad45590cb341ddc1ff3799c9d2384a47"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:68",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "973b50921f9a8b2615f5246800ba051dded9b25d3cc69caeceaf2096593205cf",
+        "eca02853587442074af98bf9c4e3c3b7fc02fcde9cb204fedb2be57dd571a24f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:82",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "1927d3f42eab07ec71f7aec804231db18a80dda08162be70f252fe920431f00c",
+        "547e3627413a07752c236fa397938a39e75de48bf7c2373e093710f927576636"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:60",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "fce888fbb753dcb9f6d9160354a1512d59df7b5188d9b37d03d2573e6f395d12",
+        "c5ff88f95b4798c48a026aa8bd3277d298a488d841a3908be39260af63ab1b1f"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:63",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "6c23f1dd37b75d97fc0c52299e05fdf3a2bcc2fa636181bfbe268330e7428f7d",
+        "31a3e26d7e0a01104298f0afbb3a19aaab9813ca1ae9425451b88e82c62feeb0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:51",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4fbab0395151ee929c3c2ae249021efb61cb50a88fba507923cff33bdb7f38f4",
+        "2fc3fad33af201a5932c8d9f6d2ff433d0cb1484976df6b85ec3f057e3b2ab04"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:77",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4b0693231547425f8c2fa9e8b86188efe1149f804af9dfa6485555c60ad4df3f",
+        "ad82c59bb015c47e7d0ea5dbb40c6043dd26de1b13466e263c083ccf197d04e0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:45",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "552cc3084dbe67e201fa50741d582bf4b04948441b094597b8891216a0acbdfb",
+        "552cc3084dbe67e201fa50741d582bf4b04948441b094597b8891216a0acbdfb"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:69",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "14aecf49d25466284441112078f0ca50e3af7a39ff0f3e9a496c8e4c47f722df",
+        "7a2bad8473ed90aba53c88aeac8868a32dac9f6e15cda9633e6b3ee8b6538462"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:52",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4fbab0395151ee929c3c2ae249021efb61cb50a88fba507923cff33bdb7f38f4",
+        "2fc3fad33af201a5932c8d9f6d2ff433d0cb1484976df6b85ec3f057e3b2ab04"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:46",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "552cc3084dbe67e201fa50741d582bf4b04948441b094597b8891216a0acbdfb",
+        "552cc3084dbe67e201fa50741d582bf4b04948441b094597b8891216a0acbdfb"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:54",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "df98c38883e6e4424b8765ec2c68363497f152bad557b7474662edd85329f038",
+        "da0d1c40dac92c0c23f4385e33f5136384003f0464012977458a8bbe45707de4"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:73",
+      "db": "pets_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "34dd3be95e7a2e7bdb26fd9b5bbdcefe2aec04f5572c3685c1b571d04cceea06",
+        "fb6ce925c2d4ae667836b0cbb5dc982372e93b6bd7dd99b6dbcd45139690a6b6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:147",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9ad67e059f39fd9d93eeafbbae1100fb9eb08d55ca40a1edc302543337d1ed3e",
+        "fbc018bc560dff7af665c001d37f43eec8764be736f9014dffb304cda8b73ce7"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:170",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "69901ebc0e426d0d38e75552479c56837779db70e3d1fe009330b2193b04d7db",
+        "69901ebc0e426d0d38e75552479c56837779db70e3d1fe009330b2193b04d7db"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:137",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "50b164e152e1fb009cf24861b8054ab97fdd76fc96f66b822afdb71ccd242149",
+        "21b1727190c7b0decedc79bdced632f4afeb122590ea1063bb1937d855cab3e0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:90",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "5299336eec9d4e71cd3f33e09f056a72780e87b32cd516d76d0fda09fe24f668",
+        "b8151437aebbf80b41e2511e85c1f296d0911f8f0506cf8783f6ee848abebcd5"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:140",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e2e2d026bf745345a51d2e6ee10f7f826916b3e5390640a20622f791a3822ac8",
+        "391799ec7c2226b6ad34a133a07f0036ee854fd466fd4174f3ff82a6eabaace6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:168",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "209ca1f0814d68d2e54cdf7dc53c92acbbfbdd41cca3e3f7a2fd45a70e3e21d9",
+        "1b8d99126ac150991c186680896afc34bc6978f0501272a2e57a568edae8e936"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:99",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "1e4fd4697bcfcf57199b8a24333bed5c848a1b0fbb206a0b7dee0c68461c1fbc",
+        "0f5009cb2ac26b918eb55c0073d3c8d2f6730e47ad548375a1128a3dfc6287cb"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:89",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "0b4da77d8c7d25378e61366d14fad05ca059eb726b00bedb756edf07b9d68048",
+        "52b815cdfafccd889c44c4be546b4b4d19e841b2b668fec9092a8c5f63a212da"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:127",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "3f163eb9bfac8dce9335790e2f8cd80374b8e123e0aa70eef6a0677d41f2cdf7",
+        "d82b1a835947cfb495b777b6e7f85b87ba62c773c6c3b5590d2cc98a41cf42a1"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:164",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e8b7a319ee5d801616d40813d2f33f01a05e3e983917b7ab793d6af2f3fec43a",
+        "e8b7a319ee5d801616d40813d2f33f01a05e3e983917b7ab793d6af2f3fec43a"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:108",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "6e8af020c19a30cae15bb536f5fe2566523122f64d7f555de130c5c290e2a88f",
+        "ff69e3f3e9d1c355e1fab5cdd2145794a1a424f5f71cfa32d5bd2b926c7a4e2d"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:150",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "715105933e9507b4970f52cdd9187aec68145f6c69b2af8053085aeb323a4489",
+        "389b80430647d1666b7829692d2182c10dca264f86da6da6435bd73ae5146ccd"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:138",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c07bf39a836f5b72e6d909fdf68be07f7a8c5058af82a8159ed21b8c94291801",
+        "21b1727190c7b0decedc79bdced632f4afeb122590ea1063bb1937d855cab3e0"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:105",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "33b36b5e1d8adf3ec4ccf61871e5f2cd2a0cce23de0785b5196e8732feeb0116",
+        "314217b8d1fff49894cb72b5100b4697fd793f2d6f36fb6572d8a7e19adf1a93"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:174",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "975f75cdd447f96a5fd84495530140971ad765168fa76f415ad7b0eaba951168",
+        "64e0a2c8d7aa69b71b0988d9d706c8936e13a06397dc060670217e9887e21efa"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:106",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a1cf441ec46b8c0cf6601111734cb5f3c79dd8b98180f0b051fb3b9b97102d90",
+        "d5286d0554cd01fbf613faa654e5d7b4e9f3935f63db24513dd00f152c9f9c93"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:171",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c5af621792ddc68074a93b1d1939fdb6f9cc663cfa515dc75d6e8b56ae5b4211",
+        "dfcabfa3f1fa58f151ce155b6af590062d6adbc06b25c693ac81bfae2110d168"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:129",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "540d43299531141e3411c9159c03a3c63f14c2d08b0cfe2fb07882ef40e0123d",
+        "45f627ec7377208216fc8b4a79dda1739e3f31c55c78c11af3a69f2a6f65d70f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:169",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "69901ebc0e426d0d38e75552479c56837779db70e3d1fe009330b2193b04d7db",
+        "2664f441f6a0fd85736cb1a1d1eaa06f783bcfbf7af06e5fdfd85cb3d11a31cf"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:166",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "a65ac729dafe5b1824df0c6f7706544b75a202f1fb210f54e7d1db8291df62e7",
+        "58d88565fa9b9d0274f783a7637be566e6e928754d14eae7c7981767fe9dbfbf"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:100",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "391b7a59a2f49083c6e9ecb656cf1d2922d9a0b9ef1112418bee8517c0e305c6",
+        "0f5009cb2ac26b918eb55c0073d3c8d2f6730e47ad548375a1128a3dfc6287cb"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:162",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "ab4b0363ec91efc521c87ccb20f0cb004b7f4d75f16ea4eb3ed35a26d74d94ea",
+        "b6c86ca20747a8c889bbf8d847493379500e23199d53f7d85c946e696e9dd5f1"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:130",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "f06b4db8691995e0f528b75fc2a05e53a498bd40dcc2d6c5193f1c1f38d0eb32",
+        "6c4deb4c53e88465f1fb086fbd9cb573ff7a3c9a05113862800a98988b31731a"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:96",
+      "db": "car_1",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "b6d00fb5c454091e52f88cd2edd1548240c0993db0eac69b5f0787479d7c8be2",
+        "836745c0d1ce99a8aa07bf23e554db8d23b4ad34d7c6f460b669ccd64c912b9e"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:205",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4f94a37f2ee68758abd5851c739da8c207275c7231d00e095dd5ede3586d0100",
+        "4f94a37f2ee68758abd5851c739da8c207275c7231d00e095dd5ede3586d0100"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:242",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "93d5b8d5cda3e46c0c82220046b3ce19baecc136f024dd466bbe1ebb26bf00b0",
+        "4186a182307dd50a9581f55e4c809169c230b813e10d6a8ff00b3879243ca72e"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:253",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9aaf3c4d973878a268b948dd3068c3e7026811762dd0db2a6c87ffdcb7e0c0c0",
+        "a78b25d2dc340f80e41fed35279d229992ea5f0ff9f10cc81f5125bb5523d43f"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:238",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "32fe86b9b1c10f6e9f0e65c12cd7a399679e7d0d69bc2bc981aec919feb08d83",
+        "676321e7a4080628288a0622bfe02683c4e1161d75e3f2ab8f9c7c00712d7a8f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:219",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "8efedacd43024365371d1e699fbbc387806329c54f2ac6c70e1978dc35016cf1",
+        "9f5cabe1501dacf99f4be8e5016be47d7d5fee07c5f3d4b8aa8d3abf158ca84f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:215",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "01792e7a3efc5537f9dc43e08b087e5f32d46c09ef5f5818ca9fce2ae8d2e335",
+        "7eeeec491d8c61faf507f1f24e99ca9c45fcfe19f1f1df1dbe64d5587b8901e4"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:222",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "e58f87b12d81f48510f070f6810ef0dc76a91dc633a64377dd380b617860f375",
+        "c3fd3b2319fff9bc828d43acddb07d02309809dcd2d7d6e037fca8948bf950b6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:221",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "ee4fc63cb9faeb98cd56cf169f7aeb1fb087afeae00710d83d4201d6b5474188",
+        "3282bb996f0f49ae476302c0fdffa073660ca4d9c8d3b4848049d488564a4988"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:211",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "3e2f332f6ccb5a89c8b9c060e97fa4ccb6249213efcb85c50d8f4bef50252a4f",
+        "68f339dc40fb2f5c90193612aafe77a64e5f503fc7681084fe1aeb1ce045879b"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:240",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "bd7415375ddb0400747134816f687f4448870becb8f9e1d628ea029591d0dc26",
+        "6a15a05498aad1bf6681b69f09b2cbfdd19ec93c792ad8608fb85c45834fcb2f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:188",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "1df4998fe18f13f76620451156093296a30eb946a17ed5c21815f0822bbe6791",
+        "c15b836ef51f942adad5f91403e720e0da111eb157f90001ee2c01f941f21b41"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:239",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a16d9f02f812e79f6dd427effb2eff8b765c18430adc53e2127ae7d3d530b5ca",
+        "6fef7d0db25fd872fe89115a4735aacde6db511dc06e1abaf2466f5e25d737a9"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:243",
+      "db": "flight_2",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "4853d954c0959ba4b42b36938235ef520ba2645d55ab85564a7b3d7a381c1cdd",
+        "5f5a93c250de2a955d2d58e6341affc2b3846da64accaddec4dcb3d7cf4cbaf0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:246",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9959577f49631c6e7d249f39228bf2f3ecd8fa343c621071fae8c3e831a82722",
+        "311104b90411d77d8032f6130408fa8eb93dee7b1d942895b3224bbb1190dcca"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:244",
+      "db": "flight_2",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "4853d954c0959ba4b42b36938235ef520ba2645d55ab85564a7b3d7a381c1cdd",
+        "5f5a93c250de2a955d2d58e6341affc2b3846da64accaddec4dcb3d7cf4cbaf0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:210",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a3c38d447b0fa08691422edac1ba3a921f16d4757a7b6931361f574a4f5aa2a7",
+        "c80d610e80f07b34d4791f574f72e09f763312f6dc060681533b05ee8f884da3"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:185",
+      "db": "flight_2",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "e63d1b6abe5f487766692d53d165eb8b85adcc512243e4036eebcb2392e41915",
+        "e63d1b6abe5f487766692d53d165eb8b85adcc512243e4036eebcb2392e41915"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:255",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "0eb5c685a08aad29efdeaf20fa61b4e11ccde93a1c6d0560f2168410ec5b2f05",
+        "d4384ba06cd9c8197205d9725fcc803ed19fcaf97323492b3887c37c580f7fbd"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:254",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9aaf3c4d973878a268b948dd3068c3e7026811762dd0db2a6c87ffdcb7e0c0c0",
+        "9aaf3c4d973878a268b948dd3068c3e7026811762dd0db2a6c87ffdcb7e0c0c0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:248",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "d11f137c055c2b3b0be27bdd0c10d2a6a726020457e32913f4d390f7a5a6e5d7",
+        "66c8a49d746d18c58ade95f72855fc20df1e7b7fc1833c2ba09968b146511211"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:220",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "3195190cf625ede388a08fd7ade41f2eb670137189bd12f43b17ef8a7e9b3d94",
+        "9f5cabe1501dacf99f4be8e5016be47d7d5fee07c5f3d4b8aa8d3abf158ca84f"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:229",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "4f5ebd3ecd67c862e480e4002bdb52cccc17d43b88aa35f68b1f50a75f1a8445",
+        "1c569129d7a1db0f4586802b1dd01c5e57f9c6ffa12a10a2626779388c1fb6a0"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:216",
+      "db": "flight_2",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "bd7ead3c4b1e61053dceadff200c698e7a43d8e6771a563cf479953714e04c12",
+        "96103d77890b71cfb37e7225ec0ddeb7fa7ee9ed43dc664a47e34e65126c1f46"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "spider:194",
+      "db": "flight_2",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "3873a547cabc7817a54cde339e0131c31c2dd421366b5e00b8ae0eaec18df70a",
+        "df77c1b37b523411185e9b09a75973a12346a36c36f3be4895b333aaf4921485"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:68",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "bcc04e8ef4cbf7c3df5523362fe0707a5980e945101b0e9ce1d0cd4be7f1fad7",
+        "ffb89c27c08542eb3966f64bc99a3ba31bd148e1a869d2d641c538f13299f401"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:74",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "46fb2ebfe1c8c7429e5ca0450e0ee095095e3a925b5dfe460c16f8a2feb7c462",
+        "0bbf7566f4484fd8bbcb809f57e61b16ba41828d31d5aff2b2311e32786d1e58"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:67",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "ec86fddb32fed584169afde1ebf6be106adf202620beab21cfdc52b6a73b1942",
+        "15c0ea8fa99d0e290d9810d141e00784a97556bf1f424f0f1c72877fd85d40b7"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:53",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c450a61988e6e46ef42400b375b9d4f5fbd0946001f7ee09e4d02d7c43a65daf",
+        "ec9493fabdf5cb5d5f8d25992750a0b0e2a15f7739ecdc3ae544f70bee1b7579"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:6",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "46d0fe8a23e0b2348ef80cdd09f13ea645bbc00eff6c7b8a34e7b3bd79258ace",
+        "969a64d57c42248d9644350e1dc61f7a56f6d2f4d80ee3a70a57421bb85dd9c0"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:69",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "6b0daf000adb182ee10955a512970c329eed932bd77cccf49781e8964be71f73",
+        "46f641cda176ad0baa5dd1947c6284a24e9adfa438d60137c35fa1a1e8d91229"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:49",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "b07e9a50e42b02b8cbb11ff3dd4b9d679dad278ea3264cbdb28069c008e8d9f8",
+        "9f13c918300b521c85f5d08e65e4c4b390a8342cf865eabf5fc364297d964714"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:5",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c304d2803dbc8680e9a0b6ef1bd74edfef7025928f671b5cc64002033083f9f8",
+        "7cdcb1441f334e1c3b7b4866f1a2d8528b6ee704781cc04deabe4b99d6431d8a"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:84",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "b4c4c486940ffbf7536faa7981ccbfa603533c2dfd7cd3893504ddb6fc780d55",
+        "00a0e51937e5411141f51368fd9bdd9283d40bb0d01afd2cfdd978fdaf997b29"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:50",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "e7c81954dfa6c09268c06d1bd1711050fa14059aea57b5e6b30c8844396fae82",
+        "2f2217b9d5eb1db18cb85acb75d0ec07da8545e37fef790a56600a702dc7121b"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:14",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "9b8a5c6dd0477ed54f6714f86d30af86e7ce371187807e4f9e645b37fdd28e7c",
+        "e75574dc62c4fde15e707340843746bdc8c9b0feed586b58011b37840aaff76d"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:75",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "33d074ec3be9c84f77d0330ffda1f76daa7e568e9e627e74db5672bf6723d439",
+        "548697c73250bd48af1db5a7e79f6fe2853ecb683cad7967e6de99b222624063"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:21",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "0cdff9abe2dc06e4dac26af585647f30e74820e90a10e62042857f65e9c78458",
+        "3af081068dcc3f10bc9d086e8dd6a0467c2c0ae61b4c3a4669fd14737c042b75"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:13",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "a77cd4af8c3a2dd693fa22f8f3df220ca48d76d54713c99f8f481080ad988ac9"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:30",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "8ba2188a51bf88c114c9932e19a6e798bc351bdcac75ca32946bd00c9d86aa9f",
+        "e397a7f3d44791b01cf7d2aed81d61bf2c2280016faff8376d8e698d87fa2cd5"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:86",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "2fc89f340c10f2995c6052190cfdcaaf3cdd8812a80f57dacc59a18227669fc4",
+        "9edf7573771b38ea655a4c1dda92aac2fb0c1d276b679ffcea7b118c81ebe6e9"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:51",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "9f5ce831f50d7ae317225d48aa433c1d88e251af12417745aceff4fc97a66089",
+        "846c140fa0094d3102c3b4fce7e4bc5ee717559cf41b89a000a41d6522f7cdc7"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:57",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "1936ce9cc1d9f4790a2c3058d221a065f6c6749b0a271ac3c114669d343e481a",
+        "8dbbbffb8a26750549f41a7ddbeceefb0da3d37db36c38a5ca072db4e3426eb6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:63",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "47ea22751cb92554e32b60f37a5b767628bce3d761587c61cd0841aadf71af6c",
+        "3ef8c91403876f71fe953b71b9ab87ad1e9db06818e35259b8bc9c558e30e1d5"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:3",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "cd25aca5a48cc9e3cc80b6767fa197e564e7c8e67f69cde2ff70da21bd4eab3f",
+        "95826e8c530bfbb88fdaecdb9f2ac13625dc21e7b1a169fcbfe8099124b72655"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:29",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "2a91635a1b5f0ec75cebb14096eb2b847f56be4814eb91b2f90f6fe427bfd264",
+        "fe8f676a8f1d2634cf37fcefa1cc424755e0bc50f0941a80b6343ff22e12aaf3"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:52",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "aace58a04332656ed79d45935c4bc64796bbe90dd90a3d956b324a0087834957",
+        "a0ac03a533ad5242435111f717d6418fd01296e4ffb3192f2112f141e0927455"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:31",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "44e58ff1c32497d6f2513305da309dffd372aa230561526c6643d0c574f8c24d",
+        "1ab833afb79b414507441d4208f66ac867bb2adf1f4aac63eb47cfd07154959f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:11",
+      "db": "california_schools",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "0ed6fd05e8b7fb3514088f9c9f536d271cef8c6aac63c3556ab040606460b5cd",
+        "cbe2687c2fe847b8a59321a9dc946510aec301d55fe85d184667768cfb64e2bd"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:98",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "57539748288f58857a11eb8ddddb2717efeae9d285f9a6034a98fc14e460297b",
+        "72c6f248a131ec7efc070674e1a123f9c5e98b5ae6657b73026121bb95cd9bd2"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:155",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "45d18831f75dff2e98101abb0208f123c3dcefc290aa80b467acd292da9e873a",
+        "562db772a23da9c75390a1ea1b7a3e282b553305df174c86145aa8b7779911e1"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:141",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "bf88e66e656f33dc96014cd9bec65ec2986072d3e91d1e65437feee9bf68bcf5",
+        "474162ac4346df7bfd394c17653c6fb34cbdae204e46d3b191e89a04e916d067"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:162",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9725547ad5eb392ca33a351ccd918c62e13593f72b0ab584a31e5983bd47926a",
+        "748378e1ff200f99e1fd83841725a0d3c2754adc32f3326bba2adb67d084e7a4"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:166",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "5a83db842527b97c227908749ef72da202812ddce5fe843b29a972e4f6621fa2",
+        "5a83db842527b97c227908749ef72da202812ddce5fe843b29a972e4f6621fa2"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:128",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "5b9c411320aeb9c8a868aded3ac69e62429c599dd061fe06ad65b373d88ce1fb",
+        "2d8848436af089c773aff4e8b4f95a02819190406f94b772a1688f8adc1026e2"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:192",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "d307e1c9eb64f7d90fe69729d30cba20e2fbf751108e035e65d1720436c853cb",
+        "68ed651b947d02f443fa792cbef32f4b3f6fb65248c37fff9f22b5e497fb6464"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:139",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9d3af9a83722acb146b109144b4e601669d56ad3e9a644e0c3318120cc0742f1",
+        "96d5d49f089575874e46341aeb28b8507a5d89a1e3402bba97a6dd359ab596d0"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:135",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "20f82986ea6f507d4e073ac2fe8094d598de7ea9d66a45472e64214103251a34",
+        "f9dd5c0de704f7632da7901b0f9ea3aa376fd4dbac62eaa7a119aacd5a70178f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:178",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "d88b060029502b9a24155ed1ae7c7ec264bd8c0a21a9af592a7d94e0a83dd913",
+        "f6793cd8d2659276ec2c95943fa98247e6c4767093ca50dba8888a51b1b42b25"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:152",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "dc96e4d65f83802fb0c24d38e1d517ca825745943fcb36a7bbe6c904417361da",
+        "e4010e221e28f5ca0b93fe68f6a2763636c058956e37901d61aceb0f2d0f6238"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:96",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "fce6caa486981e7b151ead1e9234db455fb893c9e81a611b1d8729f9a6b301cb",
+        "f36c72edf9b6d7b55ba7d24ff141400a5f24e915414414a5c871217bced3deac"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:105",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a4b043f9cd7e2c99bd30ec720ee1e0631063f05027ca163148a6e0dd82006e62",
+        "d6b83a1c912b85137b71b7b6c3fd208ffd2771cb8d45158bd70ac81a886dc045"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:171",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "315f037400b19868ecb12749fcd72d1f30ad726f201700cc08902592f8c8542f",
+        "d5b7d438b49d12027af5490ffa5ce35f364e6929fa7ebe0264070eaef9c40b3d"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:187",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "df1d20e9e46099d433324d8e582db833b17f9dca301125a87966c935bce22f74",
+        "5ba078ec9f723a8f6626c875524aac732a6529ab0dc677f16a3c9785d4d0c9fe"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:172",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "76c48a4076ea8a93ebbd11860ef97e70e878cdf67b184c9c3f287139ac435141",
+        "6fb075de618a19defff8a1e428d3b2d94faa63f7b4075ebe21125a50e68b05f3"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:145",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "f783d3fc577e93eab4ea2deaa302831acb1cd5e37d11ed2d5bf1e7121f8799fa",
+        "5f2e2c79508ca3c4f05b5225dae0a205d15a73ad3fe9499a39dd9f6c32a76e74"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:174",
+      "db": "financial",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "805061631d73782954198ca362d96c8e28772aed2f20743e4b3a72e24e1f1472",
+        "d8e4c50b2c8250e812195dc3b570c99c2306ee9cc57b0207fa27112514c5a15d"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:100",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c6640b1b3e7c18728b48de1380ee3b15ebafd277d1c6733d775dba70a8dd235a",
+        "276605c122aaf6286c0ce8ac3ec954e77ed0c428ac35c84da9e8c97a162369d2"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:92",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "671ac9cddf65e7a249226aea5dd67287d732f5c93664462ff8c9203db9324517",
+        "559cccc0f7e872f29ec78f03ac7fcc3b4fac586c66e5bd1f8bde1efb774653d6"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:194",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "5ebe9a4a714e90e42d57277fdca5bd014786757ccae778832964452b92b1d13f",
+        "265ce3861c05f1abdfcc7fe97ff6b4ec93ec4d3ab6a54ad58fa05db23e0246c0"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:99",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "4dc8d78ab26c51890beec40061f45c1d67c5807029c08ba5d1a64b9d60ba4a34",
+        "f73ac9672175d8bd85eb8705b3ea40361b21bdbbdee06cacb26cb7b48235b8a1"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:138",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "b51e4d31a9280bec9afb747a11c1bcb13b5895f19f2c96035c77a2366d258fb1",
+        "97fd2cebaf7626499b43c4aea83cdb0cf901b693ab78f7feda0cceb79fdf9102"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:131",
+      "db": "financial",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "61249d148b19475616a6f41a9941456902ae7d97e3f86c8294d199940b1b7ba7",
+        "962f13e5dd882286aa8e06a931e00b67a1d39cd04506b218bfa34852a3e41556"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:236",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e7c147050c7c17c1d15cc2b5aaa4ec6ebeb5dfbf5c7b7619d5ecd32615d0572d",
+        "4672e7a6ab8d970d7172b43643628f0d3f10c3c6ff00cd86c75fbdfece5d79ff"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:222",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "bc503096d8cff297626fe7aa4ae41ec8fcbcefb876a07208c1071593a654f99e",
+        "87476a3778750a348dc0967dea480caa48cc8fee977154c1b065f5c43903f681"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:208",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e160caed9614697f4319a50f519248534bdadd481c47a6c2a608758d68e12200",
+        "b3caa8a95ff3d57bb223a9e6feeda6e1eeb565aa9e01de224be79126d6b345d6"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:289",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "8c50a94233e20a80ecf2c6c55386aa117c23e434f8871b04d14748431100b855",
+        "8c50a94233e20a80ecf2c6c55386aa117c23e434f8871b04d14748431100b855"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:336",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "1d67dd4229dd7a02c7977987c1bb77f14fe75e1d92e6cf319d492bf9e1bd1ef6",
+        "ac31e3206f96659a9dae69f1374ba6b3cd7d363d97bbc40e856db288d093b5a8"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:205",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9bfaf9745953c7985a76b5670950728b99f727bf745b7a9c1bce768f3c5fe937",
+        "450d54907b78d8805a62d07bfdc55a9f7da53648d22a432776749aaf2c0fb161"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:311",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "6daa1caf75ba17c2f9084435bb1b2723126a5bb8e20d6c3a95711efa6ce32553",
+        "dddcb7a07196e30e47027e259d72be0381319e6759c905669bb02d61b7588141"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:305",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "ea6d4ddb138a2e9dec40ab8882af683c45bfe76444c76a27d5e7edbf15e02a8b",
+        "93961d71b0bba432ef32be80712c5bf9ee641d12e3ef64da6c1f880736325fb4"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:253",
+      "db": "toxicology",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "10204360cf1f8ba2eaa32e8ce5beb55c384ec2b97441d054f5366b42c7df4cc5",
+        "01801ab8fc1f005408dd675dbcf403af8382f938555938497a692e3c95fbe27b"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:212",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "af30ca6e0eb73ccff13c3a8b17b822092f5a9cca175a15af816b7145f9f7ab5f",
+        "37abb6e3024dd985954667563a3f350fe79505e8ec1123a4833382c0733a9c59"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:337",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "0149466e8f8dfb82877c7a1a86a86d70745805817c2c0459ac45a8f9e5cbd2fc",
+        "ad2e9de6fb25d40eed4aadfe1e72289fc12ed10f2ddcf7586e194fc36d600544"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:251",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "2820110e09f1c1ac2383151505955520ecad0dadc98c2febc2ddac93c9dc23e7",
+        "0e92c5db50674a36ee7f534196adb1539239ef6328f697df8eb49efa2e619e14"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:315",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "c6c1b53a0a36f0a2c6750876ad0b0990d16bce4e53a33bedb1a6d52d03a8f196",
+        "b78690928fa81c346bfa0a0da867693307c5e0da25b77a64cf798b1d30ff0a73"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:234",
+      "db": "toxicology",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "0832275729aa7fffa26f585adb7e9031e2168ac1089e346e8a26fea129432cf9",
+        "cc67bee2e52b0a5b0eeaa3eb3a4b0d5f1def158dce71dfc29164bd69df3e9f05"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:333",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9f5c7b59bb64dd721ad22bb654b64ead91d5e8843082b13fea15dc15ab8bab65",
+        "15f8f980ef900701d7b4ac0ece36cdb747e684af72453670c1f4887080ce7fe9"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:271",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "66bbf02c31623cf7012d1f409f7cfeac236571e9a4d147933be5f11deaa68972",
+        "0519ccbcf2693211bd05713af22ecd1a0633bb6d44a1676e327c5417388d603f"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:264",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4d128114fef256a8a85fbbf9a7c4a01d3cfc847316c7f126d27b885af199e45e",
+        "f198d82c98255f147a4ec5ba114c2c3488735f227b60e2e477d03c486ba81968"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:320",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "5153a35e7e3eb3b81396858a15377ca8da61dec303acca869196c92d0571c1f1",
+        "8a51b07efaace7e325044dcaa91294e0b6a155be5c23cb3010a871161e1ae043"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:339",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "18462078384bf49d92420b7767850ebbeb93b79bf06277b603278997ab89a4f3",
+        "0de0c9b913d097f224a901310838cdccbbbc2195b6df35f09e2b65d1047802eb"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:200",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "628efc5550c939c728e531b933e3fe05f8d00e17fa0b7871acfd3f4b0967a21f"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:227",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9abcb3c0dcf4b4a1a58fb1cd469def1826112ea3901cc43a76c035f5c5a3cfd4",
+        "98b959b51e9d02036b869746090e39f548b29f2a82028d13d6f53d20266e3c44"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:321",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "57e9956422546bfb6fb67710ad9efde2bc389e3d9d6367f77666a512ab7eddaf",
+        "4e4d62e0adc9b0059248196f315479bb7bc29bd1d5514210f434aaccb8650f34"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:326",
+      "db": "toxicology",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "2a184f9235869e93f6c27fa96434f05b3344719490ee20ff344f44d5882223ad",
+        "7bb87ece4b475f1540ea7642fb3d03f3e1928aa9073a08727d54741d6f019a1d"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:284",
+      "db": "toxicology",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "361971ddc725430c90a76ef3440d846a5edaf1a9a3334024434b1b1229bda37d",
+        "d11c162ef6826480cda4fb7d38ff155612ad09daf899fd34bdfdf418e99791e7"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1501",
+      "db": "debit_card_specializing",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "d9f93526a200346b9c92704bd62b4fc476fb955886105ffca9f64c7013c289b1",
+        "e4c2e461adb5f62246a6c59b95288d1ae2f5b0f8919f3639814a7219598526e0"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1493",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "d3b3914facc043e59c22e7abb7e42436f42efd778bb533ae7cca0aa269bef140",
+        "4262b16a1cb53a84330ebcda58fbb7d6610efe4f64c09f4d93f33bbef3fb5475"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1522",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a8882c78f6b0779ad525cc37a1009f3b9a5f1bc207846972f2cc600d8b694c19",
+        "30b5b1c3f618140e616dae74bec8d09a89d0ff7c43b94410c0013c4148982d1a"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1496",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "5516d4798cac3215cd0e7d09b1bdaa64e30f745d1f2eda477305332acbe3fd1d",
+        "f985ca77fe28fce1939ff4fca59910b28a0be17638a517334cdb105f07cf784c"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1529",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "565993922967f0d4a5f096619f4a321ad8fe6447608ede1cdc65a550849ae672",
+        "7147666c84204f16b552f07d868392c95bf9f884c41a06f4cbc8e7bfae20eb98"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1528",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "9694fca300b91cab9d0636fc34bab7f707db71c2f22392541d9c9c5726a7c6a6",
+        "a88b47f90b22830446290faac7dced5c3337655562b35ad2e38983e59c6c7796"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1497",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "ecb8c2aa8839ea3369d72c4c6858cb59e09b0859161cb456a259aa6e4b407c7b",
+        "3e209a3b21a9bb723f2162b9987e53668ba4989ba0d8ae81efa22112c0574219"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1476",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "e6e9e60e12b5b05b40ff7dee08c75f7337b3b7a3f27476ff9cc2450273279309",
+        "db5b06b487073ccb3a2f92ac0364d73b02c659933ac0d7b55015409ca44821fd"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1504",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "5f9a0cb61cdfe176c5072f1e9f1bfb7a75e43cc6cbcde0fde09f32ae035b8865",
+        "67db9418104ae0426ff60174540e047dc4af18500f55d61b053cf5cc0713b334"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1502",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "76a4aee21493cbedc52051e8fa73bbc7247b794a13ec4c26c1ab9a4d89e66394",
+        "514bb674f1b5ed7c2131eb99c70d3d25b9578a64df944a22d694e775a2ea9e1a"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1495",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "38c49397c5da2954672f424ca05fc486e8fe589eb897848a7dd6c70025f0f88c",
+        "d8d5d30df0fd8c93452b384a3818bde8edeb6624ce1b5f2a64a0810958296c6b"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1500",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "b2bcce6dba6d1503ed4ce40a770e8f297e6dbb6bb2ac5ad0daec5b6f65ce6ed9",
+        "9f9114fcc2923861c1fa1773a7b0762683904f11695be79f3beaacb133619e7c"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1523",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "128c5ba5b6834c93d9452cd721f886041507f5b7aa66e6bf7ed452fd68c97036",
+        "dae96987c7ca8aedde6c63caf3f5033713d7e702b2da541e79844c5d598a0b37"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1527",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "0511e42350bacd6ced893d3728728c25921ef630e57dbf4ce5cdb05249f00e3a",
+        "ac739b54b1d49aec6bc6af3e21e4cc322939be5ab246f5bb6d5787c82ae54682"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1487",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "4bb6819de89a0b60bcaac6e7a231d7c08ac76d68477a4740f64619962394de2d",
+        "19527ded0c5ff651a54dac822c7d1a59bca51a89fd8398bd3d64a92753c91914"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1474",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": true,
+      "drafts": [
+        "af3528c08c445cb457ab731b9d66a479aa163f319996306547f94b6bf132e61c",
+        "f894c6458f2084ae1a7a92adc234fe800f34e01d8c25016c1a155190fb8fe46f"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1511",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "f18979149ddff099f581395940a3daeb6e3c81a618400eb0aea75ae0c39c0672",
+        "78b9be99f90f87b10701b1ace69819ad556fa98dbe1e00608d76b30e03f730fa"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1505",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "4ef8fe3efe0f273ce31af5bca32f0a98a234aafc2b5c28cac1bdb620c1411dd3",
+        "cdf4def539a6b2df1d37c0ea6dd46f4581dc8c5c2d68c47579e92e22a659dc9c"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1510",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "523274bbe04fa86ef7f804054f1812067f77420d04535cac9fd8b21106090091",
+        "6137a0d8d410a29ec0afa20fddbf93e1a174c0794a1672ec36e4d89157583834"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1508",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "5a44d0a2dd071fc720bb64940e3fd18a2240331e0747478d93b11a02547bb4d2",
+        "fdcd021752b12089ba1751f48a12d2ca139850fccdd0efaa21695e0200b151b2"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1519",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "7eef5717ddc89ea8d6773c29c772e18bb2e593beea046dd04aa3a1a90a966448",
+        "1b2bac92a33e1cbe0bd7255a0d3b85500d504469fc457441502090f20dd3dfaa"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1514",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a5094a263baa493f093399dc135a19eae0198ffb15bc7e1ca2230a3f2136ea02",
+        "8e06eb5bd45a92caf88e1195f85a944750e0dbb20ff5c564ec1e95233b743997"
+      ],
+      "draft": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "match",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "match",
+        "model": 0,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1533",
+      "db": "debit_card_specializing",
+      "varying_reference": true,
+      "ordered": false,
+      "drafts": [
+        "a72fa9b6361a12c9fb39c40fe9dfcd9d86fe48d70d2a2ecb4e33925c1993271f",
+        "fe367aebb810f52cde6b8e95389eb589dc27d8c5a56e390f27def8f57ba752c9"
+      ],
+      "draft": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 0,
+        "calls": 1
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    },
+    {
+      "task": "bird:1503",
+      "db": "debit_card_specializing",
+      "varying_reference": false,
+      "ordered": false,
+      "drafts": [
+        "2d515808fc93f5658f44bae26159a12a985e33956bd454e72aaae3d16bbd02de",
+        "48b04110fd17850b36797eb1912d1b446ef80f3d5cd8cb79e8d34563dc0f6d9d"
+      ],
+      "draft": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 1
+      },
+      "second": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 1
+      },
+      "fallback": {
+        "outcome": "mismatch",
+        "model": 1,
+        "calls": 2
+      },
+      "agreement": {
+        "outcome": "withheld",
+        "model": null,
+        "calls": 2
+      }
+    }
+  ],
+  "summary": {
+    "spider": {
+      "all": {
+        "draft": {
+          "n": 96,
+          "matched": 53,
+          "wrong": 31,
+          "withheld": 12,
+          "coverage": 0.875,
+          "risk": 0.36904761904761907,
+          "match_yield": 0.5520833333333334,
+          "calls": 96
+        },
+        "second": {
+          "n": 96,
+          "matched": 51,
+          "wrong": 44,
+          "withheld": 1,
+          "coverage": 0.9895833333333334,
+          "risk": 0.4631578947368421,
+          "match_yield": 0.53125,
+          "calls": 96
+        },
+        "fallback": {
+          "n": 96,
+          "matched": 55,
+          "wrong": 41,
+          "withheld": 0,
+          "coverage": 1.0,
+          "risk": 0.4270833333333333,
+          "match_yield": 0.5729166666666666,
+          "calls": 108
+        },
+        "agreement": {
+          "n": 96,
+          "matched": 38,
+          "wrong": 6,
+          "withheld": 52,
+          "coverage": 0.4583333333333333,
+          "risk": 0.13636363636363635,
+          "match_yield": 0.3958333333333333,
+          "calls": 192
+        }
+      },
+      "varying": {
+        "draft": {
+          "n": 92,
+          "matched": 49,
+          "wrong": 31,
+          "withheld": 12,
+          "coverage": 0.8695652173913043,
+          "risk": 0.3875,
+          "match_yield": 0.532608695652174,
+          "calls": 92
+        },
+        "second": {
+          "n": 92,
+          "matched": 49,
+          "wrong": 42,
+          "withheld": 1,
+          "coverage": 0.9891304347826086,
+          "risk": 0.46153846153846156,
+          "match_yield": 0.532608695652174,
+          "calls": 92
+        },
+        "fallback": {
+          "n": 92,
+          "matched": 51,
+          "wrong": 41,
+          "withheld": 0,
+          "coverage": 1.0,
+          "risk": 0.44565217391304346,
+          "match_yield": 0.5543478260869565,
+          "calls": 104
+        },
+        "agreement": {
+          "n": 92,
+          "matched": 38,
+          "wrong": 6,
+          "withheld": 48,
+          "coverage": 0.4782608695652174,
+          "risk": 0.13636363636363635,
+          "match_yield": 0.41304347826086957,
+          "calls": 184
+        }
+      },
+      "constant": 4,
+      "domains": {
+        "concert_singer": {
+          "draft": {
+            "n": 24,
+            "matched": 17,
+            "wrong": 5,
+            "withheld": 2,
+            "coverage": 0.9166666666666666,
+            "risk": 0.22727272727272727,
+            "match_yield": 0.7083333333333334,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 14,
+            "wrong": 10,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.4166666666666667,
+            "match_yield": 0.5833333333333334,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 17,
+            "wrong": 7,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.2916666666666667,
+            "match_yield": 0.7083333333333334,
+            "calls": 26
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 10,
+            "wrong": 1,
+            "withheld": 13,
+            "coverage": 0.4583333333333333,
+            "risk": 0.09090909090909091,
+            "match_yield": 0.4166666666666667,
+            "calls": 48
+          }
+        },
+        "pets_1": {
+          "draft": {
+            "n": 24,
+            "matched": 17,
+            "wrong": 7,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.2916666666666667,
+            "match_yield": 0.7083333333333334,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 18,
+            "wrong": 5,
+            "withheld": 1,
+            "coverage": 0.9583333333333334,
+            "risk": 0.21739130434782608,
+            "match_yield": 0.75,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 17,
+            "wrong": 7,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.2916666666666667,
+            "match_yield": 0.7083333333333334,
+            "calls": 24
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 16,
+            "wrong": 4,
+            "withheld": 4,
+            "coverage": 0.8333333333333334,
+            "risk": 0.2,
+            "match_yield": 0.6666666666666666,
+            "calls": 48
+          }
+        },
+        "car_1": {
+          "draft": {
+            "n": 24,
+            "matched": 7,
+            "wrong": 8,
+            "withheld": 9,
+            "coverage": 0.625,
+            "risk": 0.5333333333333333,
+            "match_yield": 0.2916666666666667,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 9,
+            "wrong": 15,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.625,
+            "match_yield": 0.375,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 9,
+            "wrong": 15,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.625,
+            "match_yield": 0.375,
+            "calls": 33
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 6,
+            "wrong": 0,
+            "withheld": 18,
+            "coverage": 0.25,
+            "risk": 0.0,
+            "match_yield": 0.25,
+            "calls": 48
+          }
+        },
+        "flight_2": {
+          "draft": {
+            "n": 24,
+            "matched": 12,
+            "wrong": 11,
+            "withheld": 1,
+            "coverage": 0.9583333333333334,
+            "risk": 0.4782608695652174,
+            "match_yield": 0.5,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 10,
+            "wrong": 14,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.5833333333333334,
+            "match_yield": 0.4166666666666667,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 12,
+            "wrong": 12,
+            "withheld": 0,
+            "coverage": 1.0,
+            "risk": 0.5,
+            "match_yield": 0.5,
+            "calls": 25
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 6,
+            "wrong": 1,
+            "withheld": 17,
+            "coverage": 0.2916666666666667,
+            "risk": 0.14285714285714285,
+            "match_yield": 0.25,
+            "calls": 48
+          }
+        }
+      },
+      "paired": {
+        "match->match": 53,
+        "mismatch->mismatch": 31,
+        "withheld->match": 2,
+        "withheld->mismatch": 10
+      }
+    },
+    "bird": {
+      "all": {
+        "draft": {
+          "n": 96,
+          "matched": 15,
+          "wrong": 40,
+          "withheld": 41,
+          "coverage": 0.5729166666666666,
+          "risk": 0.7272727272727273,
+          "match_yield": 0.15625,
+          "calls": 96
+        },
+        "second": {
+          "n": 96,
+          "matched": 26,
+          "wrong": 48,
+          "withheld": 22,
+          "coverage": 0.7708333333333334,
+          "risk": 0.6486486486486487,
+          "match_yield": 0.2708333333333333,
+          "calls": 96
+        },
+        "fallback": {
+          "n": 96,
+          "matched": 23,
+          "wrong": 61,
+          "withheld": 12,
+          "coverage": 0.875,
+          "risk": 0.7261904761904762,
+          "match_yield": 0.23958333333333334,
+          "calls": 137
+        },
+        "agreement": {
+          "n": 96,
+          "matched": 10,
+          "wrong": 2,
+          "withheld": 84,
+          "coverage": 0.125,
+          "risk": 0.16666666666666666,
+          "match_yield": 0.10416666666666667,
+          "calls": 192
+        }
+      },
+      "varying": {
+        "draft": {
+          "n": 90,
+          "matched": 15,
+          "wrong": 38,
+          "withheld": 37,
+          "coverage": 0.5888888888888889,
+          "risk": 0.7169811320754716,
+          "match_yield": 0.16666666666666666,
+          "calls": 90
+        },
+        "second": {
+          "n": 90,
+          "matched": 25,
+          "wrong": 44,
+          "withheld": 21,
+          "coverage": 0.7666666666666667,
+          "risk": 0.6376811594202898,
+          "match_yield": 0.2777777777777778,
+          "calls": 90
+        },
+        "fallback": {
+          "n": 90,
+          "matched": 23,
+          "wrong": 56,
+          "withheld": 11,
+          "coverage": 0.8777777777777778,
+          "risk": 0.7088607594936709,
+          "match_yield": 0.25555555555555554,
+          "calls": 127
+        },
+        "agreement": {
+          "n": 90,
+          "matched": 10,
+          "wrong": 2,
+          "withheld": 78,
+          "coverage": 0.13333333333333333,
+          "risk": 0.16666666666666666,
+          "match_yield": 0.1111111111111111,
+          "calls": 180
+        }
+      },
+      "constant": 6,
+      "domains": {
+        "california_schools": {
+          "draft": {
+            "n": 24,
+            "matched": 3,
+            "wrong": 9,
+            "withheld": 12,
+            "coverage": 0.5,
+            "risk": 0.75,
+            "match_yield": 0.125,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 6,
+            "wrong": 11,
+            "withheld": 7,
+            "coverage": 0.7083333333333334,
+            "risk": 0.6470588235294118,
+            "match_yield": 0.25,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 6,
+            "wrong": 13,
+            "withheld": 5,
+            "coverage": 0.7916666666666666,
+            "risk": 0.6842105263157895,
+            "match_yield": 0.25,
+            "calls": 36
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 1,
+            "wrong": 0,
+            "withheld": 23,
+            "coverage": 0.041666666666666664,
+            "risk": 0.0,
+            "match_yield": 0.041666666666666664,
+            "calls": 48
+          }
+        },
+        "financial": {
+          "draft": {
+            "n": 24,
+            "matched": 5,
+            "wrong": 12,
+            "withheld": 7,
+            "coverage": 0.7083333333333334,
+            "risk": 0.7058823529411765,
+            "match_yield": 0.20833333333333334,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 5,
+            "wrong": 13,
+            "withheld": 6,
+            "coverage": 0.75,
+            "risk": 0.7222222222222222,
+            "match_yield": 0.20833333333333334,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 6,
+            "wrong": 15,
+            "withheld": 3,
+            "coverage": 0.875,
+            "risk": 0.7142857142857143,
+            "match_yield": 0.25,
+            "calls": 31
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 3,
+            "wrong": 0,
+            "withheld": 21,
+            "coverage": 0.125,
+            "risk": 0.0,
+            "match_yield": 0.125,
+            "calls": 48
+          }
+        },
+        "toxicology": {
+          "draft": {
+            "n": 24,
+            "matched": 3,
+            "wrong": 8,
+            "withheld": 13,
+            "coverage": 0.4583333333333333,
+            "risk": 0.7272727272727273,
+            "match_yield": 0.125,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 8,
+            "wrong": 11,
+            "withheld": 5,
+            "coverage": 0.7916666666666666,
+            "risk": 0.5789473684210527,
+            "match_yield": 0.3333333333333333,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 6,
+            "wrong": 16,
+            "withheld": 2,
+            "coverage": 0.9166666666666666,
+            "risk": 0.7272727272727273,
+            "match_yield": 0.25,
+            "calls": 37
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 2,
+            "wrong": 0,
+            "withheld": 22,
+            "coverage": 0.08333333333333333,
+            "risk": 0.0,
+            "match_yield": 0.08333333333333333,
+            "calls": 48
+          }
+        },
+        "debit_card_specializing": {
+          "draft": {
+            "n": 24,
+            "matched": 4,
+            "wrong": 11,
+            "withheld": 9,
+            "coverage": 0.625,
+            "risk": 0.7333333333333333,
+            "match_yield": 0.16666666666666666,
+            "calls": 24
+          },
+          "second": {
+            "n": 24,
+            "matched": 7,
+            "wrong": 13,
+            "withheld": 4,
+            "coverage": 0.8333333333333334,
+            "risk": 0.65,
+            "match_yield": 0.2916666666666667,
+            "calls": 24
+          },
+          "fallback": {
+            "n": 24,
+            "matched": 5,
+            "wrong": 17,
+            "withheld": 2,
+            "coverage": 0.9166666666666666,
+            "risk": 0.7727272727272727,
+            "match_yield": 0.20833333333333334,
+            "calls": 33
+          },
+          "agreement": {
+            "n": 24,
+            "matched": 4,
+            "wrong": 2,
+            "withheld": 18,
+            "coverage": 0.25,
+            "risk": 0.3333333333333333,
+            "match_yield": 0.16666666666666666,
+            "calls": 48
+          }
+        }
+      },
+      "paired": {
+        "match->match": 15,
+        "mismatch->mismatch": 40,
+        "withheld->match": 8,
+        "withheld->mismatch": 21,
+        "withheld->withheld": 12
+      }
+    }
+  }
+}

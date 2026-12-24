@@ -1,0 +1,35 @@
+{
+  "date_ist": "2026-12-24",
+  "decoding": {
+    "num_ctx": 2048,
+    "num_predict": 160,
+    "seed": 42,
+    "temperature": 0
+  },
+  "files": {
+    "RELEASE_PROTOCOL.md": "f5ddd79f0039612d43173d90a5ad16317bf92c2a511599b89101cd5c0e34ddbb",
+    "adaptive_router.py": "5612e6871a0ea7090be9c3d9ff707c6d7167f7b4743e15262f6091d7a2448366",
+    "benchmark_intake.py": "f0b3522a0abec101cf0359d9b0e401ce9a070380fa7aea495d9599fe7eff4253",
+    "external_eval.py": "d0dbcce4e85706edc63fbf6fed45882f508f5af111e541748eb7acff9bb7f2f6",
+    "models.py": "0bf1d844a8bfbd5406b5631e67154abdb6fb2e9d2aa89e609fb839568501b811",
+    "reference_check.py": "cbb123923bfe3908d1549a2485a201c1e276adbe6ffe7b00daa89f25b732f196",
+    "release_study.py": "c02abb4856cbceb12d9a6164ee75229b504db59d9f1c3c5964c59f0b9332b970",
+    "results/release_study/bird.json": "4a98fb99acc55768c73e398f428debca5eabdfc8d46688ab463d9ca147a92af2",
+    "results/release_study/references.json": "768371cef49830ec445a3cd99e780f4e0309c89a633e989c60e7d5fd4605b22e",
+    "results/release_study/scoring.json": "b8d57df2ed45f83787bb39eff3a2f2e1e6a67c40a6590abd10692919f8da29f3",
+    "results/release_study/spider.json": "ea379b185a4a21c31b7d6018c2b70e35aff52266ebc523cbb586e4e758eb87e9",
+    "results/release_study/split.json": "ede717ddae73604888070a495054f5607930216e8e2434c8048d8cdee47c4c65",
+    "results/router_v1/panel.json": "02c916b08620a7948b425e31347133b8939ca201119bc7f866e1749845b05844",
+    "scoring_preflight.py": "986b34defb7717e87aff384d3dedd6cd5c4bc38917a8f8f09ea1222c183a0339"
+  },
+  "kind": "local pre-outcome protocol",
+  "models": {
+    "qwen2:7b": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+    "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+  },
+  "versions": [
+    "3.14.8",
+    "3.50.4",
+    "2.5.4"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "bird": {
+    "compact_random": {
+      "bad": 9,
+      "cutoff": 0,
+      "expected_errors": 7.159090909090909,
+      "fixed_errors": 0,
+      "max_errors": 9,
+      "min_errors": 0,
+      "p_at_least_priority_matches": 0.5887639853393926,
+      "probability_at_most_10": 0.5887639853393926,
+      "probability_at_most_observed": 0.5887639853393926,
+      "probability_below_10": 0.26774811675228566,
+      "slots": 70,
+      "tied": 88
+    },
+    "priority_tie": {
+      "bad": 2,
+      "cutoff": 7,
+      "expected_errors": 6.5,
+      "fixed_errors": 5,
+      "max_errors": 7,
+      "min_errors": 5,
+      "probability_at_most_10": 0.9999999999999999,
+      "probability_at_most_observed": 0.9999999999999999,
+      "probability_below_10": 0.4435483870967742,
+      "slots": 24,
+      "tied": 32
+    },
+    "unseen_bound": {
+      "agreement_matches": 24,
+      "floor": 31,
+      "minimum_risk_even_if_unknown_matches": 0.19354838709677424,
+      "n": 203,
+      "ungraded": 1
+    }
+  },
+  "spider": {
+    "compact_random": {
+      "bad": 12,
+      "cutoff": 0,
+      "expected_errors": 7.153846153846154,
+      "fixed_errors": 0,
+      "max_errors": 12,
+      "min_errors": 0,
+      "p_at_least_priority_matches": 0.1506088009617069,
+      "probability_at_most_10": 0.33716595958237355,
+      "probability_at_most_observed": 0.1506088009617069,
+      "probability_below_10": 0.33716595958237355,
+      "slots": 62,
+      "tied": 104
+    },
+    "priority_tie": {
+      "bad": 7,
+      "cutoff": 7,
+      "expected_errors": 5.896551724137931,
+      "fixed_errors": 3,
+      "max_errors": 10,
+      "min_errors": 3,
+      "probability_at_most_10": 0.7047553146503671,
+      "probability_at_most_observed": 0.3692820256538397,
+      "probability_below_10": 0.7047553146503671,
+      "slots": 12,
+      "tied": 29
+    },
+    "unseen_bound": {
+      "agreement_matches": 65,
+      "floor": 26,
+      "minimum_risk_even_if_unknown_matches": 0,
+      "n": 169,
+      "ungraded": 0
+    }
+  }
+}

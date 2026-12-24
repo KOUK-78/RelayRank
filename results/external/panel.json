@@ -1,0 +1,1180 @@
+{
+  "tasks": [
+    {
+      "task": "spider:25",
+      "db": "concert_singer",
+      "prompt_hash": "91136bb174836867b0d610d95c1e003e0204c2ea8c9f735716ca306ff812f7d0",
+      "ref_hash": "071298af8a9b7aee85919103765ccebb29bd9caa5467de3d719dea157fe492a4"
+    },
+    {
+      "task": "spider:29",
+      "db": "concert_singer",
+      "prompt_hash": "9a1e8abe93f45742d8f4921ec361909f3080b28627ec88dd2bbc1aca08c38a6c",
+      "ref_hash": "de955bc2da6ad04e9b74af9541719a8456ee1a78064142a1949b28d74d9fd0dd"
+    },
+    {
+      "task": "spider:14",
+      "db": "concert_singer",
+      "prompt_hash": "b69e770aa354c9ae6edc6232d67d24caa2a592e2ed285339b15ec48295a7b321",
+      "ref_hash": "65ffe080973207cfb786aef48fa73de142cb00d63a4752404076f0965c495447"
+    },
+    {
+      "task": "spider:24",
+      "db": "concert_singer",
+      "prompt_hash": "dbd0419b2148c23fb9a94959331a919bf57f72803fa407df9bd1e53b05d0500d",
+      "ref_hash": "658e18e6e77788498f35763b3f47d43e4257c2ebb20334887bfdf7d95c7b9255"
+    },
+    {
+      "task": "spider:8",
+      "db": "concert_singer",
+      "prompt_hash": "9987f57ce23296b9196c953196428de6cd0a6fde663ff7efd140f8a17b78b559",
+      "ref_hash": "2748f6fe3ba5a79b7ce2c4f6a66622a302b2b0adbfd193860d339d9ed5e4c4fd"
+    },
+    {
+      "task": "spider:19",
+      "db": "concert_singer",
+      "prompt_hash": "4912a5a430b3594d3fe8812f6b47307b619999d3234f6aa77070e6868ff44ba4",
+      "ref_hash": "3234a618255b9e34c4b84f70b58df15ec11e78f37c8bdae506face79e660cf21"
+    },
+    {
+      "task": "spider:30",
+      "db": "concert_singer",
+      "prompt_hash": "958151285a4b51c9421642d53b5343c9b8208b7202b187bb98b5fa3ff6078a23",
+      "ref_hash": "749afa62a43011899c36094ea3b73731a6358085cd9679896f51a7194ff01a68"
+    },
+    {
+      "task": "spider:27",
+      "db": "concert_singer",
+      "prompt_hash": "ee1269d374289132e1a46b13ae2568d0a85d23719daf75e3b62a7921cb78db32",
+      "ref_hash": "5a7a6cc6ba53202a190014453f4bc603c82784f926d0ca72b5f45da3fdb7e622"
+    },
+    {
+      "task": "spider:34",
+      "db": "concert_singer",
+      "prompt_hash": "286807144fd5140a757b2f05b4e33f4263e1f0413c4ee7380e4525c99f56dca4",
+      "ref_hash": "9bf8a630c43aac29bee1072342093e9fc513e89512875e0ee37cde6585ef1d0a"
+    },
+    {
+      "task": "spider:33",
+      "db": "concert_singer",
+      "prompt_hash": "7f9a24593d787671006997ff6340a57aa5c1121c3660c861e285f3328c5b5509",
+      "ref_hash": "6238bdcbb8ec37029255995f8c71c9b500f1d09a29d5ddf6dfb4864de1085ab4"
+    },
+    {
+      "task": "spider:40",
+      "db": "concert_singer",
+      "prompt_hash": "a7c284195cdf58d17f1015295fbf4ffc0cbc62b892b091dfcffa86c0faa8cd2f",
+      "ref_hash": "ebd8c656303fd7719dc0386a5abc079aa19fe02f8843809f613eee7fc80e6ada"
+    },
+    {
+      "task": "spider:17",
+      "db": "concert_singer",
+      "prompt_hash": "46ca1204af9d28948409eee6f9ad717a6b79ee31ecaf0748ec4f97463470aed2",
+      "ref_hash": "73712db41a1f87b882e0fdf21d8157ca89c92ee354f257c9f452308928958108"
+    },
+    {
+      "task": "spider:13",
+      "db": "concert_singer",
+      "prompt_hash": "70dbeaa458518c7deb2bae040d475bc88e9b91d8034c98b52e5cb1db9bc52a65",
+      "ref_hash": "edba93763b6f46ad7e659aed789ef6c12d6281e585a31b832c840325a1bbe4e7"
+    },
+    {
+      "task": "spider:6",
+      "db": "concert_singer",
+      "prompt_hash": "02a6cb8a1782c6635a9fc2ed3f9af9cef537a765011b140df5e229b64718e4e9",
+      "ref_hash": "fe90819d516c11c27b645529ea23ebb6001b64fac31eddae5cbea1e4375ee908"
+    },
+    {
+      "task": "spider:9",
+      "db": "concert_singer",
+      "prompt_hash": "0828a4dab788598575da94c61913df73d40f4467980f8e7bab91a2bd262fc021",
+      "ref_hash": "2748f6fe3ba5a79b7ce2c4f6a66622a302b2b0adbfd193860d339d9ed5e4c4fd"
+    },
+    {
+      "task": "spider:31",
+      "db": "concert_singer",
+      "prompt_hash": "14e95e6aa89a091c3dacbe98e72f486e8a634448580a266fd6b75d2b34a88ec4",
+      "ref_hash": "2f2370786781cc38e79d0170e0d3a6375a03265604ca781379e8aa981bf6f926"
+    },
+    {
+      "task": "spider:1",
+      "db": "concert_singer",
+      "prompt_hash": "996e3e9c141c55c19cc86da9b26873ab9ed0d2cb3897ea4f94146d2650934de9",
+      "ref_hash": "908161a76c77df40d283cf837318a2b20112d5307ebf0d33e4e0da792779347e"
+    },
+    {
+      "task": "spider:5",
+      "db": "concert_singer",
+      "prompt_hash": "979eba3c283b980064eac579b3691921bfce822e75ff648c985de41563a802a9",
+      "ref_hash": "18c709e6478f84632e3a50c760aa935dce4ba1bd2270fe94192f47de699ff8e1"
+    },
+    {
+      "task": "spider:26",
+      "db": "concert_singer",
+      "prompt_hash": "d095c1801e1d3a0a3da5966a206e496d95eda4bef5e25b3d01466b0630e20b9c",
+      "ref_hash": "5a7a6cc6ba53202a190014453f4bc603c82784f926d0ca72b5f45da3fdb7e622"
+    },
+    {
+      "task": "spider:20",
+      "db": "concert_singer",
+      "prompt_hash": "7c05905df36d12639ac9f5e026a133b79ac385e1076e1742ff705a4c234dd043",
+      "ref_hash": "aa010b4f141b136930a336985a56c590e10b766aa1d1dfa43d19bcd02f84e869"
+    },
+    {
+      "task": "spider:18",
+      "db": "concert_singer",
+      "prompt_hash": "3f5ada54be8af52cf8d64f0cb6830bf2eefd93cc7e161923f3da0942d51023ec",
+      "ref_hash": "3234a618255b9e34c4b84f70b58df15ec11e78f37c8bdae506face79e660cf21"
+    },
+    {
+      "task": "spider:32",
+      "db": "concert_singer",
+      "prompt_hash": "8e4935f08f38c1f6c8ed8fe08b8c450f410d9581172b6c9bc35f3a9803bab35c",
+      "ref_hash": "2f2370786781cc38e79d0170e0d3a6375a03265604ca781379e8aa981bf6f926"
+    },
+    {
+      "task": "spider:0",
+      "db": "concert_singer",
+      "prompt_hash": "6e18f7f5c54c0b6d91909cfd8a4ee261c014e16af506fc1a76b470318617c335",
+      "ref_hash": "908161a76c77df40d283cf837318a2b20112d5307ebf0d33e4e0da792779347e"
+    },
+    {
+      "task": "spider:41",
+      "db": "concert_singer",
+      "prompt_hash": "3f0669fec52cad5c625009a1aad3563a89d75922a8f3cbffbb09489fe8058110",
+      "ref_hash": "459f5f14e7a1a0207c241dab119c34d9dfaf7a3c59260e95a71ff23002d68138"
+    },
+    {
+      "task": "spider:49",
+      "db": "pets_1",
+      "prompt_hash": "304165a2ca520cdd4a760ebf036a46c0af38eb63e11669f82497960d210ea1e3",
+      "ref_hash": "f99f1366827535d535c7c27fbe0e1c8de9612220ae832379876c7a5d5ba70f4e"
+    },
+    {
+      "task": "spider:81",
+      "db": "pets_1",
+      "prompt_hash": "6fa09e2c0285586429a4cec7aa970f8001a066d5c7fb87fd1b6c0771b1124c5f",
+      "ref_hash": "4c7fb90ac194a6dcc019539d4ce6fd4c04789c15b480727399e3e29cb8e9c155"
+    },
+    {
+      "task": "spider:67",
+      "db": "pets_1",
+      "prompt_hash": "b0063b0df730098b6500be78fa6b1314a110d935851e9686eddd872c3b086c81",
+      "ref_hash": "8bd8cd1bf3e25710f4dbb9ba989586e1715b7d9bf2051faf09a4aa415d3482aa"
+    },
+    {
+      "task": "spider:47",
+      "db": "pets_1",
+      "prompt_hash": "13e4b6adbe9579293bdd38e7a40af7bf48d4841b6d0b7c58823156165560c6c2",
+      "ref_hash": "0f51f0c312abd2cc42ff7b0067706bda39c8514f5fd8e6b6dc74290c0b16d391"
+    },
+    {
+      "task": "spider:59",
+      "db": "pets_1",
+      "prompt_hash": "55c70574cd25c93b4ec7573cb1a4ecd4cb484b1192e0b1a2c92a34bd9f66f292",
+      "ref_hash": "37f08843d57d29f9e5ecb7a06cadcea11605dc98b882df0afd8053f84fb53ee6"
+    },
+    {
+      "task": "spider:85",
+      "db": "pets_1",
+      "prompt_hash": "e4a7d1c95c3bfbc31f61d847ab4bd3dc6cbd965fa31a38ca79473734ff4a5235",
+      "ref_hash": "74b28bedfc27c960416502466e1cdce94a820a675795efec401d9c301a3db981"
+    },
+    {
+      "task": "spider:76",
+      "db": "pets_1",
+      "prompt_hash": "5135c626c1b9db4a8c7459c136385799fe71608721d429e4bc714fc79210c9d8",
+      "ref_hash": "e80015c85818bf935ec4676cb196013c3d08133e3af3d63108cd09dff61979a1"
+    },
+    {
+      "task": "spider:78",
+      "db": "pets_1",
+      "prompt_hash": "11bfa7f62eb3432a6ff93c0af9897a24c3318904d690d29282812c01d8a8b037",
+      "ref_hash": "8986dfbc641d85e5e38bb677b48b820836faabc665966431d023fd08decea447"
+    },
+    {
+      "task": "spider:55",
+      "db": "pets_1",
+      "prompt_hash": "3494e26a923cf4111c63be9bef151b704d46d2c11c219523cb91346d820f17b0",
+      "ref_hash": "0c90cc268c2b1d1c64dec8376321c93c2efefee78179da54b3958cd35605eabc"
+    },
+    {
+      "task": "spider:83",
+      "db": "pets_1",
+      "prompt_hash": "4722c39231100dcd83f4f62399e41e95608ef4907e565c5f2df8de466209ec8a",
+      "ref_hash": "9872a46c6a35bcff911c4cc747403c05570a2d25ffed00b5b8a7a12b0200ce43"
+    },
+    {
+      "task": "spider:61",
+      "db": "pets_1",
+      "prompt_hash": "23e314dbafb4829e06a91a608cf029f18655904cb64f8e05c1fbc30be4ac578c",
+      "ref_hash": "5ee55749c9f21f1a665a4cc626ea1be210692e327229d737cded784f29520098"
+    },
+    {
+      "task": "spider:50",
+      "db": "pets_1",
+      "prompt_hash": "e0cea1f1ccf4f53c5ab2a5760bcb9f2fb385b2826cb511fe118fe7a771feea5c",
+      "ref_hash": "f99f1366827535d535c7c27fbe0e1c8de9612220ae832379876c7a5d5ba70f4e"
+    },
+    {
+      "task": "spider:68",
+      "db": "pets_1",
+      "prompt_hash": "49243da0fda1a986cad6b1b8491c4584c8b800326f9b9f0fe1f4572a093e0880",
+      "ref_hash": "8bd8cd1bf3e25710f4dbb9ba989586e1715b7d9bf2051faf09a4aa415d3482aa"
+    },
+    {
+      "task": "spider:82",
+      "db": "pets_1",
+      "prompt_hash": "95127be7a730979ff822c6d70a40e0e6fb8eca90c214a0a744886cefd2e05109",
+      "ref_hash": "4c7fb90ac194a6dcc019539d4ce6fd4c04789c15b480727399e3e29cb8e9c155"
+    },
+    {
+      "task": "spider:60",
+      "db": "pets_1",
+      "prompt_hash": "32ca45ccf6e602bd4d52af601daa8d51360beeb89c62ce190b3b0a33d633382e",
+      "ref_hash": "c95c55ace1f3f831262d16ce431c2536b08af4bc809c8975263f390b64716ba4"
+    },
+    {
+      "task": "spider:63",
+      "db": "pets_1",
+      "prompt_hash": "c5b418eb2f3ec9a5eaee6c6d8f65744510331731ccf4c95a2b5b2cd1108639bf",
+      "ref_hash": "150c99f92e3582ec9cc4f5beba5087eaf54907a8fbd35265b78f5ff942a98d00"
+    },
+    {
+      "task": "spider:51",
+      "db": "pets_1",
+      "prompt_hash": "81897c3716786c8690ceaed4a93f49e57df6f262fd82cf4329a54676f444f248",
+      "ref_hash": "58a000a784bf7bb27dd1671bf70fd27b2cd7e24efd29f6ce8ac5d063f48ec1ca"
+    },
+    {
+      "task": "spider:77",
+      "db": "pets_1",
+      "prompt_hash": "385f616bdc2b89d1d3aa7252f2d0b0e1f389ed8be412e7eab3dc9c02dbcc8f4d",
+      "ref_hash": "8986dfbc641d85e5e38bb677b48b820836faabc665966431d023fd08decea447"
+    },
+    {
+      "task": "spider:45",
+      "db": "pets_1",
+      "prompt_hash": "e3b209b9b8f39887c7a85ee521c7d371ea1d4a5455a9f92945d659a2fbba9131",
+      "ref_hash": "ad8774c6e87b7122b8803b0249577a910a01f6a585df1a448a72380ab6d0cdcf"
+    },
+    {
+      "task": "spider:69",
+      "db": "pets_1",
+      "prompt_hash": "70a242016c46651dafe199192258e5755e0b1467d6cac34fbeaf5616cf7aeb0c",
+      "ref_hash": "17181b60ffce7502dbb68f2169fc5529c5179edd595b319103f2e027c258001e"
+    },
+    {
+      "task": "spider:52",
+      "db": "pets_1",
+      "prompt_hash": "2b43520d65b92a120416d7306ef3f93a90ab732e12153f9a7290d3684c869bc9",
+      "ref_hash": "58a000a784bf7bb27dd1671bf70fd27b2cd7e24efd29f6ce8ac5d063f48ec1ca"
+    },
+    {
+      "task": "spider:46",
+      "db": "pets_1",
+      "prompt_hash": "b268f2c20ab1978c603de799b0295933fad0a9808cf9c56c9360c213ee4c108f",
+      "ref_hash": "ad8774c6e87b7122b8803b0249577a910a01f6a585df1a448a72380ab6d0cdcf"
+    },
+    {
+      "task": "spider:54",
+      "db": "pets_1",
+      "prompt_hash": "7789db513004e58374167d3476061842dd634e7670b29b44954b49adb3a9338d",
+      "ref_hash": "47cb7149d8972c8f2cf68273935ff914d285e5c94ed34830669eae26ef18028e"
+    },
+    {
+      "task": "spider:73",
+      "db": "pets_1",
+      "prompt_hash": "f2b2923bde3599fc09d33a43b9712f65ae886ee86277ea14b4d374df8e76f050",
+      "ref_hash": "0025cdf2caeb02d39c143a0fc94b9b108056b1c3835e5eca6cc34944ab8d91d3"
+    },
+    {
+      "task": "spider:147",
+      "db": "car_1",
+      "prompt_hash": "81d827564e32677ce80d473aea7dc8380df181e0714cfb6e7fcb2f3d0363c100",
+      "ref_hash": "6c071362a45bb45746f64576d852a4b08b7ec8bff803452a8aea1eee559dc966"
+    },
+    {
+      "task": "spider:170",
+      "db": "car_1",
+      "prompt_hash": "84be60528313060cff3883ac21814669b7bf4f3e83ee0c5ed829bf01e5d0ab9b",
+      "ref_hash": "94262137ed737531d467fc2bb0ffcdc55f438c0c127455959b0a2a22ad9293af"
+    },
+    {
+      "task": "spider:137",
+      "db": "car_1",
+      "prompt_hash": "f7acd8e67b2493365b4d72352da78421e5755062672d1ab5420b314a7b110464",
+      "ref_hash": "e702e112513bfcbc97d9a2bc6efd4fb2d2f1984a883671427be082b3f4eccf4d"
+    },
+    {
+      "task": "spider:90",
+      "db": "car_1",
+      "prompt_hash": "639742828f979789e73a891abe5d805e9e55c829e653bc7080d3e02c590496d1",
+      "ref_hash": "e73afd7bf616932374e2b502e936cf35475a15afd73c81c11b71f4ecce5eeb91"
+    },
+    {
+      "task": "spider:140",
+      "db": "car_1",
+      "prompt_hash": "a9be4e50cbfe09b33fe643b6c71f9f4028936b8424c9eb021f7891ec3fbabc2f",
+      "ref_hash": "cc34bef7e63e93e36c9680e088a137dfb494327471d6fe5f707cae44ccea081e"
+    },
+    {
+      "task": "spider:168",
+      "db": "car_1",
+      "prompt_hash": "f10a8abcfe1c6a474c1deb5ad062c360b1dc18991a6b38036c7872b2e845f150",
+      "ref_hash": "ae42b0c4fd1165e0ae0fda694b4f5145cd6795b58ea5c364a14656f9d9780c50"
+    },
+    {
+      "task": "spider:99",
+      "db": "car_1",
+      "prompt_hash": "aa8c308ed4c3b9d4e7187868062062c0ad4cd75cbdc8e4c7041aeef1f477f3b6",
+      "ref_hash": "ca6a050593b7b557a981c0bc9abddec05a9450592b2aca1bafb0f78588031f87"
+    },
+    {
+      "task": "spider:89",
+      "db": "car_1",
+      "prompt_hash": "73dc32b2acacf5d39ffa05dbc65ce439d76e2b0fe302ae2dfaaac36f91930b2c",
+      "ref_hash": "e73afd7bf616932374e2b502e936cf35475a15afd73c81c11b71f4ecce5eeb91"
+    },
+    {
+      "task": "spider:127",
+      "db": "car_1",
+      "prompt_hash": "85e77035167db6478939b97185b5eff767c702d3dbfb70e29ed19c605ab3f2d4",
+      "ref_hash": "76edfb012409ec4be390230ae0a43c026854c50f3342286503f422cf63de540e"
+    },
+    {
+      "task": "spider:164",
+      "db": "car_1",
+      "prompt_hash": "2d5745a8d4c12d5688eaa39fc1046ddb68545bd184f8dedbc18e1078a762c872",
+      "ref_hash": "d3ba18fa025def3654eff9afd585f29d3befaf270c9abb3d139d14a056047d4a"
+    },
+    {
+      "task": "spider:108",
+      "db": "car_1",
+      "prompt_hash": "771689e6b3fbeb50cf0610252058a62106dccbd09e617a700544c1dc485f5098",
+      "ref_hash": "a25579397a9357fef6fe29c4b23b6a2485214a3cd2923c5c3ded7a2f34466899"
+    },
+    {
+      "task": "spider:150",
+      "db": "car_1",
+      "prompt_hash": "f7d80665740f1e3d49a096d22b327c1148aa397ed85235cb7d786eed085ceb3d",
+      "ref_hash": "0cbf9b7d1c90f0c3403235f4303586abb2566c07b9db4ce747e0835b8ec5fbc7"
+    },
+    {
+      "task": "spider:138",
+      "db": "car_1",
+      "prompt_hash": "a0b79b3ec6d501061c1d85fe664824f8bf819c40fc210df5f4fecd044fd35d45",
+      "ref_hash": "e702e112513bfcbc97d9a2bc6efd4fb2d2f1984a883671427be082b3f4eccf4d"
+    },
+    {
+      "task": "spider:105",
+      "db": "car_1",
+      "prompt_hash": "f5bed15dc46c0dbc48709280ed678349b9e3b02e3020af3ac176837638d411d6",
+      "ref_hash": "76df9249e93192d803b7506e8a8c26ef9315ecf6ac98dd757e83d18244079e7a"
+    },
+    {
+      "task": "spider:174",
+      "db": "car_1",
+      "prompt_hash": "a6566fdb712c6729f3c579f82ecf1c3515589fb7937dab557b14ee617b9079e5",
+      "ref_hash": "857494faf62d17dcc428d3ec2ac6e2502073c41cad1ba3450e145de3b1b3042c"
+    },
+    {
+      "task": "spider:106",
+      "db": "car_1",
+      "prompt_hash": "f7e1865611350f8f9f06a77d47be7c6ff4babeb40b6b9000736abb760861e751",
+      "ref_hash": "76df9249e93192d803b7506e8a8c26ef9315ecf6ac98dd757e83d18244079e7a"
+    },
+    {
+      "task": "spider:171",
+      "db": "car_1",
+      "prompt_hash": "57484a4d18d2b72360b9defbb3a91e3cbf86b6cf31915a711a95e464fc2780cb",
+      "ref_hash": "7d50c369e8fa9fea833b5e713b4084b3ca979ce1de83c259f47a529aa965398a"
+    },
+    {
+      "task": "spider:129",
+      "db": "car_1",
+      "prompt_hash": "9e525e37c6c563b514790c59343d96d9d6c5f18cf03efbf46ce715bb6e6ad579",
+      "ref_hash": "d354f9e252f5d4e397abd6e3b7ae05d777441a7dab62d6c4e8978c982485ccb9"
+    },
+    {
+      "task": "spider:169",
+      "db": "car_1",
+      "prompt_hash": "cc41e78d3cb2f68bb4abf44162bbeff9ac32653adc86c6d327bb163055c4a791",
+      "ref_hash": "94262137ed737531d467fc2bb0ffcdc55f438c0c127455959b0a2a22ad9293af"
+    },
+    {
+      "task": "spider:166",
+      "db": "car_1",
+      "prompt_hash": "8fc9302ddb333e0906a5cb72ee59fb8195192e04ebeda837516cca2df25d0a45",
+      "ref_hash": "d91d6dd85b4322ffd09fc9ce5dfeff2ca7728c4d8d2a2af2c5460ccc3454da5e"
+    },
+    {
+      "task": "spider:100",
+      "db": "car_1",
+      "prompt_hash": "bf8dd14eb8bb9ca079ce578a468192cf8988fbcd8b31c7da387611069eafb62e",
+      "ref_hash": "ca6a050593b7b557a981c0bc9abddec05a9450592b2aca1bafb0f78588031f87"
+    },
+    {
+      "task": "spider:162",
+      "db": "car_1",
+      "prompt_hash": "c8b01a1b2daff35e2795769ec25463be28975be86266b98e8ff9c6204fdec833",
+      "ref_hash": "1d06c6ed2a72ee272f9681782b9e4b17b318a428a468fc7e6adac2294f072713"
+    },
+    {
+      "task": "spider:130",
+      "db": "car_1",
+      "prompt_hash": "f3fce712dabd690ce80156193d628aa4c24c61f1db04575804799ab81fb6a331",
+      "ref_hash": "d354f9e252f5d4e397abd6e3b7ae05d777441a7dab62d6c4e8978c982485ccb9"
+    },
+    {
+      "task": "spider:96",
+      "db": "car_1",
+      "prompt_hash": "3a811421b205e6c8f1a9d81db93d34e5517d7fe8af5cbde8a933cc4af900a66b",
+      "ref_hash": "3507116667c260d57afbfd70e25a7479c2bc8c381c74db7803e69b5b6a718ddb"
+    },
+    {
+      "task": "spider:205",
+      "db": "flight_2",
+      "prompt_hash": "23be0c7d62c6f5a7502fbce549ca30cf1c1063a135027477dcb226e910332ba4",
+      "ref_hash": "2e597d23e8d04bb092e07222bd12161306ed2a8510e4e6e4955692cf70db5e40"
+    },
+    {
+      "task": "spider:242",
+      "db": "flight_2",
+      "prompt_hash": "2a3d1ec7a2b58f63c3b3c5e2c3b6571f7e1bead56dc971069afed7e820e565b3",
+      "ref_hash": "eddf8f8642c3cd3a76ba55b926ea92787bef69c7619909a84aceb57d42e713aa"
+    },
+    {
+      "task": "spider:253",
+      "db": "flight_2",
+      "prompt_hash": "5b425c82e1db611a83f5ea1b9ad2cff688980373a6b13a721a9e55d0fdbfcbec",
+      "ref_hash": "73cd2f313166d2eefba4f291442008e11c42a8944c3fc7876f52e4743e5838f5"
+    },
+    {
+      "task": "spider:238",
+      "db": "flight_2",
+      "prompt_hash": "60900f842c880381a3ecac5413638c989764965b6d689f8e10d15f91a286a295",
+      "ref_hash": "25fa15fb06ac1b236a0655f4849e7d708841437592f116814935cf37ca9fd93a"
+    },
+    {
+      "task": "spider:219",
+      "db": "flight_2",
+      "prompt_hash": "b0e7bfab831e63d66e61a4193c5dd34076c65c475042ae829db11048cc35692b",
+      "ref_hash": "7b7deb545bc015dcfdb3b8814b1fac3c40f7d2a4c7615d616da0a14d10278b9b"
+    },
+    {
+      "task": "spider:215",
+      "db": "flight_2",
+      "prompt_hash": "39f6898d9b25d1d001b4d8260fcb6ae83f514fd9256ef0fd8b285099a58993a5",
+      "ref_hash": "68dd77028a5cb3f3afebc306c30636b73c190cbd4b98be3812269c80299d5424"
+    },
+    {
+      "task": "spider:222",
+      "db": "flight_2",
+      "prompt_hash": "9d9aeb669d86766ce813b663feb173c05e15f8081f50b0f7c6f43d823dd0f3e0",
+      "ref_hash": "64ac875acf7ea412b45a87f4d515966b26a0c832f4c860fdd182f4d598183389"
+    },
+    {
+      "task": "spider:221",
+      "db": "flight_2",
+      "prompt_hash": "4b630a9833b1add0e38a7daa3b4c64c29e3aa5bc9710c7e564953dbe87ed5770",
+      "ref_hash": "64ac875acf7ea412b45a87f4d515966b26a0c832f4c860fdd182f4d598183389"
+    },
+    {
+      "task": "spider:211",
+      "db": "flight_2",
+      "prompt_hash": "ac3e42307d4abb3ada8c399a3ec43fd7c5a809f6696598ae1d4a45a902dca9ca",
+      "ref_hash": "cc419de3d9dff30fbc5fdf610e3755a2bdf596f319a75f7e7efccce0ee1f479e"
+    },
+    {
+      "task": "spider:240",
+      "db": "flight_2",
+      "prompt_hash": "d086360b9aa6d2ed14c5eea4b629f9cdc952aee3a17e99276c80a5969802fd96",
+      "ref_hash": "a310f5d27fde1956baaf774fb1ea6d460f9f708d942f9f4e064056055c140109"
+    },
+    {
+      "task": "spider:188",
+      "db": "flight_2",
+      "prompt_hash": "eff0259c02eb90b0b90eab9095b09c1032b5c00571ef71347322e785d0958d16",
+      "ref_hash": "f79fbb90317eb884a967f59151cce45dd1333e65d13ccc97f9155cab7cf2df41"
+    },
+    {
+      "task": "spider:239",
+      "db": "flight_2",
+      "prompt_hash": "2a7b61c213a4e609ffdcf3b4c8d0072cc69ff5b3e8789d336b266276cff1089f",
+      "ref_hash": "a310f5d27fde1956baaf774fb1ea6d460f9f708d942f9f4e064056055c140109"
+    },
+    {
+      "task": "spider:243",
+      "db": "flight_2",
+      "prompt_hash": "47eee671094be320cef2945d5a59eb2317c31ed3d6ce35e149b86203468c925a",
+      "ref_hash": "32c5dee51428a0f584ac3d577b173c7cddcf615394ed820c44aa980a3e927d53"
+    },
+    {
+      "task": "spider:246",
+      "db": "flight_2",
+      "prompt_hash": "0cc41d5e0642f8844634f4a737abb878bb81eacb1bea5ff7ed46399693b131dc",
+      "ref_hash": "39a77138c1ebafd848a807f511bcace0cbfe60c20bdca149be39ff2f591adf74"
+    },
+    {
+      "task": "spider:244",
+      "db": "flight_2",
+      "prompt_hash": "2f82023e2d5cde171f02920ffe099de698a5f7398268c74c4a729be3c1883952",
+      "ref_hash": "32c5dee51428a0f584ac3d577b173c7cddcf615394ed820c44aa980a3e927d53"
+    },
+    {
+      "task": "spider:210",
+      "db": "flight_2",
+      "prompt_hash": "b423b388eb0d2b4c576fd24245ab494644fe5753c0635039ac2d61a820b499d7",
+      "ref_hash": "cf28612b69f5112e6f89c74638cb5a1c792780473b93d44c9b84bde418e650ea"
+    },
+    {
+      "task": "spider:185",
+      "db": "flight_2",
+      "prompt_hash": "4d92ba31fc416936e44b29304087aa78d5cc9a59880071e02335814e8e00e61f",
+      "ref_hash": "8c2a1120321044eb91b3fc04158549fbdfec897cb6b4d2abfe8459c4e120e45d"
+    },
+    {
+      "task": "spider:255",
+      "db": "flight_2",
+      "prompt_hash": "515e8ff6d6c942e2992fdc2d30e37a6736b45d3185b15e2a59896c45d73eb2e1",
+      "ref_hash": "9d0976458b041dd2062a154252d058bb99544a8e08ff130f921867ce782125a4"
+    },
+    {
+      "task": "spider:254",
+      "db": "flight_2",
+      "prompt_hash": "3b6ecc5a497ebd8c744eeb43caf68a65cc7bd63eb7314930b96c1d56ddfdc00b",
+      "ref_hash": "73cd2f313166d2eefba4f291442008e11c42a8944c3fc7876f52e4743e5838f5"
+    },
+    {
+      "task": "spider:248",
+      "db": "flight_2",
+      "prompt_hash": "3d8506ab33255440fa85e86246d30c7d5b65f5fba4545db178d16bb28dc7029e",
+      "ref_hash": "5d8327f6fb19b7a9e210582cedde5963e182df09d6ee316f53f89cf8933ad03d"
+    },
+    {
+      "task": "spider:220",
+      "db": "flight_2",
+      "prompt_hash": "db9669bb014b7bd6660a1489503f6fa078b9d03a9de62b694886a6cca7e1c69c",
+      "ref_hash": "7b7deb545bc015dcfdb3b8814b1fac3c40f7d2a4c7615d616da0a14d10278b9b"
+    },
+    {
+      "task": "spider:229",
+      "db": "flight_2",
+      "prompt_hash": "44ee0eb47932b5f20deede5be2a15295f5aa24f581b0da8a81cc1a7f9d1cba38",
+      "ref_hash": "04b184bdd0c2bdd5ca051389a91761b43f394d4ddb7898136affc972474ddb45"
+    },
+    {
+      "task": "spider:216",
+      "db": "flight_2",
+      "prompt_hash": "202f6ab9e0bde5e54e3059d23009d88047317f0a3bdc93e049befe6b5fccf06e",
+      "ref_hash": "68dd77028a5cb3f3afebc306c30636b73c190cbd4b98be3812269c80299d5424"
+    },
+    {
+      "task": "spider:194",
+      "db": "flight_2",
+      "prompt_hash": "518ccd8b42cbfeec500a9da5d8786f9e9a7343ad9255fb817a223d8492f54a90",
+      "ref_hash": "af5669b1e67b9167e20eccba7125cb9bd7a0e8ac19f6787c586cdee3f0ad006f"
+    },
+    {
+      "task": "bird:68",
+      "db": "california_schools",
+      "prompt_hash": "3b741e4da8b7f4b5797c1aef3025928469616acf3332f8e94077c6be957b1bfa",
+      "ref_hash": "d4b5a71d02d76b4920c22ce46c39bbb91546ff91c0c5ed0d45478dc96ebfa725"
+    },
+    {
+      "task": "bird:74",
+      "db": "california_schools",
+      "prompt_hash": "e610771d64c18c1e42273ef7968b09628d9e203e9068f9a26b9da91e82959479",
+      "ref_hash": "a0181e0ceb396d8f9703e15d32617f5e45789b41e6c6cd2c4c188b14e75e6783"
+    },
+    {
+      "task": "bird:67",
+      "db": "california_schools",
+      "prompt_hash": "e42d6cde65f3400e08b7f5c2e2dbd94e8963a33b866fcd8d94ce74bf9d0f1f31",
+      "ref_hash": "321ea3261daaf6a80d6417e7d6f76858a5638957ca5fb07e69862f60b2209c17"
+    },
+    {
+      "task": "bird:53",
+      "db": "california_schools",
+      "prompt_hash": "7d0dadf0ecbfd38911e93da1cb4d21f5929137543f8e7bda5c1f9ab19544230e",
+      "ref_hash": "0d46b72c0f1ac9735966f1439f0058ed17b1814fc846097a83374efb84c9b08c"
+    },
+    {
+      "task": "bird:6",
+      "db": "california_schools",
+      "prompt_hash": "8af4cb9d080660335ab187d8cc28c2e97d5fb7ae5065a97d26a86b2b6e4ba7aa",
+      "ref_hash": "ea9d04cdbe0a820f9b131f3bb38ca48c31911d85256628ae92ef21da3caf96e9"
+    },
+    {
+      "task": "bird:69",
+      "db": "california_schools",
+      "prompt_hash": "0a9c44d2d890b14c3d80cf55418dfabd46adaf8dca9a380cba037ac80cc76e05",
+      "ref_hash": "7fbd4ef287c13115c04f7c6faf24e1241cd6b5ad9250194c0986f0bc3c2de70b"
+    },
+    {
+      "task": "bird:49",
+      "db": "california_schools",
+      "prompt_hash": "3639b526b23e73f6517ce29b8309260a6dbd3cbeeb6b972b99a4270a5ea7c20b",
+      "ref_hash": "949c4d398c04254c5525089b17d5fb6f3f106ea83fa68aabc3b4fb728e959411"
+    },
+    {
+      "task": "bird:5",
+      "db": "california_schools",
+      "prompt_hash": "6dee2738d47fda95e8ef2830c2ede4cc76edb2ccd3fe9a5311cd9fc8cd0ff8a3",
+      "ref_hash": "97cab407a6efe7497299d541d670551d4220169fe9bdc9cf276ad7cd6ff62046"
+    },
+    {
+      "task": "bird:84",
+      "db": "california_schools",
+      "prompt_hash": "ce97d15822403c2f7005d49774561fb61adbff1dca45ffe4705dfc75576f7260",
+      "ref_hash": "d4fa993269c90f38b8976951c7d4d3d3d43c1d524f3c41ae7dc72b2510ace90d"
+    },
+    {
+      "task": "bird:50",
+      "db": "california_schools",
+      "prompt_hash": "7100d22f08ef9362c3099f6707bad8c0224ee375d55987609fe4c5097db2b6c1",
+      "ref_hash": "f89de9fcc580a050c6dfd47bf914ddace1885b22e89136d8fa2ff36f2a7b8782"
+    },
+    {
+      "task": "bird:14",
+      "db": "california_schools",
+      "prompt_hash": "fcd0aeda3ab67915f7ab8832324713e80f06fca9e673f5e9b28151eb7b546d1b",
+      "ref_hash": "607c55b5d9d10a26d4b046d76e01c12ae6a1d59f318c166e617d4a4d438dbf7a"
+    },
+    {
+      "task": "bird:75",
+      "db": "california_schools",
+      "prompt_hash": "ff7194849c095ecd5fed6de8b7be82a90d3d6d5349428e86c712ee7e6f90cf50",
+      "ref_hash": "65a130a4c11419488ed114c4ed0ee38aba223fe3496f010d4081fc76286476c0"
+    },
+    {
+      "task": "bird:21",
+      "db": "california_schools",
+      "prompt_hash": "dee41a7b76a99df6a7b9477b439e83dd7ecea6c5747609c6eaa61f8f05d3a4f0",
+      "ref_hash": "3e839f4e8b21a033c138c6beafdf400ca77cffcdd4670e38412e689cf687176e"
+    },
+    {
+      "task": "bird:13",
+      "db": "california_schools",
+      "prompt_hash": "2254e0cf03bebdd37ae66bb609220d0f494e3e659a8f5734df1a42eae7102ca9",
+      "ref_hash": "0eed29604b44f0c84dcf30f134b0b44022632ca875d918ec11026fb7a1579013"
+    },
+    {
+      "task": "bird:30",
+      "db": "california_schools",
+      "prompt_hash": "adec6db8db7c62d812d300832f52a259ec4cb2e83c07a9d2c67332edc556ac60",
+      "ref_hash": "13d7e4b86a14159a8ad2491114873eecd55eb6cd6da9b6967a4e08ec9b9b4c71"
+    },
+    {
+      "task": "bird:86",
+      "db": "california_schools",
+      "prompt_hash": "87c90772fe6182482fb4cedbd3e7b64495d1eacec00ab8118271a1ea7987ed8b",
+      "ref_hash": "708e64a8cc45d2c647077742571dcf33f74641f7e8b3a01d189d0d63b37e8bad"
+    },
+    {
+      "task": "bird:51",
+      "db": "california_schools",
+      "prompt_hash": "1fc89b1d462864646ebb86c818b5f35214c4b478a4c4e6990ceed9d9259e5aef",
+      "ref_hash": "eea1145c6103929ddd17363e91ca9353dfa9487c1c0dad871e12f1bd0e24db76"
+    },
+    {
+      "task": "bird:57",
+      "db": "california_schools",
+      "prompt_hash": "cc06763d5351e7309615a1e00ddc3032741fe0bf3e7e5c6d4f23daaee606db1a",
+      "ref_hash": "3846712721be1a8c9b9f640b06b5d7bc98af938947a44190afac84d17428e400"
+    },
+    {
+      "task": "bird:63",
+      "db": "california_schools",
+      "prompt_hash": "210656c32356f99a8d383139e85b91c02ccb7483ed20c6514e6e2ac4d74184c3",
+      "ref_hash": "a1b2d24dd13acaa4f8f37a84e0479afb32cbf429cd4cbfadf95f6ec437f93314"
+    },
+    {
+      "task": "bird:3",
+      "db": "california_schools",
+      "prompt_hash": "8288fbcd9c05666105c02a274a81af29ed62df6bc3892df080e09f47b43b9c75",
+      "ref_hash": "faac049d090c1df7614671827009a29b88149bb22afb2b638f7c151b6ca8c5a3"
+    },
+    {
+      "task": "bird:29",
+      "db": "california_schools",
+      "prompt_hash": "d07eae71467ced2cb25d5fd80042721ee6d19105838cee372e5237778822b7fc",
+      "ref_hash": "af8163da152eb92b2d05fe5842b1e1d427f3a50d5056d91521ea69304e496ba6"
+    },
+    {
+      "task": "bird:52",
+      "db": "california_schools",
+      "prompt_hash": "ca9904039335d9f0ed1d5ee281160e73fc7f64df0abdacc9641fd142ff4d7fc1",
+      "ref_hash": "96d5470a41cbbdeaac458fb2adf9044cd67bcf705637705f9e322f471fb07083"
+    },
+    {
+      "task": "bird:31",
+      "db": "california_schools",
+      "prompt_hash": "2cc1e43e2b11f4c5ecc712d0987d8318ecd47ff9d88d5f5105e796dcf33d66bd",
+      "ref_hash": "d03c5ec2982c0eb9e495f445b5e37615e5463e1fcdd0237a00bc004555748239"
+    },
+    {
+      "task": "bird:11",
+      "db": "california_schools",
+      "prompt_hash": "5975a985020b2e1b1466c1c27b3618d7a52f28089f6d04336c7c52d807fc8338",
+      "ref_hash": "222037e472c864d4176c24684df3cd3184b3a3ce93b6dd3bbf9e7f6d2c043554"
+    },
+    {
+      "task": "bird:98",
+      "db": "financial",
+      "prompt_hash": "4b5eff14abd682c8c42e068e558a12c7f359aa0c379c6b56887d73aea6bc951d",
+      "ref_hash": "8f645f1cff000094c3b162a86b9b358a30917efd6cce51c61e7c72a48cc35180"
+    },
+    {
+      "task": "bird:155",
+      "db": "financial",
+      "prompt_hash": "397104fa2fc5038bc6bffc6564d3da81a539e514a817d90ebd4dd94c77c2a0ce",
+      "ref_hash": "a5d77d7bd11f95b54a056bb1e9a7ad216ec2bc38eb7cc1a7e85d60c245cda4b7"
+    },
+    {
+      "task": "bird:141",
+      "db": "financial",
+      "prompt_hash": "171bd1cff6b9be7ef2002c9e51af6ba661b459c6178f84a8b62a07248a5a14b0",
+      "ref_hash": "0e9c58a8919428175a3b3cea1d69cac11d145081fa93bb7f6c14a8033c266b5f"
+    },
+    {
+      "task": "bird:162",
+      "db": "financial",
+      "prompt_hash": "d0495fe2661fdd58a7c666fb5980ec284ec82385363c400de24d557d9a5bc9de",
+      "ref_hash": "80c45aaa1893e57694a74c7b8aaab7ad75ca097bb92ed09b64902299e7436d29"
+    },
+    {
+      "task": "bird:166",
+      "db": "financial",
+      "prompt_hash": "15305a80fbafd0a4ce4457ae66d9e17a8853250b12ec13b8ee4f61a92b66df8d",
+      "ref_hash": "c6e8e63401e14fbbf40dc854aa248071b5858f1b620d2bedda09d2155c26c081"
+    },
+    {
+      "task": "bird:128",
+      "db": "financial",
+      "prompt_hash": "0f27db599ec745469bf4a62a48a5c9b7f625b987778b5054e4c1c58ca8777c8b",
+      "ref_hash": "14ac430b3e7e5312e182d78e626fe84891bfedd05014cb3402a5febca6feb05e"
+    },
+    {
+      "task": "bird:192",
+      "db": "financial",
+      "prompt_hash": "93c3303718d84e598ef3f9db19af50b17729bf7caf99526ec012055f850b81ed",
+      "ref_hash": "ab4c94a8af9ad29bddcf872c060b05df527a5dca7157d7e2fb5271ef1ac9d71f"
+    },
+    {
+      "task": "bird:139",
+      "db": "financial",
+      "prompt_hash": "cfd8e0975973fab3318ad6ecb05b081aae079a82a5fab1d8a66c04fceb916869",
+      "ref_hash": "37c437e87bc8d61b321feb408ef9e886bc56f5bc2533661b169079b0c3c189c8"
+    },
+    {
+      "task": "bird:135",
+      "db": "financial",
+      "prompt_hash": "7d8acf0fead982bb6f6fb9fd0d45eab1f80c28bdf5426827e273e68aafa28578",
+      "ref_hash": "fabf8ac6c47ba2f4b2613cf8c3132401cb5f8a908f62d7d9e6f46896b0d39517"
+    },
+    {
+      "task": "bird:178",
+      "db": "financial",
+      "prompt_hash": "2607c3c56ae975a078db27857bb0604cdadf8949d2a3933d67a466794cf07a99",
+      "ref_hash": "b53c2e6e06b8e2d01b803c3a78864479c2d1fe21e23bcdf630cc9ca8c2885684"
+    },
+    {
+      "task": "bird:152",
+      "db": "financial",
+      "prompt_hash": "1d005ae1ada2778e852762143758e87f0c4bb054eb3149e974c7140c284f5437",
+      "ref_hash": "71a63ffa0a4e2eb2f20967eb1a0658768baa67a4706d7902f0aec1a796212ae7"
+    },
+    {
+      "task": "bird:96",
+      "db": "financial",
+      "prompt_hash": "107bbc5fb0ce838893e3e936de9360150bfb52003646e49a03dfee4c7918bc5e",
+      "ref_hash": "b831bf39b0fdf3ad9c0918841444a315b19156da14bfd02306574c91c288a28c"
+    },
+    {
+      "task": "bird:105",
+      "db": "financial",
+      "prompt_hash": "2fc05e428010dea4f6c04288e58fff7f200135e50cb36e8019f1ab4915ea281d",
+      "ref_hash": "aebde151fb1fe23ccf034bb33ee5dfdf4b0f66c65b8eaf6930f9be34beac5bbf"
+    },
+    {
+      "task": "bird:171",
+      "db": "financial",
+      "prompt_hash": "101758a782cef4db8bc6e4c8ceca0f84798a3c955abce32ecd2b8e8c3a677424",
+      "ref_hash": "fd139ed2549a06e81895dcefc38e07f15e445f2c878b908acc1dbc8979424913"
+    },
+    {
+      "task": "bird:187",
+      "db": "financial",
+      "prompt_hash": "9ed81e0b4f048f5d10c9957170132211068398935b6ee57eb2c89240bb5a8861",
+      "ref_hash": "137fec07d2e7056f8c4a1663513cdcee7dc57881e1f5e87490b68a6877e42f86"
+    },
+    {
+      "task": "bird:172",
+      "db": "financial",
+      "prompt_hash": "66ce3037913b318da66b2325b2634de5b456d7f4999fcacb7b1bd7ec31b3bf0a",
+      "ref_hash": "9555875abde9f9d4871fee5777dfa08c75d917e46c7479d2c809775fd57b1ddf"
+    },
+    {
+      "task": "bird:145",
+      "db": "financial",
+      "prompt_hash": "0a24c676c00d015fa9a4270416228a60fa06e68a2e60ea3967c03ef6e1f99def",
+      "ref_hash": "ad719e6e208752834223a81ea85a5feff2132f00d3a8fdf4cfb71cf8a1a93112"
+    },
+    {
+      "task": "bird:174",
+      "db": "financial",
+      "prompt_hash": "afdb9d913773ebfbf2c1e582d7649dbb509f39a69f90733581e998518153535b",
+      "ref_hash": "a1d266a489e1cff2377ab35e25e722b1282af4fa6b51fa4c20871e7b409069cd"
+    },
+    {
+      "task": "bird:100",
+      "db": "financial",
+      "prompt_hash": "73297e275f1b38f345c00db45f84bf397331b0a93429202b6478daaf0665b224",
+      "ref_hash": "6552f3cbb8fc41d4ab1f5b915140538489938cb6b042218ea8ae77eecfeded05"
+    },
+    {
+      "task": "bird:92",
+      "db": "financial",
+      "prompt_hash": "ba3af5ad54a36b671b4237559db2864b9c30792c2245dc60b53818643741f78a",
+      "ref_hash": "2d86d39fa99bd3abed3cd13d8207e391d0ae2301bc28fad38adb9c25864b9d7d"
+    },
+    {
+      "task": "bird:194",
+      "db": "financial",
+      "prompt_hash": "00da4596b52e7c5c4d900a57ba55b326d50cd9527b07c0987f6d6a9c20aa10bf",
+      "ref_hash": "f77564bda7015af335dfc69c1349b93cba8a655d3318754256a55ffb7e5a79da"
+    },
+    {
+      "task": "bird:99",
+      "db": "financial",
+      "prompt_hash": "1b7cdec31473f54bf2f91471fbfac2a91ad9e1515bbb71b8235815d958a664c6",
+      "ref_hash": "506a292040f8cd15576766eca23afa95d106923fc2a08acf9bc487b711e83cb7"
+    },
+    {
+      "task": "bird:138",
+      "db": "financial",
+      "prompt_hash": "ffe8f2440cad383d29d39e224ee1d7d4cca9170313e5e747bb9671137f59bb34",
+      "ref_hash": "72bae0a6a7b0625a1b994b6ff7a0dabe80ba40252d5c4cc7322a005e8935ef5c"
+    },
+    {
+      "task": "bird:131",
+      "db": "financial",
+      "prompt_hash": "ec9633ff00cf0969cee67e18656b2dbd7f794d67abe568b8570b17a08e2a425e",
+      "ref_hash": "6d8287b79c4b32a722021a5872dcd4d3e1722421abf5a3aa24cac02e1abeaf75"
+    },
+    {
+      "task": "bird:236",
+      "db": "toxicology",
+      "prompt_hash": "2046d65004a7961265f40b947e98dcb3cfca7ddbf07e529e3ff203ab9686482e",
+      "ref_hash": "2b1364731e79a3da55ad626ed8faa388e95819af5383d9ca97cff9f329b0993e"
+    },
+    {
+      "task": "bird:222",
+      "db": "toxicology",
+      "prompt_hash": "44bfba37e97603a9f68df8bd5ddf5ddf4dac02b2d28969255845d970aa1e72d2",
+      "ref_hash": "561ce023d2313c3c1b17d471727efb831b450d53a39617f28f19ce8b7f7b6ccc"
+    },
+    {
+      "task": "bird:208",
+      "db": "toxicology",
+      "prompt_hash": "0a01fab5533c8b0db12296d06510e3c81ab086627cc60fd2ed9c87ad07825034",
+      "ref_hash": "1b48e374b91615ae0ded12c596756ec30b286e2b1f0a6f1204e0d33a77fe0230"
+    },
+    {
+      "task": "bird:289",
+      "db": "toxicology",
+      "prompt_hash": "b183f2b6783ef9a46958b95f0d59fc7d442a1ebd5c109a0517c2d6f70d53657e",
+      "ref_hash": "651161aa7e4ab28e0a4d5c5704bb59c753b0591c4291a23f5c342e350d827444"
+    },
+    {
+      "task": "bird:336",
+      "db": "toxicology",
+      "prompt_hash": "110ea5229f56521d20dd8fb450a63643676d36d425fedde3c64802496d462f4e",
+      "ref_hash": "c1fe9cd349869dd95bbfc50343f4df203015186a1bfabc317fb2da283cba7974"
+    },
+    {
+      "task": "bird:205",
+      "db": "toxicology",
+      "prompt_hash": "86010974e2ccde680cba7fab6ced08e3edae258db4d9f21d63ea43834e92643a",
+      "ref_hash": "3ccae68311c2d01bcc616833ab3b4f624ff2ca38d1ff698ac0e5b6fa99ed29a9"
+    },
+    {
+      "task": "bird:311",
+      "db": "toxicology",
+      "prompt_hash": "b6fbab4edd33e6439fa9f2396b0eb8c7f4eacfbc3065d8b6f86d0d1db2520a9e",
+      "ref_hash": "c2d00ecdd546e6b3fe87225406517f144a5c70684b3ebdd256016ec30f408094"
+    },
+    {
+      "task": "bird:305",
+      "db": "toxicology",
+      "prompt_hash": "6475cd2c2dbf6e0ecba535f0089ab0b6f29586b57dfcad087e228311367eb8ef",
+      "ref_hash": "66ec915b324df3a0003065ddef37dc6a41b814f5ef4fb1fa4d147dae867ea41a"
+    },
+    {
+      "task": "bird:253",
+      "db": "toxicology",
+      "prompt_hash": "607d3da3c014ea6dcb5666eed4c660966f7dec34442fa06f752cc794ab841f3c",
+      "ref_hash": "7397da7e920228e52a23491cc000b7f4882ecfc20753c6127f8bc1813c037191"
+    },
+    {
+      "task": "bird:212",
+      "db": "toxicology",
+      "prompt_hash": "3bc6266daa47d2bfc11c6f824775e2befb1b8821f753370f9f7d5dba14b5c12c",
+      "ref_hash": "d34166f98df6b9cf882e678052013c630ed41dbfc65d1064096fd2604cbdb13c"
+    },
+    {
+      "task": "bird:337",
+      "db": "toxicology",
+      "prompt_hash": "dd00c516929f0ff8de30280cf164f6cd89bf9e9a13b3c5f4bd66061f3f645448",
+      "ref_hash": "cbea9f9e243a77b21114762cdc60e1db631be552631aa65ea8d0d285da5c56fd"
+    },
+    {
+      "task": "bird:251",
+      "db": "toxicology",
+      "prompt_hash": "df0993eb8a1bbabbae53a84bf403864020e63e2ba773b1fe8d347942b725ef7a",
+      "ref_hash": "6060d634c5b1db349fdc91c9660cc7ebdd27cdc1a9e6c17f3e4eeadf26cf8951"
+    },
+    {
+      "task": "bird:315",
+      "db": "toxicology",
+      "prompt_hash": "4a260782f4976a6e2596eaeb552d9d18a3c0e72de588ba94e2ed02c1d5162f36",
+      "ref_hash": "c7ca5cd24f7b2cf0ab3a1263baa5796601e9f40bb88ff29c10694c91c3870a56"
+    },
+    {
+      "task": "bird:234",
+      "db": "toxicology",
+      "prompt_hash": "550b0e777828903a64d734ae0013f3f7421bd3e547499bb2801a34beb078ddf5",
+      "ref_hash": "bd68016384d4046428c6758d5b32838dba159bc6154f0a923c4afe2d6e74a491"
+    },
+    {
+      "task": "bird:333",
+      "db": "toxicology",
+      "prompt_hash": "81f70ae36f835b9c437adadd5b62d93831c2b5a07efed6bff9c94745f0f32ec9",
+      "ref_hash": "7eff429bebaf57c83ae622df9cbe4f48c8972e294eb74c183c4e54eaca4dd81f"
+    },
+    {
+      "task": "bird:271",
+      "db": "toxicology",
+      "prompt_hash": "11ac16aa006da1e5c68c7b3f1e7b151e4b9f3950d62ca44177d6dca4b5185f04",
+      "ref_hash": "f7e881a39398a7f7c4bd782b9172153ba6fad24eb4928ae981f1e097a2992112"
+    },
+    {
+      "task": "bird:264",
+      "db": "toxicology",
+      "prompt_hash": "2ac0212e5d4ca2df479bf280f15d867fb2d0936f5716b1324e6d929e10e61f94",
+      "ref_hash": "93c8191b8289597356008c49bca40077c689486e15089faba585e831425b5ec4"
+    },
+    {
+      "task": "bird:320",
+      "db": "toxicology",
+      "prompt_hash": "feb70e2aa3bf7b62feadc0b63d206013e9732d8a5b5573533063262bb1e456a4",
+      "ref_hash": "018e0c40a7114d16aa73a18f6a9a2410a923105074f0f9cdfa6d0ecd06d9887c"
+    },
+    {
+      "task": "bird:339",
+      "db": "toxicology",
+      "prompt_hash": "53fa7339acde041b6b040bfef2e223d009e478cd66d23b5676125a1d843ed140",
+      "ref_hash": "b3af31392e08600fac3debe49b7a8d5a21eaabb5f997b96aae229f319785aab8"
+    },
+    {
+      "task": "bird:200",
+      "db": "toxicology",
+      "prompt_hash": "b3c018dad718800079b2b16f97b32dec94b47383adb815a214b5c6c37f35f06f",
+      "ref_hash": "0ac329b9702f9edba6a82c50bb815a3c89a6bf23f2180338bf656934ebb000fb"
+    },
+    {
+      "task": "bird:227",
+      "db": "toxicology",
+      "prompt_hash": "79d36cf93055e6006e6146d209bafa6f82d56c8e36810d8ca154d922605da34e",
+      "ref_hash": "fd6b9b866928f51ed8a661bace26795f97898900f70ea9f9ea06b5aef84cc8c1"
+    },
+    {
+      "task": "bird:321",
+      "db": "toxicology",
+      "prompt_hash": "7c94fee7c6b043441cb308c52d0c9247a38908849373e32eed07e9dd8e81dcc8",
+      "ref_hash": "ff2d97db6b4fc1f421de83015c303b27d64b4a5fa6b0a399b9f819367ad99d18"
+    },
+    {
+      "task": "bird:326",
+      "db": "toxicology",
+      "prompt_hash": "8f03abe7d1a49f745974ccd71368ba50441d4ffedab70e50de1e08059293131b",
+      "ref_hash": "486325c6a492a89eeb2ef3e32a6b5535ca1a9afb3f967da18f45655f9df644aa"
+    },
+    {
+      "task": "bird:284",
+      "db": "toxicology",
+      "prompt_hash": "58b5709cd25ace82238ba8bcd5968bf922049a8b094f8a206199efe6d58db406",
+      "ref_hash": "47748b3a19cec8cb5829735d9dd68f7361e4b5814bfea600d56c9b7c0210b00c"
+    },
+    {
+      "task": "bird:1501",
+      "db": "debit_card_specializing",
+      "prompt_hash": "81f1e2f5aeb3012abb115535fbae7da89996907b4551d582d8fae6ade247ed4c",
+      "ref_hash": "94b58dcc7791e8a1cbe4a34fdf07658bc7cf73b67e9080c6a3648370566c11d5"
+    },
+    {
+      "task": "bird:1493",
+      "db": "debit_card_specializing",
+      "prompt_hash": "ada70f971485afd4bed58cbcd1cceb785af17beadc9dcd79bf22b59aaf1637bd",
+      "ref_hash": "79a0a617c5c55e83dd06266f16c43786c76671d15777364de131719a81257005"
+    },
+    {
+      "task": "bird:1522",
+      "db": "debit_card_specializing",
+      "prompt_hash": "a2572f95d09933000714bc8d7bcd9dd3041698ab52eb120e6d1426c6a8ac4bd4",
+      "ref_hash": "80b030eb434999d1a8d85761e9bc3ae3e5ed3436a8d81c9feb0857e662492e2e"
+    },
+    {
+      "task": "bird:1496",
+      "db": "debit_card_specializing",
+      "prompt_hash": "df1878142f2c1b874cfdc0d6256d434bf9b76c740187ae1fdb3a30b0353c37f6",
+      "ref_hash": "f3307ec4fe8bc2d442ddd5df50fc6c095e5b6903ff122b4b77a680dc46e144f9"
+    },
+    {
+      "task": "bird:1529",
+      "db": "debit_card_specializing",
+      "prompt_hash": "00cbb57b3fce7f340dce2559ada1c5e0bc958c4997183d5e8e6601efae603df7",
+      "ref_hash": "ca4baa2379c4dee883f20f3658d0876b2670a42fb9e95941fe803bc252b0f350"
+    },
+    {
+      "task": "bird:1528",
+      "db": "debit_card_specializing",
+      "prompt_hash": "ea35857df1731574edcadf051732ebe1a53ab87f20dc8159e566712930f2b761",
+      "ref_hash": "b8e4f073408ac2bbd000965e54631388dd5e1eea5270d076613f26eedda64e84"
+    },
+    {
+      "task": "bird:1497",
+      "db": "debit_card_specializing",
+      "prompt_hash": "75ad3811344bd21dee77774c1a095f90f065c65e40eee5bf44fe4c1ef716f63d",
+      "ref_hash": "33a15305ea205f0a7b0892060cbfc8eb8efd551c4906efb97b7c4b0ba9f2d0f0"
+    },
+    {
+      "task": "bird:1476",
+      "db": "debit_card_specializing",
+      "prompt_hash": "6e6972c5fcdcf45ddba99af703139c28b8fd0222fec5f844bf9af1d677df58ef",
+      "ref_hash": "e2ecf538ed97bd63785c2c02da0d333671283cec84ef9afb665b9da59394d0bc"
+    },
+    {
+      "task": "bird:1504",
+      "db": "debit_card_specializing",
+      "prompt_hash": "668aab9173915f8e066bd5b4e4f3f76d9327768fd424465d3877f2693414e0d8",
+      "ref_hash": "d819b2ccf1a2449490c0d483b3071e820f4352fefab507fadc98963e9ef7ae8e"
+    },
+    {
+      "task": "bird:1502",
+      "db": "debit_card_specializing",
+      "prompt_hash": "2a3b0eb005c234c5c4adf196908d4c2ebcaeade72bce100319560b557c3bf925",
+      "ref_hash": "16951c4c9e341f400159471d82380cadeddf5091ce0ca08ca04b773a28009606"
+    },
+    {
+      "task": "bird:1495",
+      "db": "debit_card_specializing",
+      "prompt_hash": "ca3d0389f183f203754997366a10b6dbf8a4cda010f2eb5e4b3bd3f08635d820",
+      "ref_hash": "a474ddc8ae8009b292db73f666c32c6c4086e6a86bb7878b88a294423977f046"
+    },
+    {
+      "task": "bird:1500",
+      "db": "debit_card_specializing",
+      "prompt_hash": "2188470c12ab4d2928694c2291df0a4c97dbeadad217e17ceb4c8294ab6805c8",
+      "ref_hash": "17ca6d652418ea86faed2dc6f83f2bae73bdfc329ed9df31dae81e8de524b73e"
+    },
+    {
+      "task": "bird:1523",
+      "db": "debit_card_specializing",
+      "prompt_hash": "17681eba10d175e10bac663ea86e70df9e2eb0ecfd59722a5a5d94414d76e4a0",
+      "ref_hash": "4cbd999c7d03e399d603077afc4afbe1c52872a02899dab0bf405fea1f901f52"
+    },
+    {
+      "task": "bird:1527",
+      "db": "debit_card_specializing",
+      "prompt_hash": "6ff31ccc8cb9b6d64a84a30289e7f126fbe25dc1cb8aa6679101fc14be3b79cc",
+      "ref_hash": "0eef815b2f2a09c304181ac01d0e28ca91534a1043e2e132e2506f1b40f30d8a"
+    },
+    {
+      "task": "bird:1487",
+      "db": "debit_card_specializing",
+      "prompt_hash": "5fabb30b40d9888fc4909ea5621b782a41836e8aeb62ad391320f1da289b0ee0",
+      "ref_hash": "fab6473f19ff483e67d3e67f8ddc0d160f8edf287c1303f3fd22e1b1a8840294"
+    },
+    {
+      "task": "bird:1474",
+      "db": "debit_card_specializing",
+      "prompt_hash": "7ab49ecfb0db0fd4ca738a0dc820f956cc02d5fa4a3dc8d26884349bc80e4487",
+      "ref_hash": "9a515aff3bf75dbda74237392c135c9912f9eb86468df5e0657b7a4b79e55a24"
+    },
+    {
+      "task": "bird:1511",
+      "db": "debit_card_specializing",
+      "prompt_hash": "a91f12d7721de63ddb7c66dd5c5ee87a9a19df6103aed39ed7f278ff574d827c",
+      "ref_hash": "6e2cc79e4526536189a440cd0f62ad57264dec2cee555316af4d419ebae226f7"
+    },
+    {
+      "task": "bird:1505",
+      "db": "debit_card_specializing",
+      "prompt_hash": "553e1095392682c7652e13a63083abfc39cb79b6ae3f50af0e012c6c75d7774b",
+      "ref_hash": "7267f9564d9573ff378e70d1d80779f2de8cf8a68444ae63b03a2619822fbd65"
+    },
+    {
+      "task": "bird:1510",
+      "db": "debit_card_specializing",
+      "prompt_hash": "ebed5172144060a3006178ed987dde8d4755c3168ddb430a9b93ebeef3e465e4",
+      "ref_hash": "22cc459547502fefacb9b2f7882e8aebbd9a66ffe900cfc1ce89962ed23247e7"
+    },
+    {
+      "task": "bird:1508",
+      "db": "debit_card_specializing",
+      "prompt_hash": "0a65bfa0439f26affe36a3df634929c29ba606cccf9f89129cd5198309828b2d",
+      "ref_hash": "80faad324fe69e96723e17511dc87c39ee0d385c1f7d7b6ef2ffad311279c10c"
+    },
+    {
+      "task": "bird:1519",
+      "db": "debit_card_specializing",
+      "prompt_hash": "e64b01735dc039864a262bc5a242c1a58e24a571653472edf74a6945ccc228ac",
+      "ref_hash": "7d2a2feeb9eda9d4de1d3e42349429c5017626925a1ba36c47e4b4857b2e6332"
+    },
+    {
+      "task": "bird:1514",
+      "db": "debit_card_specializing",
+      "prompt_hash": "0de810dabdfa463175c60187a7aaf962c183d1ef0e2ab90e489a466ece1041f5",
+      "ref_hash": "bba705d34a4986b4163015ee7e8257c91a9710639bbc2ac2069407baf3bb470c"
+    },
+    {
+      "task": "bird:1533",
+      "db": "debit_card_specializing",
+      "prompt_hash": "a620c11a4e8af3de9c93de0941f900b21c3e0a997ba665c2c91b39f89ed8980e",
+      "ref_hash": "11a30d6388bb8ba8d0c0a2de78e0d9d6484563200843d7f0a683115fbd65a941"
+    },
+    {
+      "task": "bird:1503",
+      "db": "debit_card_specializing",
+      "prompt_hash": "d6ac912f899814b70313cc818c94ceb5c46b7e8a2c4b4c7a37108b94f5e4dca0",
+      "ref_hash": "51476334d2b43de114b0fc04da26b5d2d0e7e77b5b7fd2deff49e7f4b080f7d3"
+    }
+  ],
+  "models": {
+    "qwen2:7b": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+    "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 160
+  },
+  "format": {
+    "type": "object",
+    "properties": {
+      "sql": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "sql"
+    ],
+    "additionalProperties": false
+  },
+  "qwen3_think": false,
+  "schema_hash": "e50a5b6fe542407a4211c770dc5c835df68136d561b6278a25cef4aa01b21ed1"
+}

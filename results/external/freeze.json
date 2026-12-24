@@ -1,0 +1,10 @@
+{
+  "EXTERNAL_PROTOCOL.md": "6b4d073d3d00d2e7a812fc76779019588e1c70abacc3c8a4a13daf9c64045a07",
+  "external_inputs.py": "7f44c2c16a50bfa43d2a07a94356359bfccdf77816893c06cc4277d59609613a",
+  "external_fixtures.py": "cc179119a8848f08f036cb782f1c733096405edfe7038f39e8aab5f066c0ec78",
+  "external_eval.py": "d0dbcce4e85706edc63fbf6fed45882f508f5af111e541748eb7acff9bb7f2f6",
+  "study.py": "69dd0a5856385703acee017572f8d55279c196aad1b4a89894496c75d5ebe4f0",
+  "policy.py": "958253e741f02e1df2f8960a016a60be8f6f093301f3b263f507e996d7b7a4e1",
+  "models.py": "0bf1d844a8bfbd5406b5631e67154abdb6fb2e9d2aa89e609fb839568501b811",
+  "results/external/panel.json": "80bae58c60266d2529b1cc12d8bc9c35abd9f308c1296c1c42b829500eefdc21"
+}

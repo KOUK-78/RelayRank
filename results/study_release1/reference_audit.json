@@ -1,0 +1,19 @@
+{
+  "by_source": {
+    "bird": {
+      "clock": 1,
+      "execution_error": 1,
+      "longer_than_any_release": 23,
+      "ok": 8
+    },
+    "spider": {
+      "longer_than_any_release": 2,
+      "ok": 8
+    }
+  },
+  "instruction_cap": 5000000000,
+  "kind": "Secondary reference-only feasibility check",
+  "largest_rows": 278230,
+  "row_cap": 2000000,
+  "seconds_per_query": 180
+}

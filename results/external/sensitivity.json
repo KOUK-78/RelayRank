@@ -1,0 +1,29 @@
+{
+  "primary": "921005b662b5a1da4852c68e512029005d3e7ef6ecd689136b3ba2baa50c688b",
+  "alignment": "one permutation per task across all draws",
+  "additional_matches": {
+    "draft": [
+      "spider:49",
+      "spider:50",
+      "spider:73"
+    ],
+    "second": [
+      "spider:41",
+      "spider:49",
+      "spider:50",
+      "spider:73",
+      "spider:140",
+      "spider:127"
+    ],
+    "fallback": [
+      "spider:49",
+      "spider:50",
+      "spider:73"
+    ],
+    "agreement": [
+      "spider:49",
+      "spider:50",
+      "spider:73"
+    ]
+  }
+}

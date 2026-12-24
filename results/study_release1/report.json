@@ -1,0 +1,1435 @@
+{
+  "cost": {
+    "device_samples": {
+      "first": 167,
+      "last": 3117,
+      "mean_load_pct": 84.49,
+      "n": 297,
+      "peak_celsius": 73.12,
+      "peak_used_mib": 5978.0
+    },
+    "evaluation": {
+      "at_context_limit": 0,
+      "calls": 2338,
+      "empty": 6,
+      "input_tokens": 756261,
+      "missing_input_counts": 0,
+      "output_tokens": 87752,
+      "p95_seconds": 1.524197,
+      "reasons": {
+        "length": 6,
+        "stop": 2332
+      },
+      "wall_seconds": 2064.745
+    },
+    "qwen2:7b": {
+      "at_context_limit": 0,
+      "calls": 1565,
+      "empty": 7,
+      "input_tokens": 465701,
+      "missing_input_counts": 0,
+      "output_tokens": 67142,
+      "p95_seconds": 1.7401759999999995,
+      "reasons": {
+        "length": 7,
+        "stop": 1558
+      },
+      "wall_seconds": 1506.679
+    },
+    "qwen3:8b": {
+      "at_context_limit": 0,
+      "calls": 1565,
+      "empty": 5,
+      "input_tokens": 461006,
+      "missing_input_counts": 0,
+      "output_tokens": 64468,
+      "p95_seconds": 1.8455920000000001,
+      "reasons": {
+        "length": 5,
+        "stop": 1560
+      },
+      "wall_seconds": 1689.791
+    }
+  },
+  "database": {
+    "clusters": {
+      "bird": 4,
+      "spider": 10
+    },
+    "leave_one_out": {
+      "agreement_coverage": {
+        "max": 0.4463220675944334,
+        "max_db": "thrombosis_prediction",
+        "min": 0.3723502304147465,
+        "min_db": "cre_Doc_Template_Mgt"
+      },
+      "agreement_risk": {
+        "max": 0.2722772277227723,
+        "max_db": "cre_Doc_Template_Mgt",
+        "min": 0.22384428223844283,
+        "min_db": "card_games"
+      },
+      "executable_coverage": {
+        "max": 0.7445328031809145,
+        "max_db": "thrombosis_prediction",
+        "min": 0.6539561487130601,
+        "min_db": "world_1"
+      },
+      "executable_risk": {
+        "max": 0.4733893557422969,
+        "max_db": "cre_Doc_Template_Mgt",
+        "min": 0.41836734693877553,
+        "min_db": "world_1"
+      },
+      "gain": {
+        "max": -0.2709677419354839,
+        "max_db": "cre_Doc_Template_Mgt",
+        "min": -0.3399602385685885,
+        "min_db": "thrombosis_prediction"
+      },
+      "learned_coverage": {
+        "max": 0.0,
+        "max_db": "card_games",
+        "min": 0.0,
+        "min_db": "card_games"
+      },
+      "learned_risk": null
+    },
+    "pooled": {
+      "agreement_coverage": {
+        "interval": [
+          0.31602497661772083,
+          0.47875756744985826
+        ],
+        "p05": 0.32933748511804767,
+        "p95": 0.4667258003367835,
+        "undefined": 0
+      },
+      "agreement_risk": {
+        "interval": [
+          0.1856196513399292,
+          0.3332381941710582
+        ],
+        "p05": 0.19323218051171895,
+        "p95": 0.3189051298269779,
+        "undefined": 0
+      },
+      "executable_coverage": {
+        "interval": [
+          0.5729354148433852,
+          0.769922201111395
+        ],
+        "p05": 0.5882407904687021,
+        "p95": 0.7535763033943602,
+        "undefined": 0
+      },
+      "executable_risk": {
+        "interval": [
+          0.36355896188725184,
+          0.5473192678981641
+        ],
+        "p05": 0.372417332442286,
+        "p95": 0.5314880034553656,
+        "undefined": 0
+      },
+      "gain": {
+        "interval": [
+          -0.3811697212311754,
+          -0.21650858179762905
+        ],
+        "p05": -0.36994264655177395,
+        "p95": -0.2292835469863861,
+        "undefined": 0
+      },
+      "learned_coverage": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "p05": 0.0,
+        "p95": 0.0,
+        "undefined": 0
+      },
+      "learned_risk": {
+        "interval": null,
+        "p05": null,
+        "p95": null,
+        "undefined": 10000
+      }
+    },
+    "within": {
+      "bird": {
+        "agreement_coverage": {
+          "interval": [
+            0.14411764705882352,
+            0.3551673944687045
+          ],
+          "p05": 0.14726027397260275,
+          "p95": 0.33156498673740054,
+          "undefined": 0
+        },
+        "agreement_risk": {
+          "interval": [
+            0.28,
+            0.5342465753424658
+          ],
+          "p05": 0.29004329004329005,
+          "p95": 0.5147058823529411,
+          "undefined": 0
+        },
+        "executable_coverage": {
+          "interval": [
+            0.3397058823529412,
+            0.6841339155749636
+          ],
+          "p05": 0.3561643835616438,
+          "p95": 0.6392572944297082,
+          "undefined": 0
+        },
+        "executable_risk": {
+          "interval": [
+            0.4595959595959596,
+            0.6870748299319728
+          ],
+          "p05": 0.468944099378882,
+          "p95": 0.6861702127659575,
+          "undefined": 0
+        },
+        "gain": {
+          "interval": [
+            -0.24966622162883845,
+            -0.06323529411764706
+          ],
+          "p05": -0.22857142857142856,
+          "p95": -0.0821917808219178,
+          "undefined": 0
+        },
+        "learned_coverage": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "p05": 0.0,
+          "p95": 0.0,
+          "undefined": 0
+        },
+        "learned_risk": {
+          "interval": null,
+          "p05": null,
+          "p95": null,
+          "undefined": 10000
+        }
+      },
+      "spider": {
+        "agreement_coverage": {
+          "interval": [
+            0.47469990079365076,
+            0.7189062086019606
+          ],
+          "p05": 0.4922351185441187,
+          "p95": 0.7040381623501418,
+          "undefined": 0
+        },
+        "agreement_risk": {
+          "interval": [
+            0.10263929618768329,
+            0.2866264308939468
+          ],
+          "p05": 0.11212518740629686,
+          "p95": 0.2668918918918919,
+          "undefined": 0
+        },
+        "executable_coverage": {
+          "interval": [
+            0.8533786594144938,
+            0.9280601380964194
+          ],
+          "p05": 0.8602941176470589,
+          "p95": 0.9227476534421997,
+          "undefined": 0
+        },
+        "executable_risk": {
+          "interval": [
+            0.23598130841121495,
+            0.5163816940975746
+          ],
+          "p05": 0.2494172494172494,
+          "p95": 0.49406175771971494,
+          "undefined": 0
+        },
+        "gain": {
+          "interval": [
+            -0.6324324324324324,
+            -0.34317014772089477
+          ],
+          "p05": -0.6158564301552106,
+          "p95": -0.36245838311891704,
+          "undefined": 0
+        },
+        "learned_coverage": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "p05": 0.0,
+          "p95": 0.0,
+          "undefined": 0
+        },
+        "learned_risk": {
+          "interval": null,
+          "p05": null,
+          "p95": null,
+          "undefined": 10000
+        }
+      }
+    }
+  },
+  "decision": {
+    "agreement_feasible": false,
+    "gain": -0.2968349016253208,
+    "inconclusive": false,
+    "learned_feasible": false,
+    "net_matches": -347,
+    "net_range": [
+      -350,
+      -347
+    ],
+    "passes_conservative": false
+  },
+  "kind": "Locked original dev comparison. Limited releases counted as errors in risk.",
+  "outcomes": "159ef3762ceff05493bfe758c533ee84353d397cadc597131d41d65f0346fd30",
+  "paired": {
+    "all": {
+      "matched->withheld": 347,
+      "ungradable->withheld": 3,
+      "withheld->withheld": 705,
+      "wrong->withheld": 114
+    },
+    "bird": {
+      "matched->withheld": 105,
+      "ungradable->withheld": 3,
+      "withheld->withheld": 501,
+      "wrong->withheld": 60
+    },
+    "spider": {
+      "matched->withheld": 242,
+      "withheld->withheld": 204,
+      "wrong->withheld": 54
+    }
+  },
+  "pattern": {
+    "clusters": {
+      "bird": 429,
+      "spider": 159
+    },
+    "pooled": {
+      "agreement_coverage": {
+        "interval": [
+          0.3552480422713488,
+          0.4374714989086451
+        ],
+        "p05": 0.36158989899946836,
+        "p95": 0.43013138000853546,
+        "undefined": 0
+      },
+      "agreement_risk": {
+        "interval": [
+          0.19773683222358032,
+          0.3186000847596626
+        ],
+        "p05": 0.20545624291476694,
+        "p95": 0.3067754250642454,
+        "undefined": 0
+      },
+      "executable_coverage": {
+        "interval": [
+          0.6426368941508422,
+          0.7071808024325054
+        ],
+        "p05": 0.6479089154317476,
+        "p95": 0.7022963153150181,
+        "undefined": 0
+      },
+      "executable_risk": {
+        "interval": [
+          0.40179008938837335,
+          0.5077321977935636
+        ],
+        "p05": 0.40960887854522754,
+        "p95": 0.4989270247328997,
+        "undefined": 0
+      },
+      "gain": {
+        "interval": [
+          -0.3397908645712872,
+          -0.25093381900983147
+        ],
+        "p05": -0.3322582372606256,
+        "p95": -0.25776275997600484,
+        "undefined": 0
+      },
+      "learned_coverage": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "p05": 0.0,
+        "p95": 0.0,
+        "undefined": 0
+      },
+      "learned_risk": {
+        "interval": null,
+        "p05": null,
+        "p95": null,
+        "undefined": 10000
+      }
+    },
+    "within": {
+      "bird": {
+        "agreement_coverage": {
+          "interval": [
+            0.20435420457770578,
+            0.29985443959243085
+          ],
+          "p05": 0.21172526308117534,
+          "p95": 0.29114020531028095,
+          "undefined": 0
+        },
+        "agreement_risk": {
+          "interval": [
+            0.2798349190168762,
+            0.48905307838781337
+          ],
+          "p05": 0.29437877954920283,
+          "p95": 0.4695121951219512,
+          "undefined": 0
+        },
+        "executable_coverage": {
+          "interval": [
+            0.463138854679803,
+            0.5634812694917073
+          ],
+          "p05": 0.47160842559060034,
+          "p95": 0.5552373233352093,
+          "undefined": 0
+        },
+        "executable_risk": {
+          "interval": [
+            0.48529313199810753,
+            0.6334233782042669
+          ],
+          "p05": 0.4974044515014764,
+          "p95": 0.6216216216216216,
+          "undefined": 0
+        },
+        "gain": {
+          "interval": [
+            -0.20497768189811919,
+            -0.11199937791601867
+          ],
+          "p05": -0.19618165436005625,
+          "p95": -0.11889141914031684,
+          "undefined": 0
+        },
+        "learned_coverage": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "p05": 0.0,
+          "p95": 0.0,
+          "undefined": 0
+        },
+        "learned_risk": {
+          "interval": null,
+          "p05": null,
+          "p95": null,
+          "undefined": 10000
+        }
+      },
+      "spider": {
+        "agreement_coverage": {
+          "interval": [
+            0.5165267276244064,
+            0.6589316313080592
+          ],
+          "p05": 0.5294060202205882,
+          "p95": 0.6482416687489011,
+          "undefined": 0
+        },
+        "agreement_risk": {
+          "interval": [
+            0.11827956989247312,
+            0.2656719171669329
+          ],
+          "p05": 0.12734024239886477,
+          "p95": 0.25108521615370927,
+          "undefined": 0
+        },
+        "executable_coverage": {
+          "interval": [
+            0.8558139534883721,
+            0.9233584000470921
+          ],
+          "p05": 0.8617710583153347,
+          "p95": 0.9190652680168003,
+          "undefined": 0
+        },
+        "executable_risk": {
+          "interval": [
+            0.2995778317328677,
+            0.452609520770244
+          ],
+          "p05": 0.31020363893930675,
+          "p95": 0.4369585616039165,
+          "undefined": 0
+        },
+        "gain": {
+          "interval": [
+            -0.5626136049711683,
+            -0.39601521582084165
+          ],
+          "p05": -0.5509803921568628,
+          "p95": -0.410784676941316,
+          "undefined": 0
+        },
+        "learned_coverage": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "p05": 0.0,
+          "p95": 0.0,
+          "undefined": 0
+        },
+        "learned_risk": {
+          "interval": null,
+          "p05": null,
+          "p95": null,
+          "undefined": 10000
+        }
+      }
+    }
+  },
+  "repetitions": 10000,
+  "schemas": {
+    "battle_death": {
+      "agreement": {
+        "calls": 32,
+        "coverage": 0.5,
+        "match_yield": 0.375,
+        "matched": 6,
+        "mismatched": 2,
+        "n": 16,
+        "observed_wrong": 2,
+        "released": 8,
+        "risk": 0.25,
+        "ungradable": 0,
+        "upper_yield": 0.375,
+        "withheld": 8
+      },
+      "executable": {
+        "calls": 32,
+        "coverage": 0.75,
+        "match_yield": 0.4375,
+        "matched": 7,
+        "mismatched": 5,
+        "n": 16,
+        "observed_wrong": 5,
+        "released": 12,
+        "risk": 0.4166666666666667,
+        "ungradable": 0,
+        "upper_yield": 0.4375,
+        "withheld": 4
+      },
+      "learned": {
+        "calls": 32,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 16,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 16
+      }
+    },
+    "card_games": {
+      "agreement": {
+        "calls": 382,
+        "coverage": 0.2774869109947644,
+        "match_yield": 0.14659685863874344,
+        "matched": 28,
+        "mismatched": 25,
+        "n": 191,
+        "observed_wrong": 24,
+        "released": 53,
+        "risk": 0.4716981132075472,
+        "ungradable": 1,
+        "upper_yield": 0.1518324607329843,
+        "withheld": 138
+      },
+      "executable": {
+        "calls": 382,
+        "coverage": 0.5497382198952879,
+        "match_yield": 0.193717277486911,
+        "matched": 37,
+        "mismatched": 68,
+        "n": 191,
+        "observed_wrong": 65,
+        "released": 105,
+        "risk": 0.6476190476190476,
+        "ungradable": 3,
+        "upper_yield": 0.2094240837696335,
+        "withheld": 86
+      },
+      "learned": {
+        "calls": 382,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 191,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 191
+      }
+    },
+    "codebase_community": {
+      "agreement": {
+        "calls": 372,
+        "coverage": 0.3870967741935484,
+        "match_yield": 0.2849462365591398,
+        "matched": 53,
+        "mismatched": 19,
+        "n": 186,
+        "observed_wrong": 17,
+        "released": 72,
+        "risk": 0.2638888888888889,
+        "ungradable": 2,
+        "upper_yield": 0.2956989247311828,
+        "withheld": 114
+      },
+      "executable": {
+        "calls": 372,
+        "coverage": 0.7311827956989247,
+        "match_yield": 0.4032258064516129,
+        "matched": 75,
+        "mismatched": 61,
+        "n": 186,
+        "observed_wrong": 55,
+        "released": 136,
+        "risk": 0.4485294117647059,
+        "ungradable": 6,
+        "upper_yield": 0.43548387096774194,
+        "withheld": 50
+      },
+      "learned": {
+        "calls": 372,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 186,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 186
+      }
+    },
+    "cre_Doc_Template_Mgt": {
+      "agreement": {
+        "calls": 168,
+        "coverage": 0.7142857142857143,
+        "match_yield": 0.6309523809523809,
+        "matched": 53,
+        "mismatched": 7,
+        "n": 84,
+        "observed_wrong": 7,
+        "released": 60,
+        "risk": 0.11666666666666667,
+        "ungradable": 0,
+        "upper_yield": 0.6309523809523809,
+        "withheld": 24
+      },
+      "executable": {
+        "calls": 168,
+        "coverage": 0.9166666666666666,
+        "match_yield": 0.6904761904761905,
+        "matched": 58,
+        "mismatched": 19,
+        "n": 84,
+        "observed_wrong": 19,
+        "released": 77,
+        "risk": 0.24675324675324675,
+        "ungradable": 0,
+        "upper_yield": 0.6904761904761905,
+        "withheld": 7
+      },
+      "learned": {
+        "calls": 168,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 84,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 84
+      }
+    },
+    "employee_hire_evaluation": {
+      "agreement": {
+        "calls": 76,
+        "coverage": 0.8157894736842105,
+        "match_yield": 0.7105263157894737,
+        "matched": 27,
+        "mismatched": 4,
+        "n": 38,
+        "observed_wrong": 4,
+        "released": 31,
+        "risk": 0.12903225806451613,
+        "ungradable": 0,
+        "upper_yield": 0.7105263157894737,
+        "withheld": 7
+      },
+      "executable": {
+        "calls": 76,
+        "coverage": 1.0,
+        "match_yield": 0.7631578947368421,
+        "matched": 29,
+        "mismatched": 9,
+        "n": 38,
+        "observed_wrong": 9,
+        "released": 38,
+        "risk": 0.23684210526315788,
+        "ungradable": 0,
+        "upper_yield": 0.7631578947368421,
+        "withheld": 0
+      },
+      "learned": {
+        "calls": 76,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 38,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 38
+      }
+    },
+    "european_football_2": {
+      "agreement": {
+        "calls": 258,
+        "coverage": 0.21705426356589147,
+        "match_yield": 0.14728682170542637,
+        "matched": 19,
+        "mismatched": 9,
+        "n": 129,
+        "observed_wrong": 9,
+        "released": 28,
+        "risk": 0.32142857142857145,
+        "ungradable": 0,
+        "upper_yield": 0.14728682170542637,
+        "withheld": 101
+      },
+      "executable": {
+        "calls": 258,
+        "coverage": 0.4806201550387597,
+        "match_yield": 0.24806201550387597,
+        "matched": 32,
+        "mismatched": 30,
+        "n": 129,
+        "observed_wrong": 30,
+        "released": 62,
+        "risk": 0.4838709677419355,
+        "ungradable": 0,
+        "upper_yield": 0.24806201550387597,
+        "withheld": 67
+      },
+      "learned": {
+        "calls": 258,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 129,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 129
+      }
+    },
+    "museum_visit": {
+      "agreement": {
+        "calls": 36,
+        "coverage": 0.6111111111111112,
+        "match_yield": 0.5,
+        "matched": 9,
+        "mismatched": 2,
+        "n": 18,
+        "observed_wrong": 2,
+        "released": 11,
+        "risk": 0.18181818181818182,
+        "ungradable": 0,
+        "upper_yield": 0.5,
+        "withheld": 7
+      },
+      "executable": {
+        "calls": 36,
+        "coverage": 0.8333333333333334,
+        "match_yield": 0.5,
+        "matched": 9,
+        "mismatched": 6,
+        "n": 18,
+        "observed_wrong": 6,
+        "released": 15,
+        "risk": 0.4,
+        "ungradable": 0,
+        "upper_yield": 0.5,
+        "withheld": 3
+      },
+      "learned": {
+        "calls": 36,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 18,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 18
+      }
+    },
+    "network_1": {
+      "agreement": {
+        "calls": 112,
+        "coverage": 0.5178571428571429,
+        "match_yield": 0.5,
+        "matched": 28,
+        "mismatched": 1,
+        "n": 56,
+        "observed_wrong": 1,
+        "released": 29,
+        "risk": 0.034482758620689655,
+        "ungradable": 0,
+        "upper_yield": 0.5,
+        "withheld": 27
+      },
+      "executable": {
+        "calls": 112,
+        "coverage": 0.9285714285714286,
+        "match_yield": 0.6785714285714286,
+        "matched": 38,
+        "mismatched": 14,
+        "n": 56,
+        "observed_wrong": 14,
+        "released": 52,
+        "risk": 0.2692307692307692,
+        "ungradable": 0,
+        "upper_yield": 0.6785714285714286,
+        "withheld": 4
+      },
+      "learned": {
+        "calls": 112,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 56,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 56
+      }
+    },
+    "poker_player": {
+      "agreement": {
+        "calls": 80,
+        "coverage": 0.875,
+        "match_yield": 0.825,
+        "matched": 33,
+        "mismatched": 2,
+        "n": 40,
+        "observed_wrong": 2,
+        "released": 35,
+        "risk": 0.05714285714285714,
+        "ungradable": 0,
+        "upper_yield": 0.825,
+        "withheld": 5
+      },
+      "executable": {
+        "calls": 80,
+        "coverage": 0.925,
+        "match_yield": 0.85,
+        "matched": 34,
+        "mismatched": 3,
+        "n": 40,
+        "observed_wrong": 3,
+        "released": 37,
+        "risk": 0.08108108108108109,
+        "ungradable": 0,
+        "upper_yield": 0.85,
+        "withheld": 3
+      },
+      "learned": {
+        "calls": 80,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 40,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 40
+      }
+    },
+    "real_estate_properties": {
+      "agreement": {
+        "calls": 8,
+        "coverage": 0.5,
+        "match_yield": 0.25,
+        "matched": 1,
+        "mismatched": 1,
+        "n": 4,
+        "observed_wrong": 1,
+        "released": 2,
+        "risk": 0.5,
+        "ungradable": 0,
+        "upper_yield": 0.25,
+        "withheld": 2
+      },
+      "executable": {
+        "calls": 8,
+        "coverage": 1.0,
+        "match_yield": 0.5,
+        "matched": 2,
+        "mismatched": 2,
+        "n": 4,
+        "observed_wrong": 2,
+        "released": 4,
+        "risk": 0.5,
+        "ungradable": 0,
+        "upper_yield": 0.5,
+        "withheld": 0
+      },
+      "learned": {
+        "calls": 8,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 4,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 4
+      }
+    },
+    "thrombosis_prediction": {
+      "agreement": {
+        "calls": 326,
+        "coverage": 0.09202453987730061,
+        "match_yield": 0.03067484662576687,
+        "matched": 5,
+        "mismatched": 10,
+        "n": 163,
+        "observed_wrong": 10,
+        "released": 15,
+        "risk": 0.6666666666666666,
+        "ungradable": 0,
+        "upper_yield": 0.03067484662576687,
+        "withheld": 148
+      },
+      "executable": {
+        "calls": 326,
+        "coverage": 0.25766871165644173,
+        "match_yield": 0.05521472392638037,
+        "matched": 9,
+        "mismatched": 33,
+        "n": 163,
+        "observed_wrong": 33,
+        "released": 42,
+        "risk": 0.7857142857142857,
+        "ungradable": 0,
+        "upper_yield": 0.05521472392638037,
+        "withheld": 121
+      },
+      "learned": {
+        "calls": 326,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 163,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 163
+      }
+    },
+    "tvshow": {
+      "agreement": {
+        "calls": 124,
+        "coverage": 0.6451612903225806,
+        "match_yield": 0.5483870967741935,
+        "matched": 34,
+        "mismatched": 6,
+        "n": 62,
+        "observed_wrong": 6,
+        "released": 40,
+        "risk": 0.15,
+        "ungradable": 0,
+        "upper_yield": 0.5483870967741935,
+        "withheld": 22
+      },
+      "executable": {
+        "calls": 124,
+        "coverage": 0.9193548387096774,
+        "match_yield": 0.6451612903225806,
+        "matched": 40,
+        "mismatched": 17,
+        "n": 62,
+        "observed_wrong": 17,
+        "released": 57,
+        "risk": 0.2982456140350877,
+        "ungradable": 0,
+        "upper_yield": 0.6451612903225806,
+        "withheld": 5
+      },
+      "learned": {
+        "calls": 124,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 62,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 62
+      }
+    },
+    "world_1": {
+      "agreement": {
+        "calls": 240,
+        "coverage": 0.36666666666666664,
+        "match_yield": 0.20833333333333334,
+        "matched": 25,
+        "mismatched": 19,
+        "n": 120,
+        "observed_wrong": 19,
+        "released": 44,
+        "risk": 0.4318181818181818,
+        "ungradable": 0,
+        "upper_yield": 0.20833333333333334,
+        "withheld": 76
+      },
+      "executable": {
+        "calls": 240,
+        "coverage": 0.875,
+        "match_yield": 0.2916666666666667,
+        "matched": 35,
+        "mismatched": 70,
+        "n": 120,
+        "observed_wrong": 70,
+        "released": 105,
+        "risk": 0.6666666666666666,
+        "ungradable": 0,
+        "upper_yield": 0.2916666666666667,
+        "withheld": 15
+      },
+      "learned": {
+        "calls": 240,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 120,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 120
+      }
+    },
+    "wta_1": {
+      "agreement": {
+        "calls": 124,
+        "coverage": 0.5806451612903226,
+        "match_yield": 0.41935483870967744,
+        "matched": 26,
+        "mismatched": 10,
+        "n": 62,
+        "observed_wrong": 10,
+        "released": 36,
+        "risk": 0.2777777777777778,
+        "ungradable": 0,
+        "upper_yield": 0.41935483870967744,
+        "withheld": 26
+      },
+      "executable": {
+        "calls": 124,
+        "coverage": 0.7903225806451613,
+        "match_yield": 0.46774193548387094,
+        "matched": 29,
+        "mismatched": 20,
+        "n": 62,
+        "observed_wrong": 20,
+        "released": 49,
+        "risk": 0.40816326530612246,
+        "ungradable": 0,
+        "upper_yield": 0.46774193548387094,
+        "withheld": 13
+      },
+      "learned": {
+        "calls": 124,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 62,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 62
+      }
+    }
+  },
+  "seal": "0f70f7748618b22d42711d6cd38353e0aa0f4164fbfb2026a7ebbcd58fc814b7",
+  "secondary": {
+    "bird": {
+      "learned_at_agreement_count": {
+        "calls": 1338,
+        "matched": 102,
+        "released": 168
+      },
+      "random_withholding": {
+        "agreement": {
+          "fraction_ge": 0.0,
+          "interval": [
+            65.0,
+            84.0
+          ],
+          "mean_matches": 74.5012,
+          "released": 168
+        },
+        "executable": {
+          "fraction_ge": 1.0,
+          "interval": [
+            153.0,
+            153.0
+          ],
+          "mean_matches": 153.0,
+          "released": 345
+        },
+        "learned": {
+          "fraction_ge": 1.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "mean_matches": 0.0,
+          "released": 0
+        }
+      }
+    },
+    "spider": {
+      "learned_at_agreement_count": {
+        "calls": 1000,
+        "matched": 223,
+        "released": 296
+      },
+      "random_withholding": {
+        "agreement": {
+          "fraction_ge": 0.0,
+          "interval": [
+            177.0,
+            196.0
+          ],
+          "mean_matches": 186.4734,
+          "released": 296
+        },
+        "executable": {
+          "fraction_ge": 1.0,
+          "interval": [
+            281.0,
+            281.0
+          ],
+          "mean_matches": 281.0,
+          "released": 446
+        },
+        "learned": {
+          "fraction_ge": 1.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "mean_matches": 0.0,
+          "released": 0
+        }
+      }
+    }
+  },
+  "seed": 42,
+  "selector": {
+    "calibration_matched": 0,
+    "calibration_released": 0,
+    "cutoff": 2.0,
+    "development_hash": "7bfd7f7aac5d096b0c4a558cfa653bef2d5459f45a253e1a07b6b064b7a036e7",
+    "lock": "51701db4ba5c2737f205e6d902ffd5d9115bc562bd80e81ce2c1dba34db49611",
+    "roster_hash": "ed098575540c8264c06249acc0d6e2dc9515c214ce0171f8265c7819be8a1f46",
+    "used": {
+      "calibrate": 99,
+      "fit": 136
+    },
+    "versions": [
+      "3.14.8",
+      "3.50.4",
+      "2.5.4"
+    ]
+  },
+  "shared_patterns": {
+    "macro": {
+      "agreement_coverage": 0.27261593879180673,
+      "agreement_risk": 0.3423096298007063,
+      "executable_coverage": 0.5518626235226168,
+      "executable_risk": 0.5618324229412709,
+      "gain": -0.1792968777062114,
+      "learned_coverage": 0.0,
+      "learned_risk": null
+    },
+    "pooled": {
+      "agreement_coverage": {
+        "interval": [
+          0.35217290460007794,
+          0.4411308308480942
+        ],
+        "p05": 0.3586288851343548,
+        "p95": 0.4339152570166436,
+        "undefined": 0
+      },
+      "agreement_risk": {
+        "interval": [
+          0.19632723340006905,
+          0.3230758232260858
+        ],
+        "p05": 0.2041495595293295,
+        "p95": 0.30979880380922437,
+        "undefined": 0
+      },
+      "executable_coverage": {
+        "interval": [
+          0.6413224098067077,
+          0.7087521048418093
+        ],
+        "p05": 0.6469011237406459,
+        "p95": 0.7031476717805509,
+        "undefined": 0
+      },
+      "executable_risk": {
+        "interval": [
+          0.39699519383011467,
+          0.5117595813047975
+        ],
+        "p05": 0.40557553190524087,
+        "p95": 0.502766319845443,
+        "undefined": 0
+      },
+      "gain": {
+        "interval": [
+          -0.34571192994572275,
+          -0.24707428690866876
+        ],
+        "p05": -0.33748963900175327,
+        "p95": -0.2542528645785778,
+        "undefined": 0
+      },
+      "learned_coverage": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "p05": 0.0,
+        "p95": 0.0,
+        "undefined": 0
+      },
+      "learned_risk": {
+        "interval": null,
+        "p05": null,
+        "p95": null,
+        "undefined": 10000
+      }
+    },
+    "shared": 13,
+    "unique": 575
+  },
+  "summary": {
+    "all": {
+      "agreement": {
+        "calls": 2338,
+        "coverage": 0.39692044482463645,
+        "match_yield": 0.2968349016253208,
+        "matched": 347,
+        "mismatched": 117,
+        "n": 1169,
+        "observed_wrong": 114,
+        "released": 464,
+        "risk": 0.2521551724137931,
+        "ungradable": 3,
+        "upper_yield": 0.2994011976047904,
+        "withheld": 705
+      },
+      "executable": {
+        "calls": 2338,
+        "coverage": 0.6766467065868264,
+        "match_yield": 0.3712574850299401,
+        "matched": 434,
+        "mismatched": 357,
+        "n": 1169,
+        "observed_wrong": 348,
+        "released": 791,
+        "risk": 0.45132743362831856,
+        "ungradable": 9,
+        "upper_yield": 0.378956372968349,
+        "withheld": 378
+      },
+      "learned": {
+        "calls": 2338,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 1169,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 1169
+      }
+    },
+    "bird": {
+      "agreement": {
+        "calls": 1338,
+        "coverage": 0.25112107623318386,
+        "match_yield": 0.15695067264573992,
+        "matched": 105,
+        "mismatched": 63,
+        "n": 669,
+        "observed_wrong": 60,
+        "released": 168,
+        "risk": 0.375,
+        "ungradable": 3,
+        "upper_yield": 0.16143497757847533,
+        "withheld": 501
+      },
+      "executable": {
+        "calls": 1338,
+        "coverage": 0.515695067264574,
+        "match_yield": 0.22869955156950672,
+        "matched": 153,
+        "mismatched": 192,
+        "n": 669,
+        "observed_wrong": 183,
+        "released": 345,
+        "risk": 0.5565217391304348,
+        "ungradable": 9,
+        "upper_yield": 0.242152466367713,
+        "withheld": 324
+      },
+      "learned": {
+        "calls": 1338,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 669,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 669
+      }
+    },
+    "spider": {
+      "agreement": {
+        "calls": 1000,
+        "coverage": 0.592,
+        "match_yield": 0.484,
+        "matched": 242,
+        "mismatched": 54,
+        "n": 500,
+        "observed_wrong": 54,
+        "released": 296,
+        "risk": 0.18243243243243243,
+        "ungradable": 0,
+        "upper_yield": 0.484,
+        "withheld": 204
+      },
+      "executable": {
+        "calls": 1000,
+        "coverage": 0.892,
+        "match_yield": 0.562,
+        "matched": 281,
+        "mismatched": 165,
+        "n": 500,
+        "observed_wrong": 165,
+        "released": 446,
+        "risk": 0.36995515695067266,
+        "ungradable": 0,
+        "upper_yield": 0.562,
+        "withheld": 54
+      },
+      "learned": {
+        "calls": 1000,
+        "coverage": 0.0,
+        "match_yield": 0.0,
+        "matched": 0,
+        "mismatched": 0,
+        "n": 500,
+        "observed_wrong": 0,
+        "released": 0,
+        "risk": null,
+        "ungradable": 0,
+        "upper_yield": 0.0,
+        "withheld": 500
+      }
+    }
+  }
+}

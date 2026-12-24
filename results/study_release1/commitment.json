@@ -1,0 +1,11 @@
+{
+  "code": {
+    "release_collect.py": "72adbf11588ac46cfb2bccd2ca46a77bded80f2a71d26dc0a40814c002987e6c",
+    "release_eval.py": "8ff19864a77a5818725b9c5273893a818952324bd48e073f1528f3d3f61fccc4",
+    "release_limits.py": "510cf6d4f90cfe5b59943dda915d1bb41518b7f652090e35d5a8ca30b8346627",
+    "release_metrics.py": "7851a302024d53767242075d0d67a75892ef89084e5605cf13062e1b76b688c0"
+  },
+  "decisions": "30dea9d1b1d9a2c0b70b540ce6c5c5e39e407d0ec0a87073c81bdb2afc6df296",
+  "lock": "51701db4ba5c2737f205e6d902ffd5d9115bc562bd80e81ce2c1dba34db49611",
+  "selector": "cc8319f64942eedc6d8bcbaf02f3040b5fa66d3834b978a1f8afb6d45d66e6fc"
+}

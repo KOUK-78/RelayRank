@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "bird": {
+      "counts": {
+        "instruction_limit": 3,
+        "ok": 1529,
+        "row_limit": 2
+      },
+      "failures": {
+        "bird:384": "row_limit",
+        "bird:406": "row_limit",
+        "bird:518": "instruction_limit",
+        "bird:596": "instruction_limit",
+        "bird:701": "instruction_limit"
+      }
+    },
+    "spider": {
+      "counts": {
+        "ok": 1034
+      },
+      "failures": {}
+    }
+  },
+  "sqlite": "3.50.4"
+}

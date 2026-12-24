@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets when using the associated experiments."
+title: "RelayRank"
+type: software
+authors:
+  - name: "KOUK-78"
+repository-code: "https://github.com/KOUK-78/RelayRank"
+license: MIT
+keywords:
+  - text-to-sql
+  - selective prediction
+  - query verification
+  - model routing
+abstract: "Local experiments on SQL generation with a fixed model-call budget and the option to withhold an answer."

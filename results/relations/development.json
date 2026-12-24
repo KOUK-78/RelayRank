@@ -1,0 +1,7092 @@
+{
+  "arms": {
+    "summary": {
+      "hybrid": {
+        "calls": 47,
+        "coverage": 0.875,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 5,
+          "released": 35
+        },
+        "target_met": true,
+        "verified": 35,
+        "verified_by": {
+          "draft_registered": 11,
+          "revision_registered": 2,
+          "search": 22
+        },
+        "withheld": 5,
+        "wrong": 0,
+        "yield_rate": 0.875
+      },
+      "random24": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      },
+      "raw": {
+        "calls": 75,
+        "coverage": 0.175,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 32,
+          "released": 7,
+          "revision_unavailable": 1
+        },
+        "target_met": false,
+        "verified": 7,
+        "verified_by": {
+          "draft_raw": 4,
+          "revision_raw": 3
+        },
+        "withheld": 33,
+        "wrong": 0,
+        "yield_rate": 0.175
+      },
+      "registered": {
+        "calls": 68,
+        "coverage": 0.45,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 21,
+          "released": 18,
+          "revision_unavailable": 1
+        },
+        "target_met": false,
+        "verified": 18,
+        "verified_by": {
+          "draft_registered": 11,
+          "revision_registered": 7
+        },
+        "withheld": 22,
+        "wrong": 0,
+        "yield_rate": 0.45
+      },
+      "search12": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      },
+      "search24": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      },
+      "search4": {
+        "calls": 0,
+        "coverage": 0.35,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 26,
+          "released": 14
+        },
+        "target_met": false,
+        "verified": 14,
+        "verified_by": {
+          "search": 14
+        },
+        "withheld": 26,
+        "wrong": 0,
+        "yield_rate": 0.35
+      },
+      "search8": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      }
+    },
+    "vs_registered": {
+      "by_type": {
+        "clean": 2,
+        "closed": 0,
+        "delivered": 0,
+        "double": 2,
+        "first": 1,
+        "free": 0,
+        "halls": 0,
+        "late": 0,
+        "long": 1,
+        "losses": 0,
+        "mixed": 2,
+        "only": 1,
+        "peak": 1,
+        "repeat": 2,
+        "rotation": 2,
+        "stable": 0,
+        "total": 1,
+        "transfer": 0,
+        "untagged": 2,
+        "window": 0
+      },
+      "transitions": {
+        "verified_to_verified": 18,
+        "withheld_to_verified": 17,
+        "withheld_to_withheld": 5
+      }
+    },
+    "vs_search": {
+      "by_type": {
+        "clean": 0,
+        "closed": 2,
+        "delivered": 0,
+        "double": 0,
+        "first": 0,
+        "free": 0,
+        "halls": 0,
+        "late": 2,
+        "long": 0,
+        "losses": 1,
+        "mixed": 0,
+        "only": 0,
+        "peak": 0,
+        "repeat": 0,
+        "rotation": 0,
+        "stable": 0,
+        "total": 0,
+        "transfer": 0,
+        "untagged": 0,
+        "window": 0
+      },
+      "transitions": {
+        "verified_to_verified": 30,
+        "withheld_to_verified": 5,
+        "withheld_to_withheld": 5
+      }
+    }
+  },
+  "errors": 0,
+  "generations": 75,
+  "previous": {
+    "summary": {
+      "hybrid": {
+        "calls": 47,
+        "coverage": 0.875,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 5,
+          "released": 35
+        },
+        "target_met": true,
+        "verified": 35,
+        "verified_by": {
+          "draft_registered": 11,
+          "revision_registered": 2,
+          "search": 22
+        },
+        "withheld": 5,
+        "wrong": 0,
+        "yield_rate": 0.875
+      },
+      "random24": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      },
+      "raw": {
+        "calls": 75,
+        "coverage": 0.175,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 32,
+          "released": 7,
+          "revision_unavailable": 1
+        },
+        "target_met": false,
+        "verified": 7,
+        "verified_by": {
+          "draft_raw": 4,
+          "revision_raw": 3
+        },
+        "withheld": 33,
+        "wrong": 0,
+        "yield_rate": 0.175
+      },
+      "registered": {
+        "calls": 68,
+        "coverage": 0.45,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 21,
+          "released": 18,
+          "revision_unavailable": 1
+        },
+        "target_met": false,
+        "verified": 18,
+        "verified_by": {
+          "draft_registered": 11,
+          "revision_registered": 7
+        },
+        "withheld": 22,
+        "wrong": 0,
+        "yield_rate": 0.45
+      },
+      "search12": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      },
+      "search24": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      },
+      "search4": {
+        "calls": 0,
+        "coverage": 0.35,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 26,
+          "released": 14
+        },
+        "target_met": false,
+        "verified": 14,
+        "verified_by": {
+          "search": 14
+        },
+        "withheld": 26,
+        "wrong": 0,
+        "yield_rate": 0.35
+      },
+      "search8": {
+        "calls": 0,
+        "coverage": 0.75,
+        "n": 40,
+        "risk": 0.0,
+        "states": {
+          "public_withheld": 10,
+          "released": 30
+        },
+        "target_met": true,
+        "verified": 30,
+        "verified_by": {
+          "search": 30
+        },
+        "withheld": 10,
+        "wrong": 0,
+        "yield_rate": 0.75
+      }
+    },
+    "vs_registered": {
+      "by_type": {
+        "clean": 2,
+        "closed": 0,
+        "delivered": 0,
+        "double": 2,
+        "first": 1,
+        "free": 0,
+        "halls": 0,
+        "late": 0,
+        "long": 1,
+        "losses": 0,
+        "mixed": 2,
+        "only": 1,
+        "peak": 1,
+        "repeat": 2,
+        "rotation": 2,
+        "stable": 0,
+        "total": 1,
+        "transfer": 0,
+        "untagged": 2,
+        "window": 0
+      },
+      "transitions": {
+        "verified_to_verified": 18,
+        "withheld_to_verified": 17,
+        "withheld_to_withheld": 5
+      }
+    },
+    "vs_search": {
+      "by_type": {
+        "clean": 0,
+        "closed": 2,
+        "delivered": 0,
+        "double": 0,
+        "first": 0,
+        "free": 0,
+        "halls": 0,
+        "late": 2,
+        "long": 0,
+        "losses": 1,
+        "mixed": 0,
+        "only": 0,
+        "peak": 0,
+        "repeat": 0,
+        "rotation": 0,
+        "stable": 0,
+        "total": 0,
+        "transfer": 0,
+        "untagged": 0,
+        "window": 0
+      },
+      "transitions": {
+        "verified_to_verified": 30,
+        "withheld_to_verified": 5,
+        "withheld_to_withheld": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "246afd0d26d06dd59b7c77131c4e5b13d2bdbf6209ea8e02d889c14a4713233a",
+      "stage": "revision_raw",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "8c4618446ffa9e4f46519ff1afe0f81dffe66fe49e8ebed252c1c7509875d949",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "93bedc896d3466d514cf9b414a726d015d8c6f89613f1322d4185ec0b506b5dc",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "58feecdd1bbef4a2fdc2501da511554a932b9e7e1271d385776114047edcb77f",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "93bedc896d3466d514cf9b414a726d015d8c6f89613f1322d4185ec0b506b5dc",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b788cd0c7d8f7366250f92dc28a080962e65c6aac5d9c30ff0771279d9a89e8e",
+      "stage": "search",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "58feecdd1bbef4a2fdc2501da511554a932b9e7e1271d385776114047edcb77f",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "parcel.delivered",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "c32bb2b21d167bad448a56af0b98c86a6b9fe9ccb7d72abd9d3d6ab1d8da6c6f",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "c32bb2b21d167bad448a56af0b98c86a6b9fe9ccb7d72abd9d3d6ab1d8da6c6f",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2958670fe07857edfcbc782e319db63a759f83fd76462e310cdf523c8407b833",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2958670fe07857edfcbc782e319db63a759f83fd76462e310cdf523c8407b833",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "parcel.late",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "f764fd5e0c435d6b756845048109976118a0a4029ece2e2832d5ee3a41eb006f",
+      "stage": "draft_raw",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "0d0f493f460c6d4bd5bf215a2a038e9073aef6f1257cf68e3035a3d479149e9f",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1595750b6b9d83edd384f66f5ce79513b03c9531958d0d7e47b7f535eea8c685",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1595750b6b9d83edd384f66f5ce79513b03c9531958d0d7e47b7f535eea8c685",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "58038ccd40d5d1fb29dc34175a2544b9e2348baba41c7560ef5427d2156763db",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1595750b6b9d83edd384f66f5ce79513b03c9531958d0d7e47b7f535eea8c685",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "0d0f493f460c6d4bd5bf215a2a038e9073aef6f1257cf68e3035a3d479149e9f",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "339c3c9c288ee46b56c4e790fd426830d27cc076f0cc6700ffa2fc7856003b2c",
+      "stage": "revision_raw",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "e57e43b189de554f87d3e97775ba75e3821bae85dd8cab0622ceecfa9158c9a6",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1595750b6b9d83edd384f66f5ce79513b03c9531958d0d7e47b7f535eea8c685",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1595750b6b9d83edd384f66f5ce79513b03c9531958d0d7e47b7f535eea8c685",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "58038ccd40d5d1fb29dc34175a2544b9e2348baba41c7560ef5427d2156763db",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1595750b6b9d83edd384f66f5ce79513b03c9531958d0d7e47b7f535eea8c685",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "e57e43b189de554f87d3e97775ba75e3821bae85dd8cab0622ceecfa9158c9a6",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "festival.halls",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bc84e557a8c51d98950bc61c4fb133b455f6684b3edb129f469a6325ed0f1051",
+      "stage": "search",
+      "state": "released",
+      "task": "festival.double",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "161bcc08fe3c97bbc0f2dac72d968aec1ae89169922225e915ec0ac1bb981600",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "13949b2ec509fa1f9f0e207f2a9054c25ec879243530c146a6e5fa41057a586f",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "161bcc08fe3c97bbc0f2dac72d968aec1ae89169922225e915ec0ac1bb981600",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "fd0afb415b605553a09e8b991580c8ffcee691f08cd7c4acf48846f93204e190",
+      "stage": "search",
+      "state": "released",
+      "task": "meter.peak",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "hybrid",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "hybrid",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "meter.stable",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "48ce09ad13fa6f3cca2ba9cb4f19467fa1698ed18d1445b8879c872bf97a5ac0",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "missing",
+      "state": "revision_unavailable",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "missing",
+      "state": "revision_unavailable",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4edb07f574e5b227a4aa1e1e6639f0e342c93bee6a4b731852ae84470ae6e1c6",
+      "stage": "search",
+      "state": "released",
+      "task": "press.only",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4d225a9d6264d6de7830318b889ac0b2609b7310feacf695e8443843aeff6989",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4d225a9d6264d6de7830318b889ac0b2609b7310feacf695e8443843aeff6989",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4d3395395d0bdc245e4ff191e25a03977bb1b3070dcd3797dd6699d596ec4a68",
+      "stage": "search",
+      "state": "released",
+      "task": "press.untagged",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "9b358d69686407a8fba0df444d3c6672d8a72e53d104ce1e5765d7cac2a9da1a",
+      "stage": "draft_raw",
+      "state": "released",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "41b73987083889030d8d7654dbf0f14228753cc861604cc334563e43cc5c78c1",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "41b73987083889030d8d7654dbf0f14228753cc861604cc334563e43cc5c78c1",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "154dfdf3c3616137ba96fb6e8566790057b9dd74a4821fbfd49e0c47d170e373",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "154dfdf3c3616137ba96fb6e8566790057b9dd74a4821fbfd49e0c47d170e373",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "trail.closed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "hybrid",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "hybrid",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "trail.free",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "631b2d7e12d4d65ed4b187520824dff5148d67e86d8ddd3c7fcb8f4782261757",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "a8c4c1c9cd876d5d241fb5e890602e48d3c2a45dde501a3b6e30959aec386ec6",
+      "stage": "revision_raw",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bdfc92a0b1967acef3fef75a070c040d95eada5a7e220deba01cfd48d4f183db",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "631b2d7e12d4d65ed4b187520824dff5148d67e86d8ddd3c7fcb8f4782261757",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ee2da261e34fc949c0b2aa7dc2a9085a074e918cded5bcc03a6bb4c372755b07",
+      "stage": "search",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "bdfc92a0b1967acef3fef75a070c040d95eada5a7e220deba01cfd48d4f183db",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "league.total",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "hybrid",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "search"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4a4a9aa7cd446118c6ff1beb57a79bc90e84de8dbb9b3854ef784103a514f050",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search8",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search12",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "random24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search24",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "4a4a9aa7cd446118c6ff1beb57a79bc90e84de8dbb9b3854ef784103a514f050",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "league.losses",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ba9f5bb36f94d5123eb27679a2b2ca267848ca27f1263b3b10492498353e70c0",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "cc6d6fa2d504826b48c7ed1d42bdee9c93b01b577fddc34289358d932fba32d6",
+      "stage": "draft_raw",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "0aef5cd25a7f4476464360da5c32e9d8aac4c34c5a6decf904982ac92b688ce0",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ba9f5bb36f94d5123eb27679a2b2ca267848ca27f1263b3b10492498353e70c0",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "f9d77c0a358eb9f85ca5851dd5281c9fef134c583ab2ac669c18aacfbc9a0923",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "0aef5cd25a7f4476464360da5c32e9d8aac4c34c5a6decf904982ac92b688ce0",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "audio.long",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "8e059a3ab239b597a297d8e18fe6cd1964cc64e5ff578bc24dc86780c45affd2",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "8e059a3ab239b597a297d8e18fe6cd1964cc64e5ff578bc24dc86780c45affd2",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2f712d9b70fe8ccec09cb62022686746dab873146d4b3f6a56fe5b72b9eea69f",
+      "stage": "search",
+      "state": "released",
+      "task": "audio.repeat",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "b1619175622917b436f65794aa479108bff4e0fe8b289cdc2362e4cdd96f295d",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.rotation",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "a6b23b55f609d4f2a4602007b3fbdf96f801d10719c409e313e62e3da8c2e08b",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "raw",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "279019d73348fe8fde0fb555ad99b6fb21aa589712dc7edf6a44212846eef157",
+      "stage": "draft_raw",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "403d051d14de71e20c1143b5ac7fb9b3c8efa014825758b553b6a88f41aa860f",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "a6b23b55f609d4f2a4602007b3fbdf96f801d10719c409e313e62e3da8c2e08b",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "39ee72331b50835da6517a8ce46a6c57f6a9173efbaf1991baa71516b28e120a",
+      "stage": "search",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "403d051d14de71e20c1143b5ac7fb9b3c8efa014825758b553b6a88f41aa860f",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "garden.first",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "8142471d212b874488cdd39499b92788defa55b91c2177df1ef1b41684ae3a23",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "8142471d212b874488cdd39499b92788defa55b91c2177df1ef1b41684ae3a23",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "1cd98c02dcc35bf5b605022124cb44682738ad4dcbea755d1d09ff6164038f34",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.clean",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "2fc4d95b84f38a5f017f69c32dd4d35e8af48af3a5ec2aceeceea814eb0d535c",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "registered",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_registered"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "2fc4d95b84f38a5f017f69c32dd4d35e8af48af3a5ec2aceeceea814eb0d535c",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "ac53667a9e81a3a11e53a13db3178646a64c03fdbdc17373202ab8de4d47c1b1",
+      "stage": "search",
+      "state": "released",
+      "task": "workshop.mixed",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "607ef6d1a88b777252a6ac535afe13f49bc751842ef3c59a212a1abdaefeac15",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "a718dd459524b74d0818b99b32b0f3a72b6a6941d46d7053960a1aaffab53f1d",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search4",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "22950faa74a498631a729ef99bea45f155a19a60ec8e1bd751b66bc284b314f8",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "a718dd459524b74d0818b99b32b0f3a72b6a6941d46d7053960a1aaffab53f1d",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "transit.window",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "ed9be6bf5ba642719d60e934e15e9528f48c5dd2ca8d8ac7d6342fba96246cf1",
+      "stage": "revision_registered",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "revision_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen2:7b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_registered"
+        },
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 2,
+      "outcome": "withheld",
+      "policy": "raw",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": false,
+          "stage": "draft_raw"
+        },
+        {
+          "public": false,
+          "stage": "revision_raw"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "registered",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "5009bf7929902e8bd9ffa950655d29d03c6419614a48fa31ee43cff33b2ef15e",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "outcome": "withheld",
+      "policy": "search4",
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": null,
+      "stage": "none",
+      "state": "public_withheld",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": false,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search8",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search12",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "random24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 0,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "search24",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "efcb7a0d17e4be147d514b69b273ccc019c5df89a95afbc02014002fac8df0a0",
+      "stage": "search",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "search"
+        }
+      ]
+    },
+    {
+      "calls": 1,
+      "misses": 0,
+      "outcome": "verified",
+      "policy": "hybrid",
+      "previous_misses": 0,
+      "source": "qwen3:8b",
+      "split": "development",
+      "sql_hash": "5009bf7929902e8bd9ffa950655d29d03c6419614a48fa31ee43cff33b2ef15e",
+      "stage": "draft_registered",
+      "state": "released",
+      "task": "transit.transfer",
+      "trace": [
+        {
+          "public": true,
+          "stage": "draft_registered"
+        }
+      ]
+    }
+  ],
+  "searches": {
+    "audio.long": {
+      "compatible": 31,
+      "primitives": 2362,
+      "signatures": 96
+    },
+    "audio.repeat": {
+      "compatible": 6,
+      "primitives": 2362,
+      "signatures": 98
+    },
+    "festival.double": {
+      "compatible": 1,
+      "primitives": 1444,
+      "signatures": 84
+    },
+    "festival.halls": {
+      "compatible": 16,
+      "primitives": 1444,
+      "signatures": 84
+    },
+    "garden.first": {
+      "compatible": 17,
+      "primitives": 1444,
+      "signatures": 84
+    },
+    "garden.rotation": {
+      "compatible": 1,
+      "primitives": 2362,
+      "signatures": 96
+    },
+    "league.losses": {
+      "compatible": 0,
+      "primitives": 415,
+      "signatures": 78
+    },
+    "league.total": {
+      "compatible": 17,
+      "primitives": 650,
+      "signatures": 90
+    },
+    "meter.peak": {
+      "compatible": 24,
+      "primitives": 650,
+      "signatures": 81
+    },
+    "meter.stable": {
+      "compatible": 0,
+      "primitives": 415,
+      "signatures": 50
+    },
+    "parcel.delivered": {
+      "compatible": 3,
+      "primitives": 2362,
+      "signatures": 124
+    },
+    "parcel.late": {
+      "compatible": 0,
+      "primitives": 1444,
+      "signatures": 84
+    },
+    "press.only": {
+      "compatible": 2,
+      "primitives": 650,
+      "signatures": 58
+    },
+    "press.untagged": {
+      "compatible": 44,
+      "primitives": 415,
+      "signatures": 45
+    },
+    "trail.closed": {
+      "compatible": 0,
+      "primitives": 2362,
+      "signatures": 115
+    },
+    "trail.free": {
+      "compatible": 0,
+      "primitives": 3502,
+      "signatures": 168
+    },
+    "transit.transfer": {
+      "compatible": 1,
+      "primitives": 1444,
+      "signatures": 65
+    },
+    "transit.window": {
+      "compatible": 6,
+      "primitives": 3502,
+      "signatures": 131
+    },
+    "workshop.clean": {
+      "compatible": 4,
+      "primitives": 1444,
+      "signatures": 70
+    },
+    "workshop.mixed": {
+      "compatible": 2,
+      "primitives": 1444,
+      "signatures": 70
+    }
+  }
+}

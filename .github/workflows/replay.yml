@@ -1,5 +1,8 @@
 name: Verify RelayRank replay
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
+concurrency:
+  group: relayrank-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -51,6 +54,13 @@ jobs:
             Get-Content -LiteralPath $src.FullName -Raw -Encoding utf8 | node --input-type=module --check
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           }
+      - name: Save interactive replay report
+        uses: actions/upload-artifact@v4
+        with:
+          name: relayrank-replay
+          path: runtime-dashboard.html
+          if-no-files-found: error
+          retention-days: 14
   container:
     runs-on: ubuntu-latest
     timeout-minutes: 12

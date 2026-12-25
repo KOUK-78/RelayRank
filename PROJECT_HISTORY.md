@@ -15,3 +15,7 @@ These studies answer different questions. Their success rates use different deno
 ## 24 December 2026 · Release candidate
 
 The release separates offline application checks, aggregate statistical replay and private data collection. It preserves the original study plans, the negative results and the fitted-policy limitations. The [reproduction guide](docs/REPRODUCE.md) describes which claims can be checked with the files included here.
+
+## 25 December 2026 · Interactive policy comparison
+
+The redesigned Studio overview and offline report link the policy chart, outcome counts, coverage and selective risk. Each comparison uses the same archived 24 starts. For guided repair, enabling the gate kept four verified releases and removed three wrong releases without changing the 45 model calls. This is a replay of the earlier controlled study. The separate V5 grades and statistical conclusions remain unchanged. Browser tests exercise the chart, gate and policy controls on desktop and mobile. The CI workflow now packages the standalone report.

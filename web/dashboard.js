@@ -6,8 +6,65 @@ const escapeText=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<
 const percent=x=>x==null?'Undefined':(x*100).toFixed(1)+'%';
 const ms=n=>n==null?'—':n.toFixed(2)+' ms';
 const one=(root,selector)=>root.querySelector(selector);
-const metric=(title,value,note)=>`<div><span>${title}</span><strong>${value}</strong><small>${note}</small></div>`;
-const policyId=(p,strict)=>p+String(strict);
+const glyphs={
+  export:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
+  play:'M7 4v16l13-8Z',
+  verified:'M21 12a9 9 0 1 1-6-8.5M8 11l4 4 9-10',
+  held:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M9.5 9v6m5-6v6',
+  calls:'M12 2 2 7l10 5 10-5ZM2 12l10 5 10-5M2 17l10 5 10-5',
+  clock:'M20 14a8 8 0 1 1-16 0 8 8 0 0 1 16 0M12 14l3-4M9 2h6m-3 0v3m6 3 2-2'
+};
+const symbol=key=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${glyphs[key]}"/></svg>`;
+const metric=(key,title,value,note)=>`<div class="rr-card rr-${key}"><span>${title}</span><i>${symbol(key)}</i><strong>${value}</strong><small>${note}</small></div>`;
+const shortNames={draft:'Draft',repair:'Repair',switch:'Switch',qwen2:'Qwen2',qwen3:'Qwen3',votes:'Votes',joint:'Joint',cautious:'Cautious',diagnostic:'Guided',rpc:'Logistic',ridge:'Ridge'};
+const gateSwitch=()=>`<div class="rr-toggle" role="group" aria-label="Gate settings"><button type="button" data-gate="strict">Strict gate</button><button type="button" data-gate="public">Public only</button></div>`;
+function overviewCharts(){
+ return `<div class="rr-visuals">
+ <article class="rr-panel rr-chart"><div class="rr-head">
+ <div><h2>Policy comparison</h2><div class="rr-key"><span>Strict gate</span><span>Public only</span></div></div>
+ <select id="rr-measure" aria-label="Chart metric"><option value="released">Releases</option><option value="verified">Verified</option><option value="wrong">Wrong</option><option value="calls">Model calls</option></select>
+ </div><div class="rr-chart-scroll"><div class="rr-plot" role="group" aria-label="Select a policy to inspect"></div></div></article>
+ <article class="rr-panel rr-outcomes"><div class="rr-head"><h2>Outcomes</h2><select aria-label="Selected policy" id="rr-policy">${Object.entries(labels).map(([key,title])=>`<option value="${key}">${title}</option>`).join('')}</select></div>
+ <div id="rr-breakdown" aria-live="polite"></div></article></div>`;
+}
+function plotPolicies(root,data,focus){
+ const field=one(root,'#rr-measure').value;
+ const get=row=>field==='released'?row.n-row.withheld:row[field];
+ const ceiling=Math.max(4,Math.ceil(Math.max(...data.policies.map(get))/4)*4);
+ const grid=Array.from({length:5},(_,i)=>`<div class="rr-gridline" style="bottom:${i*25}%"><span>${ceiling*i/4}</span></div>`).join('');
+ const bars=data.policies.filter(r=>r.strict).map(row=>{
+  const key=row.policy, other=data.policies.find(x=>x.policy===key&&!x.strict);
+  const a=get(row),b=get(other);
+  const description=`${labels[key]}, strict gate ${a}, public only ${b}`;
+  return `<button class="rr-pair" type="button" data-pair="${key}" aria-pressed="${key===focus}" aria-label="${description}">
+    <span class="rr-bar-tip" aria-hidden="true">${a} / ${b}</span>
+    <i style="height:${100*a/ceiling}%"></i><i style="height:${100*b/ceiling}%"></i>
+    <span class="rr-x">${shortNames[key]}</span></button>`;
+ }).join('');
+ one(root,'.rr-plot').innerHTML=grid+bars;
+}
+function breakdown(root,data,row){
+ const {verified,wrong,withheld,n,coverage,strict,calls}=row;
+ const gate=strict?'Strict gate':'Public only';
+ one(root,'.rr-stats').innerHTML=
+  metric('verified','Verified releases',`${verified} <em>/ ${n}</em>`,percent(verified/n)+' of starts')+
+  metric('held','Withheld',withheld,`${wrong} incorrect release${wrong===1?'':'s'}`)+
+  metric('calls','Model calls',calls,`${(calls/n).toFixed(2)} per start`)+
+  metric('clock','HTTP replay p95',`${data.http.p95_ms.toFixed(2)} <em>ms</em>`,`${data.http.n} local requests`);
+ const counts=[verified,wrong,withheld],names=['Verified','Wrong','Withheld'];
+ let offset=0;
+ const rings=counts.map((count,i)=>{
+   const share=100*count/n;
+   const ring=share?`<circle class="slice-${i}" cx="66" cy="66" r="55" pathLength="100" stroke-dasharray="${share-(share===100?0:.65)} 100" stroke-dashoffset="${-offset}"/>`:'';
+   offset+=share;return ring;
+ }).join('');
+ one(root,'#rr-policy').value=row.policy;
+ one(root,'#rr-breakdown').innerHTML=`<div class="rr-ring"><svg viewBox="0 0 132 132" aria-hidden="true">${rings}</svg>
+    <div><b>${percent(coverage)}</b><span>Coverage</span></div></div>
+    <div class="rr-counts">${counts.map((c,i)=>`<div><i class="slice-${i}"></i>${names[i]}<b>${c}</b></div>`).join('')}</div>
+    <div class="rr-risk"><span>${gate}</span><span>Selective risk <b>${percent(row.risk)}</b></span></div>`;
+}
+
 function panel(title,description,body,action=''){
  return `<article class="rr-panel"><div class="rr-head"><div><h2>${title}</h2><p>${description}</p></div>${action}</div>${body}</article>`;
 }
@@ -28,6 +85,9 @@ function comparison(root,data){
     (order==='verified'?b.verified-a.verified||a.wrong-b.wrong:a[order]-b[order])||a.calls-b.calls);
   const chosen=rows.find(r=>r.policy===focus);
   const counter=data.policies.find(r=>r.policy===focus&&r.strict!==strict);
+  breakdown(root,data,chosen);
+  one(root,'#rr-context-name').textContent=labels[focus];
+  for(const item of root.querySelectorAll('[data-pair]'))item.setAttribute('aria-pressed',String(item.dataset.pair===focus));
   table.innerHTML=`<table><caption>${strict?'Strict gate':'Public checks only'} · 24 starts per policy</caption>
     <thead><tr><th>Policy</th><th>Outcomes</th><th>Verified</th><th>Wrong</th><th>Held</th><th>Calls</th><th>Coverage</th><th>Risk</th><th>p95</th></tr></thead><tbody>`+
    rows.map(r=>`<tr class="${focus===r.policy?'chosen':''}"><th scope="row"><button type="button" data-policy="${r.policy}" aria-pressed="${focus===r.policy}">${labels[r.policy]}</button></th>
@@ -37,6 +97,13 @@ function comparison(root,data){
   for(const button of root.querySelectorAll('[data-gate]'))button.setAttribute('aria-pressed',String((button.dataset.gate==='strict')===strict));
   one(root,'#rr-export').onclick=()=>download(rows);
  }
+ plotPolicies(root,data,focus);
+ one(root,'#rr-measure').onchange=()=>plotPolicies(root,data,focus);
+ one(root,'.rr-plot').onclick=e=>{
+  const pair=e.target.closest('[data-pair]');
+  if(pair){focus=pair.dataset.pair;draw()}
+ };
+ one(root,'#rr-policy').onchange=e=>{focus=e.target.value;draw()};
  table.onclick=e=>{
   const button=e.target.closest('[data-policy]');if(!button)return;
   focus=button.dataset.policy;draw();
@@ -135,24 +202,23 @@ export function mountDashboard(root,data,{replay,operations}={}){
  if(!data?.policies?.length||!data?.live?.length||!data?.examples?.length){
   root.innerHTML='<p role="alert">This report has no measurements. Check the Week 4 data files.</p>';return;
  }
- const guide=data.policies.find(r=>policyId(r.policy,r.strict)==='diagnostictrue');
- const top=`<div class="rr-title"><div><div class="rr-label">RelayRank / Evaluation</div><h1>Routing overview</h1>
-  <p>12 SQL tasks · 6 schemas · 2 local models</p></div><button id="rr-export" type="button">Export policy CSV ↓</button></div>`;
- root.innerHTML=top+`<div class="rr-stats">${metric('Verified releases',guide.verified+' / '+guide.n,'Guided repair · strict gate')}
- ${metric('Withheld',guide.withheld,guide.wrong+' incorrect releases')}
- ${metric('HTTP replay p95',ms(data.http.p95_ms),data.http.n+' requests · local API')}
- ${metric('Live samples',data.live.length,'Recorded Ollama timings')}</div>`+
- panel('Request trace','Select a stage to inspect the routing decision.',
+ const top=`<div class="rr-title"><div><h1>Routing overview</h1>
+ <p>Recorded replay <span>·</span> 12 SQL tasks <span>·</span> 6 schemas <span>·</span> 24 starts per policy</p></div>
+ <div class="rr-launch"><button id="rr-export" type="button">${symbol('export')}Export CSV</button>
+ ${replay?`<button id="rr-open" type="button" class="rr-main">${symbol('play')}${data.offline?'Explore replays':'Open playground'}</button>`:''}</div></div>`;
+ root.innerHTML=top+`<div class="rr-context"><span id="rr-context-name"></span>${gateSwitch()}</div>
+ <div class="rr-stats"></div>`+overviewCharts()+
+ panel('Request trace','Choose a separate example and inspect each stage.',
  `<div class="rr-map" role="group" aria-label="Routing stages"></div>
  <div class="rr-info" aria-live="polite"></div><div class="rr-head rr-bottom"><span id="rr-case"></span>
  <div class="rr-actions"><button id="rr-prev" type="button">← Back</button><button id="rr-next" type="button">Next stage →</button>
  ${replay?'<button id="rr-replay" type="button" class="rr-main">'+(data.offline?'Explore replays':'Run in playground')+'</button>':''}</div></div>`,
  '<label>Scenario<select id="rr-scenario"></select></label>')+
- panel('Policy comparison','Select a policy for its release and audit breakdown.',
+ panel('Policy details','Select a row to update the dashboard.',
  `<div class="rr-head rr-settings"><div class="rr-legend"><span>Verified</span><span>Wrong</span><span>Withheld</span></div>
  <label>Sort by<select id="rr-sort"><option value="verified">Most verified</option><option value="calls">Fewest calls</option><option value="p95_ms">Lowest p95</option></select></label></div>
  <div class="rr-table" tabindex="0" role="region" aria-label="Policy comparison"></div><div class="rr-inspect" aria-live="polite"></div>`,
- '<div class="rr-toggle" role="group" aria-label="Gate settings"><button type="button" data-gate="strict">Strict gate</button><button type="button" data-gate="public">Public only</button></div>')+
+ '')+
  (data.holdout?holdout(data.holdout):'')+
  (data.comparison?timings(data.comparison):'')+
  panel('Live model latency','Two recorded rounds on the same support query',profile(data)+
@@ -160,6 +226,10 @@ export function mountDashboard(root,data,{replay,operations}={}){
  (operations?panel('Studio activity','Current server process · HTTP timings include dashboard traffic.','<div id="rr-health" role="status">Reading counters…</div>','<button id="rr-refresh" type="button">Refresh</button>'):'')+
  '<p class="rr-footnote">Replay uses archived model outputs. Coverage is the share released. Risk is the share of releases that failed the private audit. Each policy has 24 starts per gate setting.</p>';
  comparison(root,data);architecture(root,data,replay);
+ if(replay)one(root,'#rr-open').onclick=()=>{
+   if(data.offline)replay(data.examples[Number(one(root,'#rr-scenario').value)].spec);
+   else location.hash='play';
+ };
  if(operations){
   const refresh=async()=>{
    const health=one(root,'#rr-health'),btn=one(root,'#rr-refresh');btn.disabled=true;

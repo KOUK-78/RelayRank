@@ -53,7 +53,7 @@ def html():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>RelayRank · Routing overview</title><style>{style}</style></head>
-<body class="report"><div class="report-brand">{brand} RelayRank <span>WEEK 04 / OFFLINE REPORT</span></div>
+<body class="report"><div class="report-brand">{brand} RelayRank <span>OFFLINE REPLAY</span></div>
 <div class="rr" id="overview" role="main"><noscript>Enable JavaScript to explore this report.</noscript></div>
 <dialog id="explorer" aria-labelledby="explorerTitle"></dialog>
 <script type="application/json" id="report-data">{data}</script>

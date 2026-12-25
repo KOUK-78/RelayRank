@@ -12,6 +12,8 @@
 
 ![RelayRank Studio showing a SQL routing trace and verification results](docs/studio-overview.png)
 
+**Try the comparison.** Select Guided repair and switch from **Strict gate** to **Public only**. The replay releases seven answers instead of four. The three additional answers all fail their independent checks. Switch the chart to **Model calls** to see that both configurations used the same 45 calls. The research journal contains the separate 100-schema study.
+
 ## Quick start
 
 From the extracted project folder or the root of the candidate branch, run these commands with Python 3.11+ and SQLite 3.37+. The demo replays recorded responses using the standard library. It works offline without a GPU, API key or model download.
@@ -89,7 +91,7 @@ Use the environment created above. Neither command requires private data or a Ta
 & $py -m unittest discover -v
 ```
 
-The report check recomputes counts, rates, paired tests and intervals from database summaries. Follow the [reproduction guide](docs/REPRODUCE.md) for the exact scope and troubleshooting steps.
+The report check recomputes counts, rates, paired tests and intervals from database summaries. Follow the [reproduction guide](docs/REPRODUCE.md) for the exact scope and troubleshooting steps. Run `python export_dashboard.py runtime-dashboard.html` to build the interactive overview with a standalone replay explorer. Successful Windows workflow runs save this report as the `relayrank-replay` artifact for 14 days.
 
 ## Repository map
 

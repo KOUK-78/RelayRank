@@ -199,7 +199,7 @@ async function navigate(){
    await rankingLab(api,policies);
   }
   if(['week','quiz'].includes(currentPage))await workshop(api,esc);
- }catch(e){if(currentPage==='overview')$('overview').textContent='Check that Studio v4 is running and reload this page.';alertUser(e)}
+ }catch(e){if(currentPage==='overview')$('overview').textContent='Check that Studio is running and reload this page.';alertUser(e)}
  window.scrollTo(0,0);
 }
 async function monitor(){

@@ -1,0 +1,100 @@
+{
+  "rounds": 2,
+  "tasks": 12,
+  "timeout_s": 360,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 160
+  },
+  "platform": "Windows",
+  "python": "3.14.8",
+  "models": {
+    "qwen2:7b": {
+      "digest": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+      "all": {
+        "attempts": 24,
+        "completed": 24,
+        "failures": {},
+        "under_2s": 21,
+        "released": 1,
+        "audit_failures": 0,
+        "withheld": 23,
+        "verified": 1,
+        "risk": 0.0,
+        "coverage": 0.041666666666666664,
+        "p50_ms": 1443.926,
+        "p95_ms": 2181.432,
+        "p99_ms": 97122.766
+      },
+      "first_ms": 97122.766,
+      "after_first": {
+        "attempts": 23,
+        "completed": 23,
+        "failures": {},
+        "under_2s": 21,
+        "released": 1,
+        "audit_failures": 0,
+        "withheld": 22,
+        "verified": 1,
+        "risk": 0.0,
+        "coverage": 0.043478260869565216,
+        "p50_ms": 1443.926,
+        "p95_ms": 2044.889,
+        "p99_ms": 2181.432
+      }
+    },
+    "qwen3:8b": {
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "all": {
+        "attempts": 24,
+        "completed": 24,
+        "failures": {},
+        "under_2s": 16,
+        "released": 5,
+        "audit_failures": 2,
+        "withheld": 19,
+        "verified": 3,
+        "risk": 0.4,
+        "coverage": 0.20833333333333334,
+        "p50_ms": 1713.34,
+        "p95_ms": 2500.379,
+        "p99_ms": 150060.231
+      },
+      "first_ms": 150060.231,
+      "after_first": {
+        "attempts": 23,
+        "completed": 23,
+        "failures": {},
+        "under_2s": 16,
+        "released": 5,
+        "audit_failures": 2,
+        "withheld": 18,
+        "verified": 3,
+        "risk": 0.4,
+        "coverage": 0.21739130434782608,
+        "p50_ms": 1713.34,
+        "p95_ms": 2407.562,
+        "p99_ms": 2500.379
+      }
+    }
+  },
+  "ollama": "0.40.9",
+  "all": {
+    "attempts": 48,
+    "completed": 48,
+    "failures": {},
+    "under_2s": 37,
+    "released": 6,
+    "audit_failures": 2,
+    "withheld": 42,
+    "verified": 4,
+    "risk": 0.3333333333333333,
+    "coverage": 0.125,
+    "p50_ms": 1512.791,
+    "p95_ms": 2500.379,
+    "p99_ms": 150060.231
+  },
+  "complete": true
+}

@@ -19,3 +19,13 @@ The release separates offline application checks, aggregate statistical replay a
 ## 25 December 2026 · Interactive policy comparison
 
 The redesigned Studio overview and offline report link the policy chart, outcome counts, coverage and selective risk. Each comparison uses the same archived 24 starts. For guided repair, enabling the gate kept four verified releases and removed three wrong releases without changing the 45 model calls. This is a replay of the earlier controlled study. The separate V5 grades and statistical conclusions remain unchanged. Browser tests exercise the chart, gate and policy controls on desktop and mobile. The CI workflow now packages the standalone report.
+
+## 25 December 2026 — Concurrent replay and cutoff sensitivity
+
+We checked whether concurrent HTTP replay changes the SQL, gate or call budget and whether the priority rule's one-match lead survives other tie orders. The [audit](docs/VALIDATION.md) reports 720 local replays at 1, 4 and 8 clients with no divergence. The separate post hoc enumeration on the additional 50 schemas found that priority could match 26–29 drafts at the same 30-answer quota. Its fixed ordering matched 28 and shared 12 releases with TabPFN. The checks used zero new model calls and preserved all primary selections. Keep the serving policy unchanged. Next, test live generation under load and evaluate a frozen comparator on new domain families.
+
+## 25 December 2026 - Live execution, queue recovery and decision overlap
+
+Could the two-second target hold during generation? The [local study](docs/VALIDATION.md) recorded a Qwen3 timeout on attempt 25 with a 120-second setting. A separate 360-second run completed 48 one-call decisions. Only 37 finished within two seconds, and two of six public passes failed the independent fixture audit. Keep strict checks and treat the workload as repeated synthetic tasks. A single dispatcher now removes expired and cancelled waiters before new admissions. Tests cover saturation, recovery and a worker exception.
+
+Could the planned database-level hybrid comparison distinguish a gain? A [post hoc enumeration](experiments/overlap_limit.py) over eight exclusive questions found a minimum possible raw p-value of 0.125 across 256 assignments. The measured outcomes and original four tests remain frozen. Plan the next sample around the number of independently differing decisions.

@@ -1,0 +1,104 @@
+{
+  "rounds": 2,
+  "tasks": 12,
+  "timeout_s": 120,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 160
+  },
+  "platform": "Windows",
+  "python": "3.14.8",
+  "models": {
+    "qwen2:7b": {
+      "digest": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+      "all": {
+        "attempts": 24,
+        "completed": 24,
+        "failures": {},
+        "under_2s": 22,
+        "released": 1,
+        "audit_failures": 0,
+        "withheld": 23,
+        "verified": 1,
+        "risk": 0.0,
+        "coverage": 0.041666666666666664,
+        "p50_ms": 1380.206,
+        "p95_ms": 2050.701,
+        "p99_ms": 99051.2
+      },
+      "first_ms": 99051.2,
+      "after_first": {
+        "attempts": 23,
+        "completed": 23,
+        "failures": {},
+        "under_2s": 22,
+        "released": 1,
+        "audit_failures": 0,
+        "withheld": 22,
+        "verified": 1,
+        "risk": 0.0,
+        "coverage": 0.043478260869565216,
+        "p50_ms": 1380.206,
+        "p95_ms": 1896.286,
+        "p99_ms": 2050.701
+      }
+    },
+    "qwen3:8b": {
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "all": {
+        "attempts": 1,
+        "completed": 0,
+        "failures": {
+          "TimeoutError": 1
+        },
+        "under_2s": 0,
+        "released": 0,
+        "audit_failures": 0,
+        "withheld": 1,
+        "verified": 0,
+        "risk": null,
+        "coverage": 0.0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "first_ms": null,
+      "after_first": {
+        "attempts": 0,
+        "completed": 0,
+        "failures": {},
+        "under_2s": 0,
+        "released": 0,
+        "audit_failures": 0,
+        "withheld": 0,
+        "verified": 0,
+        "risk": null,
+        "coverage": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      }
+    }
+  },
+  "ollama": "0.40.9",
+  "all": {
+    "attempts": 25,
+    "completed": 24,
+    "failures": {
+      "TimeoutError": 1
+    },
+    "under_2s": 22,
+    "released": 1,
+    "audit_failures": 0,
+    "withheld": 24,
+    "verified": 1,
+    "risk": 0.0,
+    "coverage": 0.04,
+    "p50_ms": 1380.206,
+    "p95_ms": 2050.701,
+    "p99_ms": 99051.2
+  },
+  "complete": false
+}

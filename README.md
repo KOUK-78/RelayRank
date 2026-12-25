@@ -14,6 +14,12 @@
 
 **Try the comparison.** Select Guided repair and switch from **Strict gate** to **Public only**. The replay releases seven answers instead of four. The three additional answers all fail their independent checks. Switch the chart to **Model calls** to see that both configurations used the same 45 calls. The research journal contains the separate 100-schema study.
 
+## What happens under load?
+
+The [concurrency test and ranking audit](docs/VALIDATION.md) cover two separate questions. Across 720 local HTTP replays, all decisions stayed within budget. On the additional Spider databases, priority and TabPFN shared just 12 of 30 releases. Changing only the ordering of tied scores could move priority from 26 to 29 matches. These checks use recorded inputs.
+
+In a separate [live one-call test](docs/VALIDATION.md#live-local-generation), only 37 of 48 decisions finished within two seconds. Four of six public passes survived the independent fixture audit. Treat this as a local diagnostic on repeated synthetic tasks. The Spider comparison uses different policies and two calls per question.
+
 ## Quick start
 
 From the extracted project folder or the root of the candidate branch, run these commands with Python 3.11+ and SQLite 3.37+. The demo replays recorded responses using the standard library. It works offline without a GPU, API key or model download.

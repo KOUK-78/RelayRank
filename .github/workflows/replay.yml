@@ -18,6 +18,9 @@ jobs:
       - run: python -m pip install -r requirements-replay.txt
       - run: python -m unittest discover -v
       - run: python -m experiments.v5.check_report
+      - run: python -m experiments.cutoff_audit
+      - run: python -m experiments.overlap_limit
+      - run: python load_replay.py --clients 1 4 8 --cycles 8
       - run: python mastery.py
       - run: python week2.py --check
       - run: python week3.py --check

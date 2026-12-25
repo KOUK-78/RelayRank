@@ -1,0 +1,79 @@
+{
+  "mode": "recorded replay",
+  "limit": 4,
+  "python": "3.14.8",
+  "os": "Windows",
+  "cases": [
+    "guided",
+    "limited",
+    "blocked"
+  ],
+  "runs": [
+    {
+      "clients": 1,
+      "requests": 240,
+      "counts": {
+        "released": 80,
+        "withheld": 160
+      },
+      "completed": 240,
+      "completed_per_s": 397.71,
+      "seconds": 0.60345,
+      "completed_ms": {
+        "p50": 2.468,
+        "p95": 2.941,
+        "p99": 3.142
+      },
+      "all_ms": {
+        "p50": 2.468,
+        "p95": 2.941,
+        "p99": 3.142
+      },
+      "passed": true
+    },
+    {
+      "clients": 4,
+      "requests": 240,
+      "counts": {
+        "released": 80,
+        "withheld": 160
+      },
+      "completed": 240,
+      "completed_per_s": 375.26,
+      "seconds": 0.63955,
+      "completed_ms": {
+        "p50": 10.573,
+        "p95": 12.103,
+        "p99": 13.149
+      },
+      "all_ms": {
+        "p50": 10.573,
+        "p95": 12.103,
+        "p99": 13.149
+      },
+      "passed": true
+    },
+    {
+      "clients": 8,
+      "requests": 240,
+      "counts": {
+        "released": 80,
+        "withheld": 160
+      },
+      "completed": 240,
+      "completed_per_s": 395.32,
+      "seconds": 0.6071,
+      "completed_ms": {
+        "p50": 19.936,
+        "p95": 22.436,
+        "p99": 23.553
+      },
+      "all_ms": {
+        "p50": 19.936,
+        "p95": 22.436,
+        "p99": 23.553
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tabpfn": {
+    "fixed": 29,
+    "fixed_matches": 26,
+    "tied": 1,
+    "tied_matches": 1,
+    "slots": 1,
+    "observed": 27,
+    "common_with_pfn": 30
+  },
+  "logistic": {
+    "fixed": 29,
+    "fixed_matches": 24,
+    "tied": 1,
+    "tied_matches": 1,
+    "slots": 1,
+    "observed": 25,
+    "common_with_pfn": 19
+  },
+  "rule": {
+    "fixed": 20,
+    "fixed_matches": 19,
+    "tied": 24,
+    "tied_matches": 21,
+    "slots": 10,
+    "observed": 28,
+    "common_with_pfn": 12
+  },
+  "compact_quota": {
+    "fixed": 0,
+    "fixed_matches": 0,
+    "tied": 54,
+    "tied_matches": 48,
+    "slots": 30,
+    "observed": 27,
+    "common_with_pfn": 10
+  },
+  "v5": {
+    "fixed": 29,
+    "fixed_matches": 26,
+    "tied": 1,
+    "tied_matches": 1,
+    "slots": 1,
+    "observed": 27,
+    "common_with_pfn": 26
+  }
+}

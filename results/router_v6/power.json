@@ -1,0 +1,175 @@
+{
+  "kind": "planning simulation",
+  "draws": 2000,
+  "seed": 260126,
+  "scenarios": [
+    {
+      "overlap": 0.5,
+      "exclusive_rule_match": 0.85,
+      "outcomes": [
+        {
+          "families": 50,
+          "expected_yield_gap_pp": 0.75,
+          "positive_rejection": 0.6755,
+          "rejection_and_risk": 0.675
+        },
+        {
+          "families": 100,
+          "expected_yield_gap_pp": 0.75,
+          "positive_rejection": 0.948,
+          "rejection_and_risk": 0.948
+        },
+        {
+          "families": 150,
+          "expected_yield_gap_pp": 0.75,
+          "positive_rejection": 0.995,
+          "rejection_and_risk": 0.995
+        },
+        {
+          "families": 200,
+          "expected_yield_gap_pp": 0.75,
+          "positive_rejection": 0.9995,
+          "rejection_and_risk": 0.9995
+        },
+        {
+          "families": 300,
+          "expected_yield_gap_pp": 0.75,
+          "positive_rejection": 1.0,
+          "rejection_and_risk": 1.0
+        },
+        {
+          "families": 500,
+          "expected_yield_gap_pp": 0.75,
+          "positive_rejection": 1.0,
+          "rejection_and_risk": 1.0
+        }
+      ]
+    },
+    {
+      "overlap": 0.8,
+      "exclusive_rule_match": 0.85,
+      "outcomes": [
+        {
+          "families": 50,
+          "expected_yield_gap_pp": 0.3,
+          "positive_rejection": 0.2885,
+          "rejection_and_risk": 0.2885
+        },
+        {
+          "families": 100,
+          "expected_yield_gap_pp": 0.3,
+          "positive_rejection": 0.613,
+          "rejection_and_risk": 0.613
+        },
+        {
+          "families": 150,
+          "expected_yield_gap_pp": 0.3,
+          "positive_rejection": 0.8115,
+          "rejection_and_risk": 0.8115
+        },
+        {
+          "families": 200,
+          "expected_yield_gap_pp": 0.3,
+          "positive_rejection": 0.9205,
+          "rejection_and_risk": 0.9205
+        },
+        {
+          "families": 300,
+          "expected_yield_gap_pp": 0.3,
+          "positive_rejection": 0.9905,
+          "rejection_and_risk": 0.9905
+        },
+        {
+          "families": 500,
+          "expected_yield_gap_pp": 0.3,
+          "positive_rejection": 1.0,
+          "rejection_and_risk": 1.0
+        }
+      ]
+    },
+    {
+      "overlap": 0.5,
+      "exclusive_rule_match": 0.9,
+      "outcomes": [
+        {
+          "families": 50,
+          "expected_yield_gap_pp": 0.375,
+          "positive_rejection": 0.235,
+          "rejection_and_risk": 0.235
+        },
+        {
+          "families": 100,
+          "expected_yield_gap_pp": 0.375,
+          "positive_rejection": 0.5055,
+          "rejection_and_risk": 0.5055
+        },
+        {
+          "families": 150,
+          "expected_yield_gap_pp": 0.375,
+          "positive_rejection": 0.713,
+          "rejection_and_risk": 0.713
+        },
+        {
+          "families": 200,
+          "expected_yield_gap_pp": 0.375,
+          "positive_rejection": 0.817,
+          "rejection_and_risk": 0.817
+        },
+        {
+          "families": 300,
+          "expected_yield_gap_pp": 0.375,
+          "positive_rejection": 0.9465,
+          "rejection_and_risk": 0.9465
+        },
+        {
+          "families": 500,
+          "expected_yield_gap_pp": 0.375,
+          "positive_rejection": 0.9975,
+          "rejection_and_risk": 0.9975
+        }
+      ]
+    },
+    {
+      "overlap": 0.5,
+      "exclusive_rule_match": 0.95,
+      "outcomes": [
+        {
+          "families": 50,
+          "expected_yield_gap_pp": 0.0,
+          "positive_rejection": 0.014,
+          "rejection_and_risk": 0.014
+        },
+        {
+          "families": 100,
+          "expected_yield_gap_pp": 0.0,
+          "positive_rejection": 0.017,
+          "rejection_and_risk": 0.017
+        },
+        {
+          "families": 150,
+          "expected_yield_gap_pp": 0.0,
+          "positive_rejection": 0.0155,
+          "rejection_and_risk": 0.0155
+        },
+        {
+          "families": 200,
+          "expected_yield_gap_pp": 0.0,
+          "positive_rejection": 0.015,
+          "rejection_and_risk": 0.015
+        },
+        {
+          "families": 300,
+          "expected_yield_gap_pp": 0.0,
+          "positive_rejection": 0.018,
+          "rejection_and_risk": 0.018
+        },
+        {
+          "families": 500,
+          "expected_yield_gap_pp": 0.0,
+          "positive_rejection": 0.019,
+          "rejection_and_risk": 0.019
+        }
+      ]
+    }
+  ]
+}

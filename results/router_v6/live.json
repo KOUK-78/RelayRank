@@ -1,0 +1,512 @@
+{
+  "header": {
+    "digests": {
+      "qwen2:7b": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+      "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 160
+    },
+    "python": "3.14.8",
+    "ollama": "0.40.9"
+  },
+  "private_sha256": "24a35d4a8e18b8e6fbcd7747ea3c4cde4a6f5ffe74d3638475802ebcc3f314b0",
+  "startup": [
+    {
+      "model": "qwen2:7b",
+      "startup_ms": 44247.103
+    },
+    {
+      "model": "qwen3:8b",
+      "startup_ms": 73860.136
+    }
+  ],
+  "prompts": [
+    "028f65aee049dabb9362648694467a36b4a541113e2963458dd1998624fa6c01",
+    "0f09e23d97f24d94434ed2b062bd5c673b063e549874c7f99c06945613c8c699",
+    "16a767f1ad5c3fe95276ae403082fc66733961e42bffaa44d2da6878e0900777",
+    "18d7e08aa8303dc98151e84a2c4906d2483bf2c08fc687484e627020d0b95a21",
+    "2c9f286ca0800828572b514ef7272f68f3f65775bacbdfa953bf9538c1b4849e",
+    "2d65d5e8ab3e2bfaa2a0b3545b82106cd9fb40ab26ef657d5c7a76a415674318",
+    "2deac0d3e9982e551e7ae3654adf2ed7efe8409983e3c88ddc24a93ba17545c1",
+    "3190ab85d8f9c3a13c80fedac91a556f68491134fdc13ddc6fd9d0f5e5b407e0",
+    "423e72fdb4aa435c989ba672d0362a112c24c92f459fe3c70ade22d6f26eaf1c",
+    "4848f868777832c0399f7a1c036688adccc5f6d37429953989c33531e05ba888",
+    "546a5ebd9aa887f7cdf85ca454affcc23577ec8debabfeea92f0dbf701bd513d",
+    "5cb6af59f3cc801cda6599f662326c2a75bc26544d586a4ce0b5ea3ebdbdfa68",
+    "7239ff9f3e1f5c66bd8b3110cf0fedda89bc7faa23c6fdd554581162071f3f52",
+    "77b9436b142cf0728d833d1bcdf1537075e744896d0d53b97042cc8a5b788e6c",
+    "86f7940baf165ae16288597f23c932d1181f83f1574db49e6839216e5ee9ccc7",
+    "874b3f8b68f5f7aaa8ed72483712cf115d215e69f656e15a557cf2453fc73a25",
+    "8b41bab6e564c0d172a4a1c8fbc0237836cfd84a803bb24eb3768aa4993d72fe",
+    "8d3b6e8c781dd477abaed210b58035fe448b8c32cfa716376993a7e2e5fbadc7",
+    "9b44b869112a153921a142008cd4ad8c2b31365809603d0847a243594eb948de",
+    "bb180b1d79e0f53a8b6e8cb944a108399b1107b6ff99cb6c47a91d2fdce5ee03",
+    "be38d1f6b53965ea2523ee37819617c8adf424a4f3f7bbe3564a90539995b06f",
+    "c655a4638f4519dd17c888886265032dc6b6d10df42094a995a363a094612c60",
+    "dfd0d15ad5dc7dc61959ab8cdc8a349eb37538b4051bd7bf7a33849f1b04672b",
+    "e913d396c5fff085c22b922af11e271bde6c4c378235ee9d63b0bb8cc6db69f5"
+  ],
+  "calls": 96,
+  "pairs": 48,
+  "pooled": {
+    "public": {
+      "original": {
+        "attempts": 48,
+        "completed": 48,
+        "failures": {},
+        "under_2s": 37,
+        "released": 6,
+        "audit_failures": 1,
+        "withheld": 42,
+        "verified": 5,
+        "risk": 0.16666666666666666,
+        "coverage": 0.125,
+        "p50_ms": 1579.67,
+        "p95_ms": 2722.896,
+        "p99_ms": 145217.852
+      },
+      "predicate": {
+        "attempts": 48,
+        "completed": 48,
+        "failures": {},
+        "under_2s": 38,
+        "released": 4,
+        "audit_failures": 2,
+        "withheld": 44,
+        "verified": 2,
+        "risk": 0.5,
+        "coverage": 0.08333333333333333,
+        "p50_ms": 1668.255,
+        "p95_ms": 2343.488,
+        "p99_ms": 2413.366
+      },
+      "transitions": {
+        "verified_to_verified": 2,
+        "verified_to_withheld": 3,
+        "withheld_to_withheld": 40,
+        "withheld_to_wrong": 2,
+        "wrong_to_withheld": 1
+      }
+    },
+    "strict": {
+      "original": {
+        "attempts": 48,
+        "completed": 48,
+        "failures": {},
+        "under_2s": 37,
+        "released": 5,
+        "audit_failures": 0,
+        "withheld": 43,
+        "verified": 5,
+        "risk": 0.0,
+        "coverage": 0.10416666666666667,
+        "p50_ms": 1579.676,
+        "p95_ms": 2726.424,
+        "p99_ms": 145217.86
+      },
+      "predicate": {
+        "attempts": 48,
+        "completed": 48,
+        "failures": {},
+        "under_2s": 38,
+        "released": 2,
+        "audit_failures": 0,
+        "withheld": 46,
+        "verified": 2,
+        "risk": 0.0,
+        "coverage": 0.041666666666666664,
+        "p50_ms": 1668.265,
+        "p95_ms": 2343.495,
+        "p99_ms": 2413.373
+      },
+      "transitions": {
+        "verified_to_verified": 2,
+        "verified_to_withheld": 3,
+        "withheld_to_withheld": 43
+      }
+    },
+    "deadline": {
+      "original": {
+        "attempts": 48,
+        "completed": 48,
+        "failures": {},
+        "under_2s": 37,
+        "released": 2,
+        "audit_failures": 0,
+        "withheld": 46,
+        "verified": 2,
+        "risk": 0.0,
+        "coverage": 0.041666666666666664,
+        "p50_ms": 1579.676,
+        "p95_ms": 2726.424,
+        "p99_ms": 145217.86
+      },
+      "predicate": {
+        "attempts": 48,
+        "completed": 48,
+        "failures": {},
+        "under_2s": 38,
+        "released": 2,
+        "audit_failures": 0,
+        "withheld": 46,
+        "verified": 2,
+        "risk": 0.0,
+        "coverage": 0.041666666666666664,
+        "p50_ms": 1668.265,
+        "p95_ms": 2343.495,
+        "p99_ms": 2413.373
+      },
+      "transitions": {
+        "verified_to_verified": 2,
+        "withheld_to_withheld": 46
+      }
+    }
+  },
+  "first_decision_ms": [
+    69940.754,
+    145217.86
+  ],
+  "excluding_first_pairs": {
+    "public": {
+      "original": {
+        "attempts": 46,
+        "completed": 46,
+        "failures": {},
+        "under_2s": 37,
+        "released": 6,
+        "audit_failures": 1,
+        "withheld": 40,
+        "verified": 5,
+        "risk": 0.16666666666666666,
+        "coverage": 0.13043478260869565,
+        "p50_ms": 1522.122,
+        "p95_ms": 2444.356,
+        "p99_ms": 2722.896
+      },
+      "predicate": {
+        "attempts": 46,
+        "completed": 46,
+        "failures": {},
+        "under_2s": 36,
+        "released": 4,
+        "audit_failures": 2,
+        "withheld": 42,
+        "verified": 2,
+        "risk": 0.5,
+        "coverage": 0.08695652173913043,
+        "p50_ms": 1668.255,
+        "p95_ms": 2343.488,
+        "p99_ms": 2413.366
+      },
+      "transitions": {
+        "verified_to_verified": 2,
+        "verified_to_withheld": 3,
+        "withheld_to_withheld": 38,
+        "withheld_to_wrong": 2,
+        "wrong_to_withheld": 1
+      }
+    },
+    "strict": {
+      "original": {
+        "attempts": 46,
+        "completed": 46,
+        "failures": {},
+        "under_2s": 37,
+        "released": 5,
+        "audit_failures": 0,
+        "withheld": 41,
+        "verified": 5,
+        "risk": 0.0,
+        "coverage": 0.10869565217391304,
+        "p50_ms": 1522.128,
+        "p95_ms": 2450.531,
+        "p99_ms": 2726.424
+      },
+      "predicate": {
+        "attempts": 46,
+        "completed": 46,
+        "failures": {},
+        "under_2s": 36,
+        "released": 2,
+        "audit_failures": 0,
+        "withheld": 44,
+        "verified": 2,
+        "risk": 0.0,
+        "coverage": 0.043478260869565216,
+        "p50_ms": 1668.265,
+        "p95_ms": 2343.495,
+        "p99_ms": 2413.373
+      },
+      "transitions": {
+        "verified_to_verified": 2,
+        "verified_to_withheld": 3,
+        "withheld_to_withheld": 41
+      }
+    },
+    "deadline": {
+      "original": {
+        "attempts": 46,
+        "completed": 46,
+        "failures": {},
+        "under_2s": 37,
+        "released": 2,
+        "audit_failures": 0,
+        "withheld": 44,
+        "verified": 2,
+        "risk": 0.0,
+        "coverage": 0.043478260869565216,
+        "p50_ms": 1522.128,
+        "p95_ms": 2450.531,
+        "p99_ms": 2726.424
+      },
+      "predicate": {
+        "attempts": 46,
+        "completed": 46,
+        "failures": {},
+        "under_2s": 36,
+        "released": 2,
+        "audit_failures": 0,
+        "withheld": 44,
+        "verified": 2,
+        "risk": 0.0,
+        "coverage": 0.043478260869565216,
+        "p50_ms": 1668.265,
+        "p95_ms": 2343.495,
+        "p99_ms": 2413.373
+      },
+      "transitions": {
+        "verified_to_verified": 2,
+        "withheld_to_withheld": 44
+      }
+    }
+  },
+  "models": {
+    "qwen2:7b": {
+      "public": {
+        "original": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 21,
+          "released": 2,
+          "audit_failures": 1,
+          "withheld": 22,
+          "verified": 1,
+          "risk": 0.5,
+          "coverage": 0.08333333333333333,
+          "p50_ms": 1410.012,
+          "p95_ms": 2050.96,
+          "p99_ms": 69940.743
+        },
+        "predicate": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 19,
+          "released": 0,
+          "audit_failures": 0,
+          "withheld": 24,
+          "verified": 0,
+          "risk": null,
+          "coverage": 0.0,
+          "p50_ms": 1410.955,
+          "p95_ms": 2355.298,
+          "p99_ms": 2413.366
+        },
+        "transitions": {
+          "verified_to_withheld": 1,
+          "withheld_to_withheld": 22,
+          "wrong_to_withheld": 1
+        }
+      },
+      "strict": {
+        "original": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 21,
+          "released": 1,
+          "audit_failures": 0,
+          "withheld": 23,
+          "verified": 1,
+          "risk": 0.0,
+          "coverage": 0.041666666666666664,
+          "p50_ms": 1410.019,
+          "p95_ms": 2061.463,
+          "p99_ms": 69940.754
+        },
+        "predicate": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 19,
+          "released": 0,
+          "audit_failures": 0,
+          "withheld": 24,
+          "verified": 0,
+          "risk": null,
+          "coverage": 0.0,
+          "p50_ms": 1410.961,
+          "p95_ms": 2355.307,
+          "p99_ms": 2413.373
+        },
+        "transitions": {
+          "verified_to_withheld": 1,
+          "withheld_to_withheld": 23
+        }
+      },
+      "deadline": {
+        "original": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 21,
+          "released": 0,
+          "audit_failures": 0,
+          "withheld": 24,
+          "verified": 0,
+          "risk": null,
+          "coverage": 0.0,
+          "p50_ms": 1410.019,
+          "p95_ms": 2061.463,
+          "p99_ms": 69940.754
+        },
+        "predicate": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 19,
+          "released": 0,
+          "audit_failures": 0,
+          "withheld": 24,
+          "verified": 0,
+          "risk": null,
+          "coverage": 0.0,
+          "p50_ms": 1410.961,
+          "p95_ms": 2355.307,
+          "p99_ms": 2413.373
+        },
+        "transitions": {
+          "withheld_to_withheld": 24
+        }
+      }
+    },
+    "qwen3:8b": {
+      "public": {
+        "original": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 16,
+          "released": 4,
+          "audit_failures": 0,
+          "withheld": 20,
+          "verified": 4,
+          "risk": 0.0,
+          "coverage": 0.16666666666666666,
+          "p50_ms": 1672.697,
+          "p95_ms": 2722.896,
+          "p99_ms": 145217.852
+        },
+        "predicate": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 19,
+          "released": 4,
+          "audit_failures": 2,
+          "withheld": 20,
+          "verified": 2,
+          "risk": 0.5,
+          "coverage": 0.16666666666666666,
+          "p50_ms": 1695.765,
+          "p95_ms": 2143.727,
+          "p99_ms": 2187.99
+        },
+        "transitions": {
+          "verified_to_verified": 2,
+          "verified_to_withheld": 2,
+          "withheld_to_withheld": 18,
+          "withheld_to_wrong": 2
+        }
+      },
+      "strict": {
+        "original": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 16,
+          "released": 4,
+          "audit_failures": 0,
+          "withheld": 20,
+          "verified": 4,
+          "risk": 0.0,
+          "coverage": 0.16666666666666666,
+          "p50_ms": 1672.705,
+          "p95_ms": 2726.424,
+          "p99_ms": 145217.86
+        },
+        "predicate": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 19,
+          "released": 2,
+          "audit_failures": 0,
+          "withheld": 22,
+          "verified": 2,
+          "risk": 0.0,
+          "coverage": 0.08333333333333333,
+          "p50_ms": 1695.773,
+          "p95_ms": 2143.738,
+          "p99_ms": 2188.64
+        },
+        "transitions": {
+          "verified_to_verified": 2,
+          "verified_to_withheld": 2,
+          "withheld_to_withheld": 20
+        }
+      },
+      "deadline": {
+        "original": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 16,
+          "released": 2,
+          "audit_failures": 0,
+          "withheld": 22,
+          "verified": 2,
+          "risk": 0.0,
+          "coverage": 0.08333333333333333,
+          "p50_ms": 1672.705,
+          "p95_ms": 2726.424,
+          "p99_ms": 145217.86
+        },
+        "predicate": {
+          "attempts": 24,
+          "completed": 24,
+          "failures": {},
+          "under_2s": 19,
+          "released": 2,
+          "audit_failures": 0,
+          "withheld": 22,
+          "verified": 2,
+          "risk": 0.0,
+          "coverage": 0.08333333333333333,
+          "p50_ms": 1695.773,
+          "p95_ms": 2143.738,
+          "p99_ms": 2188.64
+        },
+        "transitions": {
+          "verified_to_verified": 2,
+          "withheld_to_withheld": 22
+        }
+      }
+    }
+  }
+}

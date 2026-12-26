@@ -25,3 +25,10 @@ results/*
 !results/journal_summary.json
 !results/release/
 !results/release/week4.json
+!results/router_v6/
+!results/router_v6/*.json
+!results/router_v7/
+!results/router_v7/report.json
+!results/router_v8/
+!results/router_v8/report.json
+!results/router_v8/followup.json

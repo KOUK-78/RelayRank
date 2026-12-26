@@ -1,6 +1,24 @@
 /* The browser workspace and offline replay use the same chart and table styles. */
 :root{--ink:#1a2033;--quiet:#60697d;--line:#e1e4ed;--wash:#f7f8fc;--teal:#5846c8;--soft:#f1efff;--rail:#fff;--mint:#6756dc;--rad:13px;--purple:#6452db;--mono:Consolas,monospace}
 body{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.rr-study{padding:0 21px 16px;color:var(--ink)}
+.rr-study h3{font-size:15px;margin:6px 0}
+.rr-study p{font-size:13px;color:var(--quiet);line-height:1.55;margin:6px 0 12px}
+.rr-study p:last-child{margin:14px 0 2px}
+.rr-study-row{display:grid;grid-template-columns:128px minmax(84px,1fr) 76px minmax(210px,1.45fr);align-items:center;gap:14px;padding:12px 9px;border-top:1px solid var(--line);font-size:13px}
+.rr-study-row b{text-align:right}
+.rr-study-row small{font-size:12px;line-height:1.5;color:#50596d}
+.rr-study-track{height:9px;background:#e6e9f1;overflow:hidden;border-radius:5px}
+.rr-study-track span{display:block;height:100%;background:#7664dc;border-radius:5px}
+.rr-study-focus{background:#ebf8f5;color:#155c50;border-radius:7px}
+.rr-study-focus .rr-study-track span{background:#168370}
+@media(max-width:1010px){
+ .rr-study{padding:0 14px 14px}
+ .rr-study-row{grid-template-columns:107px minmax(30px,1fr) 63px;gap:6px;padding:10px 5px}
+ .rr-study-row small{grid-column:1/-1}
+ .rr-head:has(#rr-study){flex-wrap:wrap}
+ #rr-study{max-width:100%}
+}
 aside{background:white;color:#525b70;border-right:1px solid var(--line);padding-inline:16px}
 #brand{color:#191b31;letter-spacing:-.8px;font-size:22px;gap:10px;padding-block:19px}
 #brand img{width:32px;height:32px}

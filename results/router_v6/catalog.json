@@ -1,0 +1,62 @@
+{
+  "header": {
+    "model": "qwen2:7b",
+    "digest": "dd314f039b9d54d5553002c906ce50c9fe7242f73f0680abd04f01c8ecbd2755",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 5
+    },
+    "ollama": "0.40.9",
+    "startup_ms": 69504.14060000003,
+    "warmup_calls": 1,
+    "tokens": 2
+  },
+  "private_sha256": "a57308a8460b58cd99f9c05e9a89a211e767b3f4ccd01df68984cbbd8462b055",
+  "reasons": {
+    "model": {
+      "verified": 16,
+      "no_pass": 8
+    },
+    "search": {
+      "verified": 24
+    }
+  },
+  "arms": {
+    "model": {
+      "attempts": 24,
+      "completed": 24,
+      "failures": {},
+      "under_2s": 24,
+      "released": 16,
+      "audit_failures": 0,
+      "withheld": 8,
+      "verified": 16,
+      "risk": 0.0,
+      "coverage": 0.6666666666666666,
+      "p50_ms": 177.518,
+      "p95_ms": 255.343,
+      "p99_ms": 259.528,
+      "calls": 24,
+      "candidates": 24
+    },
+    "search": {
+      "attempts": 24,
+      "completed": 24,
+      "failures": {},
+      "under_2s": 24,
+      "released": 24,
+      "audit_failures": 0,
+      "withheld": 0,
+      "verified": 24,
+      "risk": 0.0,
+      "coverage": 1.0,
+      "p50_ms": 10.226,
+      "p95_ms": 19.74,
+      "p99_ms": 22.331,
+      "calls": 0,
+      "candidates": 144
+    }
+  }
+}

@@ -198,6 +198,83 @@ function profile(data){
  }).join('')+'</div>';
 }
 
+function researchPanel(){
+ const selector=`<select id="rr-study" aria-label="Research comparison">
+ <optgroup label="V8 · new model calls">
+ <option value="transfer-geography">Geography · pilot</option><option value="transfer-restaurants">Restaurants · pilot</option>
+ <option value="followup-geography">Geography · follow-up</option><option value="followup-restaurants">Restaurants · follow-up</option></optgroup>
+ <optgroup label="V8 · archived replay"><option value="transfer-development">Spider · first wave</option>
+ <option value="transfer-extension">Spider · second wave</option><option value="transfer-bird">BIRD · voting</option></optgroup>
+ <optgroup label="Archived SQL · exploratory">
+ <option value="bird_40">BIRD · batches of 40</option><option value="bird_full">BIRD · full archive</option>
+ <option value="extension">Spider · extension</option><option value="development">Spider · development</option></optgroup>
+ <optgroup label="V6 · recorded local runs"><option value="paired">SQL vs operation</option><option value="catalog">Operation vs search</option>
+ <option value="public">Prompts · public gate</option><option value="strict">Prompts · strict gate</option><option value="deadline">Prompts · strict within 2 s</option></optgroup>
+ <option value="power">V6 · study planning</option></select>`;
+ return panel('SQL routing research','Independent of the replay controls above.',
+   '<div class="rr-study" aria-live="polite"></div>',selector);
+}
+function researchView(root,research){
+ const choose=one(root,'#rr-study'),target=one(root,'.rr-study');
+ const names={rule:'Priority rule',tabpfn:'TabPFN',logistic:'Logistic',v5:'V5 hybrid',stable_pfn:'Stable TabPFN',
+  mean_rank:'Mean rank',robust:'Worst deletion',v7:'V7 · breadth',sql:'Direct SQL',operation:'Operation',
+  model:'Model selector',search:'Catalog search',original:'Original',predicate:'Predicate prompt'};
+ const row=(title,value,ratio,details,highlight=false)=>
+  `<div class="rr-study-row ${highlight?'rr-study-focus':''}"><strong>${title}</strong>
+   <div class="rr-study-track"><span style="width:${100*ratio}%"></span></div><b>${value}</b>
+   <small>${details}</small></div>`;
+ const render=()=>{
+   const key=choose.value, panel=research.replay.panels[key];
+   let title,description,chart,note;
+   if(key.includes('-')){
+     const [section,db]=key.split('-'), follow=section==='followup';
+     const a=research[section][db], fresh=['geography','restaurants'].includes(db);
+     const display={...names,v8:'V8 majority',unanimous:'Unanimous',single_v8:'One col · V8',
+       single_unanimous:'One col · all',matched_rule:'Priority¹',matched_logistic:'Logistic¹',matched_tabpfn:'TabPFN¹'};
+     title=(follow?'Same-schema follow-up':fresh?'External pilot':'Retrospective replay')+' · reference matches / releases';
+     description=`${a.n} questions · ${a.calls} shared ${fresh?'new':'archived'} attempts · two calls per question`;
+     chart=Object.entries(a.methods).map(([m,d])=>row(display[m],d.released?d.matched+' / '+d.released:'Held all',
+       d.matched/(d.released||1),`${percent(d.released?(d.wrong+d.unknown)/d.released:null)} risk · ${percent(d.released/a.n)} coverage · ${d.withheld} held`,
+       m===(follow?'single_v8':'v8'))).join('');
+     note=follow?'The single-column restriction was added after seeing pilot errors. These are fresh questions on the same two schemas.':
+       '¹ Baselines capped at the V8 release count. Risk counts missing grades as errors. '+(fresh?'The pilot uses two previously unused schemas.':'These observations informed policy design.');
+     if(fresh)note+=' Unavailable references across all questions — '+(a.missing_references??a.unknown_refs)+'.';
+   }else if(panel){
+     const bird=key.startsWith('bird');
+     title='Exploratory replay · reference matches / releases';
+     description=`${panel.n} questions · ${panel.databases} databases · ${panel.batches} batch${panel.batches===1?'':'es'} · ${panel.calls} shared archived calls · up to ${panel.quota} releases`;
+     chart=['rule','logistic','tabpfn','v7','v5','stable_pfn','mean_rank','robust'].map(m=>{
+       const a=panel.methods[m],risk=a.released?(a.wrong+a.unknown)/a.released:null;
+       return row(names[m],a.matched+' / '+a.released,a.matched/(a.released||1),
+        `${percent(risk)} risk · ${percent(a.released/panel.n)} coverage · ${a.databases} DBs · ${a.shared_priority} shared with priority`,m==='v7');
+     }).join('');
+     note=(bird?'BIRD dev uses original databases only. The 400-question view reuses part of the 461-question archive. Its ten batches come from three databases.':
+      'Spider train uses the original and two additional instances. Each wave contains four questions per database.')+
+      ' Unknown grades count toward risk. V7 was designed after these panels were seen. Reference agreement cannot establish semantic correctness.';
+   }else if(key==='power'){
+     const intake=research.replay.intake,sim=research.power;
+     title='Planning simulation · estimated chance of meeting both criteria';
+     description=`External study pending · ${intake.approved_families} of ${intake.required_families} families approved · ${intake.required_questions.toLocaleString('en-US')} questions required`;
+     const scenario=sim.scenarios.find(s=>s.overlap===.8 && s.exclusive_rule_match===.85);
+     chart=scenario.outcomes.map(x=>row(x.families+' families',(100*x.rejection_and_risk).toFixed(2)+'%',x.rejection_and_risk,
+       (x.families*40).toLocaleString('en-US')+' questions',x.families===intake.required_families)).join('');
+     note=`${sim.draws} simulations per size, assuming 80% overlap and 95% vs 85% matches on exclusive releases. Success requires a significant positive difference and at most 10% observed TabPFN risk. No new benchmark outcomes.`;
+   }else{
+     const record=research[key],arms=record?record.arms:research.prompts[key];
+     title='Measured locally · verified / attempts';
+     description=record?`Qwen2 · 12 known tasks repeated twice · warm-up excluded (${(record.startup_ms/1000).toFixed(2)} s)`:
+       'Qwen2 and Qwen3 · 48 attempts per prompt · 96 calls shared across gate views';
+     chart=Object.entries(arms).filter(([k])=>k!=='transitions').map(([k,a])=>
+       row(names[k],a.verified+' / '+a.attempts,a.verified/a.attempts,
+         `${ms(a.p95_ms)} p95 · ${percent(a.coverage)} coverage · ${percent(a.risk)} risk · ${a.withheld} held · ${a.calls??a.attempts} calls`)).join('');
+     note=key==='catalog'?'Search tested six predefined operations per request, 144 candidates in total. It requires a trusted checker and a finite catalog.':
+       'Repeated synthetic tasks only. Risk is undefined when no answers are released. Timings describe this machine.';
+   }
+   target.innerHTML=`<h3>${title}</h3><p>${description}</p>${chart}<p>${note}</p>`;
+ };
+ choose.onchange=render;
+ render();
+}
 export function mountDashboard(root,data,{replay,operations}={}){
  if(!data?.policies?.length||!data?.live?.length||!data?.examples?.length){
   root.innerHTML='<p role="alert">This report has no measurements. Check the Week 4 data files.</p>';return;
@@ -208,6 +285,7 @@ export function mountDashboard(root,data,{replay,operations}={}){
  ${replay?`<button id="rr-open" type="button" class="rr-main">${symbol('play')}${data.offline?'Explore replays':'Open playground'}</button>`:''}</div></div>`;
  root.innerHTML=top+`<div class="rr-context"><span id="rr-context-name"></span>${gateSwitch()}</div>
  <div class="rr-stats"></div>`+overviewCharts()+
+ (data.research?researchPanel():'')+
  panel('Request trace','Choose a separate example and inspect each stage.',
  `<div class="rr-map" role="group" aria-label="Routing stages"></div>
  <div class="rr-info" aria-live="polite"></div><div class="rr-head rr-bottom"><span id="rr-case"></span>
@@ -226,6 +304,7 @@ export function mountDashboard(root,data,{replay,operations}={}){
  (operations?panel('Studio activity','Current server process · HTTP timings include dashboard traffic.','<div id="rr-health" role="status">Reading counters…</div>','<button id="rr-refresh" type="button">Refresh</button>'):'')+
  '<p class="rr-footnote">Replay uses archived model outputs. Coverage is the share released. Risk is the share of releases that failed the private audit. Each policy has 24 starts per gate setting.</p>';
  comparison(root,data);architecture(root,data,replay);
+ if(data.research)researchView(root,data.research);
  if(replay)one(root,'#rr-open').onclick=()=>{
    if(data.offline)replay(data.examples[Number(one(root,'#rr-scenario').value)].spec);
    else location.hash='play';

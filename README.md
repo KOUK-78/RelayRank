@@ -1,5 +1,9 @@
 # RelayRank
 
+**V8 external pilot** · [View results and reproduction steps](experiments/v8/RESULTS.md). A three-selector vote matched 2/4 releases on two new schemas and 4/5 on a same-schema follow-up. All 40 Restaurants questions were withheld. V8 missed its 5% risk target. Studio separates these 240 new generation attempts from historical replay. The default router is unchanged.
+
+**New in Studio** · Open **SQL routing research** on the overview to compare [V7 and its controls](experiments/v7/RESULTS.md), [measured V6 runs](experiments/v6/LIVE.md) and [the prospective design](experiments/v6/PLAN.md). On 400 archived BIRD questions in batches of 40, logistic regression matched 52 of 58 releases, V7 matched 51 and both priority and TabPFN matched 50. These ten batches came from three databases. The independent 200-family study is pending.
+
 **When is a second SQL draft worth the call?** RelayRank runs candidate queries against small SQLite databases, shows which checks fail and decides whether to trust the draft, revise it, switch models or abstain.
 
 [![Python 3.11+ for CLI](https://img.shields.io/badge/CLI-Python%203.11%2B-265D91)](#quick-start)
@@ -13,6 +17,12 @@
 ![RelayRank Studio showing a SQL routing trace and verification results](docs/studio-overview.png)
 
 **Try the comparison.** Select Guided repair and switch from **Strict gate** to **Public only**. The replay releases seven answers instead of four. The three additional answers all fail their independent checks. Switch the chart to **Model calls** to see that both configurations used the same 45 calls. The research journal contains the separate 100-schema study.
+
+## Fast path for the registered SQL catalog
+
+Run `python -m experiments.v6.catalog_route course.one support.latest` from the repository root. The local search tests six schema-specific operations per question, returns SQL only for a unique timely pass and uses no model calls. Add `--live` to have a pinned Qwen model pick one operation instead. These paths support 12 registered tasks on six synthetic schemas. See [measured results and limitations](experiments/v6/LIVE.md).
+
+The [new study design](experiments/v6/PLAN.md) separates model-call budgets, families and grading. Its power calculations are simulations. The previous 100-schema study remains the latest completed external comparison.
 
 ## What happens under load?
 

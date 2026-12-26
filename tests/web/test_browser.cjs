@@ -45,6 +45,21 @@ async function verify(browser,url,width,offline) {
     assert.equal(await at('.rr-stats strong').first().innerText(),'4 / 24');
     assert.equal(await at('.rr-pilot tbody tr').count(),2);
     assert.equal(await at('.rr-pilot tbody td').last().innerText(),'Undefined');
+    const study = at('#rr-study');
+    const evidence = at('.rr-study');
+    for (const [name, expected] of Object.entries({
+      'transfer-geography':'50.0% risk','transfer-restaurants':'Undefined risk',
+      'followup-geography':'One col','followup-restaurants':'One col',
+      'transfer-development':'7 / 7','transfer-extension':'5 / 5','transfer-bird':'32 / 32',
+      bird_40:'51 / 58', bird_full:'65 / 70', extension:'27 / 30', development:'27 / 30',
+      paired:'Undefined risk', catalog:'19.74 ms', power:'92.05%',
+      strict:'5 / 48', deadline:'2 / 48', public:'16.7% risk'
+    })) {
+      await study.selectOption(name);
+      assert.ok((await evidence.innerText()).includes(expected),name+' research metric');
+      await fit('study-'+name);
+    }
+    await study.selectOption('bird_40');
     await fit(offline?'report':'overview');
     assert.equal(await at('.rr-pair').count(),11);
     assert.equal(await at('#rr-policy').inputValue(),'diagnostic');
@@ -216,7 +231,7 @@ async function verify(browser,url,width,offline) {
 }
 
 async function main() {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({executablePath:process.env.RELAY_CHROMIUM});
   const server = spawn(process.env.RELAY_PYTHON || 'python',['-c',serve],
     {stdio:['pipe','pipe','inherit'],windowsHide:true});
   const finished = once(server,'close');

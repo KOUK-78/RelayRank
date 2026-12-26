@@ -1,0 +1,135 @@
+{
+  "seal": "0ba562f05b75bad1a85bf8918fbd73a9e9bccc85de0a7e0a85f23e03244be4a5",
+  "panels": {
+    "geography": {
+      "n": 40,
+      "calls": 80,
+      "unknown_refs": 0,
+      "errors": 0,
+      "empty_outputs": 1,
+      "methods": {
+        "rule": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "logistic": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "tabpfn": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "v7": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "v8": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "unanimous": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "single_v8": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        },
+        "single_unanimous": {
+          "released": 5,
+          "matched": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "withheld": 35
+        }
+      }
+    },
+    "restaurants": {
+      "n": 20,
+      "calls": 40,
+      "unknown_refs": 1,
+      "errors": 0,
+      "empty_outputs": 0,
+      "methods": {
+        "rule": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "logistic": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "tabpfn": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "v7": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "v8": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "unanimous": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "single_v8": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        },
+        "single_unanimous": {
+          "released": 0,
+          "matched": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "withheld": 20
+        }
+      }
+    }
+  }
+}

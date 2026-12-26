@@ -1,0 +1,494 @@
+{
+  "kind": "exploratory_replay",
+  "new_calls": 0,
+  "intake": {
+    "status": "development_only",
+    "sources": {
+      "Spider train": {
+        "questions": 7000,
+        "databases": 140,
+        "staged_originals": 125,
+        "staged_with_40": 74
+      },
+      "Spider dev": {
+        "questions": 1034,
+        "databases": 20,
+        "staged_originals": 20,
+        "staged_with_40": 13
+      },
+      "BIRD dev": {
+        "questions": 1534,
+        "databases": 11,
+        "staged_originals": 11,
+        "staged_with_40": 11
+      }
+    },
+    "approved_families": 0,
+    "required_sources": 2,
+    "required_families": 200,
+    "required_questions": 8000,
+    "new_attempts": 0
+  },
+  "panels": {
+    "development": {
+      "n": 200,
+      "calls": 400,
+      "databases": 50,
+      "contrasts": {
+        "tabpfn_minus_rule": {
+          "shared": 18,
+          "left_only_matches": 11,
+          "right_only_matches": 8,
+          "improved": 8,
+          "declined": 4,
+          "unchanged": 38
+        },
+        "tabpfn_minus_logistic": {
+          "shared": 22,
+          "left_only_matches": 8,
+          "right_only_matches": 4,
+          "improved": 8,
+          "declined": 4,
+          "unchanged": 38
+        },
+        "v7_minus_rule": {
+          "shared": 19,
+          "left_only_matches": 10,
+          "right_only_matches": 9,
+          "improved": 8,
+          "declined": 6,
+          "unchanged": 36
+        },
+        "v7_minus_tabpfn": {
+          "shared": 19,
+          "left_only_matches": 8,
+          "right_only_matches": 10,
+          "improved": 6,
+          "declined": 8,
+          "unchanged": 36
+        }
+      },
+      "batches": 1,
+      "quota": 30,
+      "methods": {
+        "rule": {
+          "released": 30,
+          "matched": 26,
+          "unknown": 0,
+          "wrong": 4,
+          "databases": 27,
+          "shared_priority": 30,
+          "shared_tabpfn": 18
+        },
+        "logistic": {
+          "released": 30,
+          "matched": 25,
+          "unknown": 0,
+          "wrong": 5,
+          "databases": 25,
+          "shared_priority": 11,
+          "shared_tabpfn": 22
+        },
+        "tabpfn": {
+          "released": 30,
+          "matched": 29,
+          "unknown": 0,
+          "wrong": 1,
+          "databases": 25,
+          "shared_priority": 18,
+          "shared_tabpfn": 30
+        },
+        "v5": {
+          "released": 30,
+          "matched": 28,
+          "unknown": 0,
+          "wrong": 2,
+          "databases": 26,
+          "shared_priority": 18,
+          "shared_tabpfn": 23
+        },
+        "stable_pfn": {
+          "released": 30,
+          "matched": 28,
+          "unknown": 0,
+          "wrong": 2,
+          "databases": 25,
+          "shared_priority": 17,
+          "shared_tabpfn": 29
+        },
+        "mean_rank": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 25,
+          "shared_priority": 19,
+          "shared_tabpfn": 23
+        },
+        "robust": {
+          "released": 30,
+          "matched": 28,
+          "unknown": 0,
+          "wrong": 2,
+          "databases": 26,
+          "shared_priority": 20,
+          "shared_tabpfn": 21
+        },
+        "v7": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 30,
+          "shared_priority": 19,
+          "shared_tabpfn": 19
+        }
+      }
+    },
+    "extension": {
+      "n": 200,
+      "calls": 400,
+      "databases": 50,
+      "contrasts": {
+        "tabpfn_minus_rule": {
+          "shared": 12,
+          "left_only_matches": 15,
+          "right_only_matches": 16,
+          "improved": 10,
+          "declined": 10,
+          "unchanged": 30
+        },
+        "tabpfn_minus_logistic": {
+          "shared": 19,
+          "left_only_matches": 11,
+          "right_only_matches": 9,
+          "improved": 9,
+          "declined": 7,
+          "unchanged": 34
+        },
+        "v7_minus_rule": {
+          "shared": 15,
+          "left_only_matches": 12,
+          "right_only_matches": 13,
+          "improved": 9,
+          "declined": 9,
+          "unchanged": 32
+        },
+        "v7_minus_tabpfn": {
+          "shared": 20,
+          "left_only_matches": 9,
+          "right_only_matches": 9,
+          "improved": 9,
+          "declined": 9,
+          "unchanged": 32
+        }
+      },
+      "batches": 1,
+      "quota": 30,
+      "methods": {
+        "rule": {
+          "released": 30,
+          "matched": 28,
+          "unknown": 0,
+          "wrong": 2,
+          "databases": 23,
+          "shared_priority": 30,
+          "shared_tabpfn": 12
+        },
+        "logistic": {
+          "released": 30,
+          "matched": 25,
+          "unknown": 0,
+          "wrong": 5,
+          "databases": 23,
+          "shared_priority": 13,
+          "shared_tabpfn": 19
+        },
+        "tabpfn": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 23,
+          "shared_priority": 12,
+          "shared_tabpfn": 30
+        },
+        "v5": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 23,
+          "shared_priority": 10,
+          "shared_tabpfn": 26
+        },
+        "stable_pfn": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 23,
+          "shared_priority": 12,
+          "shared_tabpfn": 30
+        },
+        "mean_rank": {
+          "released": 30,
+          "matched": 28,
+          "unknown": 0,
+          "wrong": 2,
+          "databases": 25,
+          "shared_priority": 17,
+          "shared_tabpfn": 20
+        },
+        "robust": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 27,
+          "shared_priority": 16,
+          "shared_tabpfn": 19
+        },
+        "v7": {
+          "released": 30,
+          "matched": 27,
+          "unknown": 0,
+          "wrong": 3,
+          "databases": 30,
+          "shared_priority": 15,
+          "shared_tabpfn": 20
+        }
+      }
+    },
+    "bird_full": {
+      "n": 461,
+      "calls": 922,
+      "databases": 3,
+      "contrasts": {
+        "tabpfn_minus_rule": {
+          "shared": 48,
+          "left_only_matches": 19,
+          "right_only_matches": 20,
+          "improved": 2,
+          "declined": 1,
+          "unchanged": 0
+        },
+        "tabpfn_minus_logistic": {
+          "shared": 46,
+          "left_only_matches": 19,
+          "right_only_matches": 22,
+          "improved": 2,
+          "declined": 1,
+          "unchanged": 0
+        },
+        "v7_minus_rule": {
+          "shared": 52,
+          "left_only_matches": 17,
+          "right_only_matches": 15,
+          "improved": 2,
+          "declined": 1,
+          "unchanged": 0
+        },
+        "v7_minus_tabpfn": {
+          "shared": 58,
+          "left_only_matches": 11,
+          "right_only_matches": 8,
+          "improved": 2,
+          "declined": 1,
+          "unchanged": 0
+        }
+      },
+      "batches": 1,
+      "quota": 70,
+      "methods": {
+        "rule": {
+          "released": 70,
+          "matched": 63,
+          "unknown": 0,
+          "wrong": 7,
+          "databases": 3,
+          "shared_priority": 70,
+          "shared_tabpfn": 48
+        },
+        "logistic": {
+          "released": 70,
+          "matched": 65,
+          "unknown": 0,
+          "wrong": 5,
+          "databases": 3,
+          "shared_priority": 45,
+          "shared_tabpfn": 46
+        },
+        "tabpfn": {
+          "released": 70,
+          "matched": 62,
+          "unknown": 0,
+          "wrong": 8,
+          "databases": 3,
+          "shared_priority": 48,
+          "shared_tabpfn": 70
+        },
+        "v5": {
+          "released": 70,
+          "matched": 63,
+          "unknown": 0,
+          "wrong": 7,
+          "databases": 3,
+          "shared_priority": 47,
+          "shared_tabpfn": 63
+        },
+        "stable_pfn": {
+          "released": 70,
+          "matched": 63,
+          "unknown": 0,
+          "wrong": 7,
+          "databases": 3,
+          "shared_priority": 47,
+          "shared_tabpfn": 69
+        },
+        "mean_rank": {
+          "released": 70,
+          "matched": 66,
+          "unknown": 0,
+          "wrong": 4,
+          "databases": 3,
+          "shared_priority": 53,
+          "shared_tabpfn": 56
+        },
+        "robust": {
+          "released": 70,
+          "matched": 66,
+          "unknown": 0,
+          "wrong": 4,
+          "databases": 3,
+          "shared_priority": 51,
+          "shared_tabpfn": 60
+        },
+        "v7": {
+          "released": 70,
+          "matched": 65,
+          "unknown": 0,
+          "wrong": 5,
+          "databases": 3,
+          "shared_priority": 52,
+          "shared_tabpfn": 58
+        }
+      }
+    },
+    "bird_40": {
+      "n": 400,
+      "calls": 800,
+      "databases": 3,
+      "contrasts": {
+        "tabpfn_minus_rule": {
+          "shared": 43,
+          "left_only_matches": 14,
+          "right_only_matches": 14,
+          "improved": 1,
+          "declined": 1,
+          "unchanged": 1
+        },
+        "tabpfn_minus_logistic": {
+          "shared": 42,
+          "left_only_matches": 13,
+          "right_only_matches": 15,
+          "improved": 1,
+          "declined": 2,
+          "unchanged": 0
+        },
+        "v7_minus_rule": {
+          "shared": 46,
+          "left_only_matches": 10,
+          "right_only_matches": 9,
+          "improved": 1,
+          "declined": 1,
+          "unchanged": 1
+        },
+        "v7_minus_tabpfn": {
+          "shared": 46,
+          "left_only_matches": 11,
+          "right_only_matches": 10,
+          "improved": 1,
+          "declined": 0,
+          "unchanged": 2
+        }
+      },
+      "batches": 10,
+      "quota": 60,
+      "methods": {
+        "rule": {
+          "released": 58,
+          "matched": 50,
+          "unknown": 0,
+          "wrong": 8,
+          "databases": 3,
+          "shared_priority": 58,
+          "shared_tabpfn": 43
+        },
+        "logistic": {
+          "released": 58,
+          "matched": 52,
+          "unknown": 0,
+          "wrong": 6,
+          "databases": 3,
+          "shared_priority": 40,
+          "shared_tabpfn": 42
+        },
+        "tabpfn": {
+          "released": 58,
+          "matched": 50,
+          "unknown": 0,
+          "wrong": 8,
+          "databases": 3,
+          "shared_priority": 43,
+          "shared_tabpfn": 58
+        },
+        "v5": {
+          "released": 58,
+          "matched": 50,
+          "unknown": 0,
+          "wrong": 8,
+          "databases": 3,
+          "shared_priority": 41,
+          "shared_tabpfn": 51
+        },
+        "stable_pfn": {
+          "released": 58,
+          "matched": 50,
+          "unknown": 0,
+          "wrong": 8,
+          "databases": 3,
+          "shared_priority": 42,
+          "shared_tabpfn": 57
+        },
+        "mean_rank": {
+          "released": 58,
+          "matched": 51,
+          "unknown": 0,
+          "wrong": 7,
+          "databases": 3,
+          "shared_priority": 46,
+          "shared_tabpfn": 46
+        },
+        "robust": {
+          "released": 58,
+          "matched": 51,
+          "unknown": 0,
+          "wrong": 7,
+          "databases": 3,
+          "shared_priority": 46,
+          "shared_tabpfn": 46
+        },
+        "v7": {
+          "released": 58,
+          "matched": 51,
+          "unknown": 0,
+          "wrong": 7,
+          "databases": 3,
+          "shared_priority": 46,
+          "shared_tabpfn": 46
+        }
+      }
+    }
+  }
+}

@@ -20,6 +20,9 @@ jobs:
       - run: python -m experiments.v5.check_report
       - run: python -m experiments.cutoff_audit
       - run: python -m experiments.overlap_limit
+      - run: python -m experiments.v6.check
+      - run: python -m experiments.v7.check
+      - run: python -m experiments.v8.check
       - run: python load_replay.py --clients 1 4 8 --cycles 8
       - run: python mastery.py
       - run: python week2.py --check

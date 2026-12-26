@@ -12,6 +12,8 @@ The repository contains a panel of IDs and fingerprints, schema descriptions, ge
 
 ## Runtime and writing
 
+The V8 pilot uses Geography and Restaurants from Finegan-Dollak et al., [Improving Text-to-SQL Evaluation Methodology](https://aclanthology.org/P18-1033/), ACL 2018. See the pinned [dataset history and original contributors](https://github.com/jkkummerfeld/text2sql-data/blob/5050bad2309a93636ea4788d3660c9202bf11e0e/data/READ-history.md). These datasets and the associated model outputs remain outside the release. The MIT license applies to original code.
+
 Model weights are not distributed with this repository. [Qwen2](https://huggingface.co/Qwen/Qwen2-7B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B), [Ollama](https://github.com/ollama/ollama), optional TabPFN components and the packages in the requirements files have separate terms. Earlier studies include recorded generations for synthetic tasks. These are research outputs, never instructions to operate on a live database.
 
 OpenAI ChatGPT and Codex assisted with research design, implementation, testing, analysis and writing. Qwen2 and Qwen3 produced the measured SQL candidates. Author review and approval are required before any paper submission.

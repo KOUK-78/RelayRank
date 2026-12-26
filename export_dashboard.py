@@ -13,6 +13,19 @@ def dashboard_data():
     study=json.loads((ROOT/"results"/"week3.json").read_text(encoding="utf8"))
     mismatch=next(r for r in study["post_hoc_only"] if r["task"]=="overdue" and r["arm"]=="draft")
     dataset["holdout"]=dict(summary=study["library"]["summary"],example=mismatch["first_mismatch"])
+    def read(version, name):
+        return json.loads((ROOT/"results"/version/(name+".json")).read_text(encoding="utf8"))
+
+    research = {}
+    for name in ("paired", "catalog"):
+        record = read("router_v6", name)
+        research[name] = dict(arms=record["arms"], startup_ms=record["header"]["startup_ms"])
+    research["prompts"] = read("router_v6", "live")["pooled"]
+    research["power"] = read("router_v6", "power")
+    research["replay"] = read("router_v7", "report")
+    research["transfer"] = read("router_v8", "report")["panels"]
+    research["followup"] = read("router_v8", "followup")["panels"]
+    dataset["research"] = research
     return dataset
 
 
